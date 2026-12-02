@@ -2,31 +2,31 @@
   "precio": {
     "min": 9.33,
     "max": 74.664,
-    "media": 25.2889,
-    "desv_std": 8.2795
+    "media": 25.2873,
+    "desv_std": 8.2775
   },
   "lluvia_30d_mm": {
     "min": 0.0,
     "max": 438.6,
-    "media": 76.2292,
-    "desv_std": 100.6848
+    "media": 76.5662,
+    "desv_std": 100.6222
   },
   "lluvia_semana_mm": {
     "min": 0.0,
     "max": 269.8,
-    "media": 18.0811,
-    "desv_std": 33.7512
+    "media": 18.4471,
+    "desv_std": 34.0738
   },
   "temp_media": {
     "min": 21.4,
     "max": 30.4714,
-    "media": 26.3009,
-    "desv_std": 1.7586
+    "media": 26.2967,
+    "desv_std": 1.7595
   },
   "tipo_cambio": {
     "min": 16.5262,
     "max": 20.6838,
-    "media": 18.246,
+    "media": 18.2463,
     "desv_std": 1.1246
   }
 }
