@@ -63,3 +63,22 @@ def test_tablero_responde_las_tres_preguntas(oro_sintetico):
     for texto in ["¿De dónde salen los datos?", "¿Cómo sabemos que es cierto?", "¿Por qué confiar en el sistema?",
                   "Qué tan seguros estamos", "<svg"]:
         assert texto in pagina
+
+
+def test_open_meteo_reintenta_si_responde_vacio(tmp_path, monkeypatch):
+    """Open-Meteo a veces responde 200 sin JSON: se reintenta y no se guarda nada inválido en Bronce (D27)."""
+    import src.ingest.open_meteo as om
+    from datetime import date
+
+    class Resp:
+        def __init__(self, texto): self.text, self.url, self.status_code = texto, "https://archive-api.open-meteo.com/x", 200
+        def json(self): return json.loads(self.text)
+    respuestas = [Resp(""), Resp("<html>503</html>"),
+                  Resp(json.dumps({"daily": {"time": ["2026-11-01", "2026-11-02"]}}))]
+    monkeypatch.setattr(om, "peticion_con_reintentos", lambda *a, **k: respuestas.pop(0))
+    monkeypatch.setattr(om.time, "sleep", lambda s: None)
+    guardados = []
+    monkeypatch.setattr(om, "guardar_bronce", lambda **k: guardados.append(k) or tmp_path / "x.json")
+    monkeypatch.setattr(om, "RAIZ", tmp_path)
+    om.extraer(date(2026, 11, 1), date(2026, 11, 2))
+    assert len(guardados) == 1 and guardados[0]["metadatos"]["registros"] == 2   # solo la respuesta válida

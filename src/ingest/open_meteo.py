@@ -9,12 +9,15 @@ Uso:
 """
 import argparse
 import json
+import time
 from datetime import date, timedelta
 
 from src.utils import RAIZ, cargar_config, guardar_bronce, obtener_logger, peticion_con_reintentos
 
 logger = obtener_logger("open_meteo")
 RETRASO_DIAS = 5
+REINTENTOS_CUERPO = 3
+PAUSA_CUERPO_SEG = 5
 
 
 def extraer(inicio: date, fin: date):
@@ -31,12 +34,21 @@ def extraer(inicio: date, fin: date):
     }
 
     logger.info(f"Consultando clima de {cfg['ubicacion']} del {inicio} al {fin}")
-    resp = peticion_con_reintentos(cfg["url"], params=params, logger=logger)
-
-    # Validación mínima de estructura antes de guardar
-    cuerpo = resp.json()
-    if "daily" not in cuerpo or "time" not in cuerpo["daily"]:
-        raise ValueError(f"Respuesta inesperada de Open-Meteo: {json.dumps(cuerpo)[:300]}")
+    # Open-Meteo a veces responde 200 con el cuerpo vacío o una página de error (saturación o mantenimiento):
+    # eso también se reintenta con espera creciente, y nunca se guarda en Bronce una respuesta inválida (defecto D27).
+    for intento in range(1, REINTENTOS_CUERPO + 1):
+        resp = peticion_con_reintentos(cfg["url"], params=params, logger=logger)
+        try:
+            cuerpo = resp.json()
+            if "daily" not in cuerpo or "time" not in cuerpo["daily"]:
+                raise ValueError(f"Respuesta inesperada de Open-Meteo: {json.dumps(cuerpo)[:300]}")
+            break
+        except ValueError as e:
+            logger.warning(f"Open-Meteo respondió sin datos válidos (intento {intento}/{REINTENTOS_CUERPO}): "
+                           f"{str(e)[:120]} · inicio de la respuesta: {resp.text[:80]!r}")
+            if intento == REINTENTOS_CUERPO:
+                raise
+            time.sleep(PAUSA_CUERPO_SEG * 2 ** (intento - 1))
     dias = len(cuerpo["daily"]["time"])
 
     archivo = guardar_bronce(

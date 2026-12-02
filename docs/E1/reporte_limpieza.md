@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 01/12/2026 20:49.*
+*Generado automáticamente por `src/transform/gold.py` el 01/12/2026 21:18.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 

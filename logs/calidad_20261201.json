@@ -1,9 +1,9 @@
 {
-  "fecha_ejecucion": "2026-12-01T20:49:08",
+  "fecha_ejecucion": "2026-12-01T21:18:33",
   "fuentes": {
     "sniim": {
-      "registros_bronce": 26817,
-      "reemplazados_por_captura_mas_reciente": 7474,
+      "registros_bronce": 27627,
+      "reemplazados_por_captura_mas_reciente": 8284,
       "registros_evaluados": 19343,
       "registros_plata": 19342,
       "registros_cuarentena": 1,
@@ -85,8 +85,8 @@
       "cq10_actualidad_ok": true
     },
     "banxico": {
-      "registros_bronce": 1368,
-      "reemplazados_por_captura_mas_reciente": 385,
+      "registros_bronce": 1416,
+      "reemplazados_por_captura_mas_reciente": 433,
       "registros_evaluados": 983,
       "registros_plata": 983,
       "registros_cuarentena": 0,

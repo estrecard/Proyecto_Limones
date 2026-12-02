@@ -25,3 +25,4 @@ D23,2026-11-24,40 Asignación,Diseño,Pruebas,10,,La caché en CSV no distinguí
 D24,2026-11-24,60 Verificación,Pruebas,Pruebas,5,,La medición de memoria de Oro contaba la importación inicial de librerías (48 MB); se mide en una corrida aparte ya caliente
 D25,2026-12-01,60 Verificación,Diseño,Revisión,5,,El texto del pronóstico presentaba la cobertura del 80 % como resultado cuando es una calibración del rango; se corrigió la redacción
 D26,2026-12-01,70 Datos,Documentación,Revisión,5,,El reporte de inteligencia decía "en la misma semana" para medianas de 2023-2026; se corrigió
+D27,2026-12-01,80 Función,Codificación,Pruebas,10,,Open-Meteo respondió 200 sin JSON y la ingesta se rindió al primer intento; ahora reintenta 3 veces con espera creciente sin guardar respuestas inválidas
