@@ -1,5 +1,5 @@
 {
-  "fecha": "01/12/2026 16:09",
+  "fecha": "01/12/2026 20:49",
   "conflictos": {
     "registros_plata": 19342,
     "llaves_unicas": 15373,
@@ -56,7 +56,7 @@
       "dia_semana": {
         "chi2": 187.77,
         "gl": 4,
-        "p_valor": 1.5967368077461954e-39
+        "p_valor": 1.596736807746195e-39
       },
       "precio_previo": {
         "mediana_antes_de_hueco": 20.53,
@@ -213,8 +213,8 @@
     "tipo_cambio": {
       "min": 16.5262,
       "max": 20.6838,
-      "media": 18.2462,
-      "desv_std": 1.1248
+      "media": 18.246,
+      "desv_std": 1.1246
     }
   }
 }

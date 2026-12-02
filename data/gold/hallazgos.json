@@ -1,0 +1,431 @@
+{
+  "generado": "2026-12-01T20:49:20",
+  "calibre": "#5",
+  "hallazgos": [
+    {
+      "id": "H1",
+      "titulo": "Ningún modelo le gana al precio de la semana pasada",
+      "pregunta": "¿Qué tan bien se puede anticipar el precio nacional del #5?",
+      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.38/kg a 1 semana (6 %) y ±$3.60/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor.",
+      "incertidumbre": "El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de cada 10 semanas; a 4 semanas mide unos $12/kg de ancho: el pronóstico a un mes es orientativo, no una promesa.",
+      "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.4/kg) y tratar el mes siguiente como un rango, no como un número.",
+      "metodo": "Validación con origen móvil; MAE, RMSE y MAPE por horizonte; intervalo 80 % con percentiles de los errores.",
+      "supuestos": "El futuro se parece al pasado reciente: un choque nuevo (helada, plaga, aranceles) queda fuera del rango.",
+      "datos": {
+        "mejor_metodo": "Semana pasada (ingenuo)",
+        "ultima_semana": "2026-11-30",
+        "ultimo_precio": 18.46,
+        "pronostico": [
+          {
+            "semana": "2026-12-07",
+            "h": 1,
+            "pronostico": 18.46,
+            "bajo80": 15.95,
+            "alto80": 20.73,
+            "mae": 1.38,
+            "cobertura": 0.8
+          },
+          {
+            "semana": "2026-12-14",
+            "h": 2,
+            "pronostico": 18.46,
+            "bajo80": 14.4,
+            "alto80": 22.46,
+            "mae": 2.23,
+            "cobertura": 0.81
+          },
+          {
+            "semana": "2026-12-21",
+            "h": 3,
+            "pronostico": 18.46,
+            "bajo80": 13.82,
+            "alto80": 22.89,
+            "mae": 2.9,
+            "cobertura": 0.8
+          },
+          {
+            "semana": "2026-12-28",
+            "h": 4,
+            "pronostico": 18.46,
+            "bajo80": 11.55,
+            "alto80": 23.48,
+            "mae": 3.6,
+            "cobertura": 0.8
+          }
+        ],
+        "comparacion": [
+          {
+            "metodo": "Mismo periodo del año anterior",
+            "h": 1,
+            "MAE": 4.37,
+            "RMSE": 5.85,
+            "MAPE": 17.56
+          },
+          {
+            "metodo": "Mismo periodo del año anterior",
+            "h": 2,
+            "MAE": 4.32,
+            "RMSE": 5.81,
+            "MAPE": 17.24
+          },
+          {
+            "metodo": "Mismo periodo del año anterior",
+            "h": 3,
+            "MAE": 4.21,
+            "RMSE": 5.68,
+            "MAPE": 16.49
+          },
+          {
+            "metodo": "Mismo periodo del año anterior",
+            "h": 4,
+            "MAE": 4.14,
+            "RMSE": 5.62,
+            "MAPE": 16.02
+          },
+          {
+            "metodo": "Promedio 4 semanas",
+            "h": 1,
+            "MAE": 2.34,
+            "RMSE": 2.98,
+            "MAPE": 9.76
+          },
+          {
+            "metodo": "Promedio 4 semanas",
+            "h": 2,
+            "MAE": 3.07,
+            "RMSE": 3.85,
+            "MAPE": 12.85
+          },
+          {
+            "metodo": "Promedio 4 semanas",
+            "h": 3,
+            "MAE": 3.7,
+            "RMSE": 4.61,
+            "MAPE": 15.48
+          },
+          {
+            "metodo": "Promedio 4 semanas",
+            "h": 4,
+            "MAE": 4.3,
+            "RMSE": 5.32,
+            "MAPE": 18.02
+          },
+          {
+            "metodo": "Semana pasada (ingenuo)",
+            "h": 1,
+            "MAE": 1.38,
+            "RMSE": 1.88,
+            "MAPE": 5.79
+          },
+          {
+            "metodo": "Semana pasada (ingenuo)",
+            "h": 2,
+            "MAE": 2.23,
+            "RMSE": 2.84,
+            "MAPE": 9.3
+          },
+          {
+            "metodo": "Semana pasada (ingenuo)",
+            "h": 3,
+            "MAE": 2.9,
+            "RMSE": 3.68,
+            "MAPE": 12.06
+          },
+          {
+            "metodo": "Semana pasada (ingenuo)",
+            "h": 4,
+            "MAE": 3.6,
+            "RMSE": 4.51,
+            "MAPE": 15.0
+          },
+          {
+            "metodo": "Semana pasada + cambio del año anterior",
+            "h": 1,
+            "MAE": 1.77,
+            "RMSE": 2.29,
+            "MAPE": 7.53
+          },
+          {
+            "metodo": "Semana pasada + cambio del año anterior",
+            "h": 2,
+            "MAE": 2.73,
+            "RMSE": 3.25,
+            "MAPE": 11.68
+          },
+          {
+            "metodo": "Semana pasada + cambio del año anterior",
+            "h": 3,
+            "MAE": 3.25,
+            "RMSE": 4.0,
+            "MAPE": 13.76
+          },
+          {
+            "metodo": "Semana pasada + cambio del año anterior",
+            "h": 4,
+            "MAE": 3.79,
+            "RMSE": 4.7,
+            "MAPE": 16.12
+          },
+          {
+            "metodo": "Suavizamiento exponencial (α=0.5)",
+            "h": 1,
+            "MAE": 1.86,
+            "RMSE": 2.44,
+            "MAPE": 7.78
+          },
+          {
+            "metodo": "Suavizamiento exponencial (α=0.5)",
+            "h": 2,
+            "MAE": 2.69,
+            "RMSE": 3.36,
+            "MAPE": 11.24
+          },
+          {
+            "metodo": "Suavizamiento exponencial (α=0.5)",
+            "h": 3,
+            "MAE": 3.35,
+            "RMSE": 4.17,
+            "MAPE": 13.95
+          },
+          {
+            "metodo": "Suavizamiento exponencial (α=0.5)",
+            "h": 4,
+            "MAE": 3.99,
+            "RMSE": 4.93,
+            "MAPE": 16.64
+          }
+        ]
+      }
+    },
+    {
+      "id": "H2",
+      "titulo": "De octubre a diciembre el limón se paga menos",
+      "pregunta": "¿El limón #5 se paga distinto de octubre a diciembre que el resto del año?",
+      "resultado": "En la mediana, de octubre a diciembre el precio nacional del #5 fue 23 % menor que de enero a septiembre.",
+      "incertidumbre": "Intervalo de confianza 95 % (bootstrap por bloques de 8 semanas): de -30 % a -7 %. Se cumplió en 3 de 4 años; en 2023 la diferencia fue pequeña o nula.",
+      "recomendacion": "Para el productor: si puede escalonar cortes o almacenar, la venta de octubre a diciembre es la menos favorable; conviene negociar contratos antes de octubre.",
+      "metodo": "Mediana por temporada; bootstrap por bloques; Kruskal-Wallis como apoyo; revisión año por año.",
+      "supuestos": "Semanas autocorrelacionadas: por eso bootstrap por bloques. Kruskal-Wallis supone independencia, así que su p-valor se toma solo como apoyo, no como prueba principal.",
+      "datos": {
+        "diferencia_pct": -22.7,
+        "ic95_pct": [
+          -30.2,
+          -6.9
+        ],
+        "kruskal_p": 1.55e-10,
+        "por_anio": [
+          {
+            "anio": 2023,
+            "mediana_oct_dic": 26.67,
+            "mediana_ene_sep": 27.0,
+            "semanas_oct_dic": 13,
+            "diferencia_pct": -1.2
+          },
+          {
+            "anio": 2024,
+            "mediana_oct_dic": 18.25,
+            "mediana_ene_sep": 24.73,
+            "semanas_oct_dic": 13,
+            "diferencia_pct": -26.2
+          },
+          {
+            "anio": 2025,
+            "mediana_oct_dic": 19.36,
+            "mediana_ene_sep": 22.8,
+            "semanas_oct_dic": 13,
+            "diferencia_pct": -15.1
+          },
+          {
+            "anio": 2026,
+            "mediana_oct_dic": 18.62,
+            "mediana_ene_sep": 27.5,
+            "semanas_oct_dic": 9,
+            "diferencia_pct": -32.3
+          }
+        ],
+        "semanas": 205,
+        "perfil_mensual": [
+          {
+            "mes": 1,
+            "mediana": 24.55,
+            "semanas": 18
+          },
+          {
+            "mes": 2,
+            "mediana": 23.77,
+            "semanas": 16
+          },
+          {
+            "mes": 3,
+            "mediana": 28.82,
+            "semanas": 18
+          },
+          {
+            "mes": 4,
+            "mediana": 26.93,
+            "semanas": 17
+          },
+          {
+            "mes": 5,
+            "mediana": 24.0,
+            "semanas": 17
+          },
+          {
+            "mes": 6,
+            "mediana": 22.52,
+            "semanas": 18
+          },
+          {
+            "mes": 7,
+            "mediana": 25.0,
+            "semanas": 18
+          },
+          {
+            "mes": 8,
+            "mediana": 28.18,
+            "semanas": 17
+          },
+          {
+            "mes": 9,
+            "mediana": 31.26,
+            "semanas": 18
+          },
+          {
+            "mes": 10,
+            "mediana": 21.21,
+            "semanas": 17
+          },
+          {
+            "mes": 11,
+            "mediana": 18.43,
+            "semanas": 17
+          },
+          {
+            "mes": 12,
+            "mediana": 20.68,
+            "semanas": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "H3",
+      "titulo": "Donde hay más fruterías cerca, el limón es más barato; la distancia no lo explica",
+      "pregunta": "¿Por qué el mismo limón #5 cuesta distinto en cada central de abasto?",
+      "resultado": "El precio mediano va de $18.2/kg (San Luis Potosí) a $32.5/kg (Baja California Sur). La distancia a Tecomán casi no se relaciona con el precio (ρ = 0.39, p = 0.21); el número de fruterías y mayoristas a 5 km sí, en sentido negativo (ρ = -0.73, p = 0.007).",
+      "incertidumbre": "Solo 12 mercados: es una correlación, no prueba causa. Los dos mercados de Guadalajara tienen el mismo conteo y precios distintos, así que la competencia no lo explica todo.",
+      "recomendacion": "Para el comprador o el distribuidor: los mercados con poco comercio de frutas alrededor pagan más; son candidatos a destino de venta, sin importar qué tan lejos estén.",
+      "metodo": "Mediana de precio por mercado (solo semanas observadas); correlación de Spearman.",
+      "supuestos": "Spearman no supone normalidad ni relación lineal, solo monótona. El conteo del DENUE es un indicador relativo (no incluye comercio informal).",
+      "datos": {
+        "n_mercados": 12,
+        "spearman_distancia": [
+          0.39,
+          0.206
+        ],
+        "spearman_comercios": [
+          -0.73,
+          0.0075
+        ],
+        "mercados": [
+          {
+            "destino": "Aguascalientes: Centro Comercial Agropecuario de Aguascalientes",
+            "precio": 18.6,
+            "distancia_km": 366.2,
+            "comercios_5km": 746,
+            "region": "Centro-Norte",
+            "semanas": 205
+          },
+          {
+            "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
+            "precio": 32.5,
+            "distancia_km": 879.2,
+            "comercios_5km": 100,
+            "region": "Noroeste",
+            "semanas": 200
+          },
+          {
+            "destino": "Coahuila: Central de Abasto de La Laguna, Torreón",
+            "precio": 24.06,
+            "distancia_km": 732.2,
+            "comercios_5km": 276,
+            "region": "Norte",
+            "semanas": 205
+          },
+          {
+            "destino": "Colima: Centros de distribución de Colima",
+            "precio": 30.5,
+            "distancia_km": 39.8,
+            "comercios_5km": 169,
+            "region": "Occidente",
+            "semanas": 204
+          },
+          {
+            "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
+            "precio": 27.0,
+            "distancia_km": 735.0,
+            "comercios_5km": 171,
+            "region": "Norte",
+            "semanas": 200
+          },
+          {
+            "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
+            "precio": 19.2,
+            "distancia_km": 202.6,
+            "comercios_5km": 2093,
+            "region": "Occidente",
+            "semanas": 205
+          },
+          {
+            "destino": "Jalisco: Mercado de Abasto de Guadalajara",
+            "precio": 26.0,
+            "distancia_km": 202.6,
+            "comercios_5km": 2093,
+            "region": "Occidente",
+            "semanas": 205
+          },
+          {
+            "destino": "Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza",
+            "precio": 25.0,
+            "distancia_km": 839.0,
+            "comercios_5km": 645,
+            "region": "Norte",
+            "semanas": 204
+          },
+          {
+            "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
+            "precio": 18.16,
+            "distancia_km": 467.2,
+            "comercios_5km": 462,
+            "region": "Centro-Norte",
+            "semanas": 205
+          },
+          {
+            "destino": "Sonora: Central de Abasto de Cd. Obregón",
+            "precio": 30.85,
+            "distancia_km": 1129.7,
+            "comercios_5km": 155,
+            "region": "Noroeste",
+            "semanas": 74
+          },
+          {
+            "destino": "Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo",
+            "precio": 26.3,
+            "distancia_km": 1330.5,
+            "comercios_5km": 82,
+            "region": "Noroeste",
+            "semanas": 205
+          },
+          {
+            "destino": "Zacatecas: Mercado de Abasto de Zacatecas",
+            "precio": 25.0,
+            "distancia_km": 447.0,
+            "comercios_5km": 200,
+            "region": "Centro-Norte",
+            "semanas": 40
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -54,6 +54,12 @@ Detalle en [`docs/catalogo_fuentes.md`](docs/catalogo_fuentes.md).
 
 **Atribución:** datos meteorológicos de [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0); precios del SNIIM, Secretaría de Economía; tipo de cambio de Banco de México (SIE); datos geográficos: Fuente INEGI, Catálogo Único de Claves Geoestadísticas y DENUE; mapa base © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Declaración completa: [`docs/etica-datos.md`](docs/etica-datos.md).
 
+## Observatorio en línea
+
+**Tablero:** https://estrecard.github.io/Proyecto_Limones/ (se actualiza solo cada día hábil). Responde las tres preguntas:
+de dónde salen los datos, cómo sabemos que es cierto y por qué confiar. Muestra los tres hallazgos con su incertidumbre.
+Reporte para el cliente: [`docs/reporte-inteligencia.pdf`](docs/reporte-inteligencia.pdf) · reporte técnico: [`docs/reporte-final.pdf`](docs/reporte-final.pdf).
+
 ## Dataset publicado
 
 El dataset curado está en [`dataset/`](dataset/) bajo licencia **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)**
@@ -92,8 +98,8 @@ Proyecto_Limones/
 | `e0` | Propuesta, máquina de captura (Bronce) y sistema de calidad inicial — [`docs/E0/`](docs/E0/) | 10 % | Entregada (entrevista de campo pendiente) |
 | `e1` | Limpieza estadística, puerta de calidad Pandera y capa Oro — [`docs/E1/`](docs/E1/) | 40 % | Entregada |
 | `e2` | Fuente geoespacial (INEGI + GeoPandas), ética y linaje — [`docs/E2/`](docs/E2/) | 20 % | Entregada |
-| `e3` | Optimización medida del pipeline y publicación del dataset con ficha técnica — [`docs/E3/`](docs/E3/) | 15 % | En curso |
-| `e4` | Por definir según rúbrica | 15 % | Pendiente |
+| `e3` | Optimización medida del pipeline y publicación del dataset con ficha técnica — [`docs/E3/`](docs/E3/) | 15 % | Entregada |
+| `e4` | Demo Day, tablero público, hallazgos y reporte final — [`docs/E4/`](docs/E4/), [`reporte-final.pdf`](docs/reporte-final.pdf) | 15 % | Entregada |
 
 Detalle en [`docs/plan_entregas.md`](docs/plan_entregas.md).
 
@@ -108,4 +114,5 @@ python -m pytest         # pruebas automáticas
 python -m src.pipeline   # captura incremental + Plata + Oro + linaje
 python -m src.quality.benchmark      # comparativa de rendimiento antes (e2) vs. después
 python -m src.publicacion.dataset    # genera dataset/ y el .zip para el Release
+python -m src.observatorio.demo      # demo en vivo: datos → puerta de calidad → tablero
 ```

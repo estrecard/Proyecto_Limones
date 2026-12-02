@@ -195,15 +195,18 @@ def mapa():
 
     lug = pd.read_csv(ruta("silver") / "geo_lugares.csv")
     origen = lug[lug["tipo"] == "origen"].iloc[0]
-    # El mapa base (dibujo de calles) es de OpenStreetMap y lo carga el navegador de quien ve el mapa:
-    # el pipeline NO descarga nada de OSM. Los datos de los puntos son del INEGI y del SNIIM.
-    atribucion = ('Mapa base &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · '
+    # Mapa base gris de Esri: lo carga el navegador de quien ve el mapa; el pipeline no descarga nada.
+    # No se usan tile.openstreetmap.org (su política bloquea páginas abiertas como archivo local, sin "Referer")
+    # ni CARTO (ahora pide clave de API): ambos se probaron en el ensayo de la demo del 01/12/2026.
+    atribucion = ('Mapa base: Esri, HERE, Garmin, &copy; OpenStreetMap contributors · '
                   'Datos: INEGI (Catálogo Único y DENUE) · Precios: SNIIM, Secretaría de Economía · LimónLab Colima')
-    mapa = folium.Map(location=[23.5, -102.5], zoom_start=5, tiles="OpenStreetMap", attr=atribucion)
+    mapa = folium.Map(location=[23.5, -102.5], zoom_start=5, attr=atribucion,
+                      tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}")
     folium.Marker([origen["lat"], origen["lon"]], tooltip="Tecomán, Colima (origen del limón)",
                   icon=folium.Icon(color="green", icon="leaf")).add_to(mapa)
 
     pmin, pmax = m["precio_mediano_12m"].min(), m["precio_mediano_12m"].max()
+    cmax = max(m["comercios_5km"].max(), 1) if m["comercios_5km"].notna().any() else 1
     for _, r in m.iterrows():
         p = r["precio_mediano_12m"]
         t = 0.5 if pd.isna(p) or pmax == pmin else (p - pmin) / (pmax - pmin)
@@ -211,13 +214,19 @@ def mapa():
         folium.PolyLine([[origen["lat"], origen["lon"]], [r["lat"], r["lon"]]], weight=1, color="#888",
                         opacity=0.5).add_to(mapa)
         folium.CircleMarker(
-            [r["lat"], r["lon"]], radius=6 + (0 if pd.isna(r["comercios_5km"]) else min(r["comercios_5km"], 60)) / 6, color=color, fill=True,
-            fill_opacity=0.8,
+            # tamaño proporcional (raíz cuadrada) a los comercios a 5 km: de 4 a 12 px
+            [r["lat"], r["lon"]], radius=4 + (0 if pd.isna(r["comercios_5km"]) else 8 * (r["comercios_5km"] / cmax) ** 0.5),
+            color="#ffffff", weight=1.5, fill=True, fill_color=color, fill_opacity=0.9,
+            tooltip=f"{r['destino'].split(':')[-1].strip()}: {'' if pd.isna(p) else f'${p:.2f}/kg'}",
             popup=folium.Popup(f"<b>{r['destino']}</b><br>Distancia a Tecomán: {r['distancia_tecoman_km']} km<br>"
                                f"Precio mediano (12 meses): {'' if pd.isna(p) else f'{p:.2f} $/kg'}<br>"
                                f"Fruterías y mayoristas de frutas y verduras a 5 km: "
                                f"{'sin dato' if pd.isna(r['comercios_5km']) else int(r['comercios_5km'])}", max_width=320),
         ).add_to(mapa)
+    # Encuadre automático: todos los mercados y Tecomán visibles, sin importar el tamaño del recuadro
+    puntos = m[["lat", "lon"]].dropna().values.tolist() + [[origen["lat"], origen["lon"]]]
+    mapa.fit_bounds([[min(p[0] for p in puntos), min(p[1] for p in puntos)],
+                     [max(p[0] for p in puntos), max(p[1] for p in puntos)]], padding=(20, 20))
     salida = RAIZ / "dashboard" / "mapa_mercados.html"
     salida.parent.mkdir(exist_ok=True)
     mapa.save(str(salida))

@@ -93,7 +93,11 @@ El DENUE publica, de cada establecimiento, **nombre, razón social, domicilio, t
 También descarta los establecimientos que contienen la palabra "frutas" pero no son comercio de frutas y verduras (por ejemplo, juguerías). Una prueba automática (`tests/test_e2.py`) verifica que ningún nombre, teléfono, correo ni domicilio llegue al disco.
 
 #### Mapa base
-El fondo del mapa (calles) son mosaicos de OpenStreetMap que **carga el navegador de quien abre el mapa**. El pipeline no descarga nada de OSM. Se muestra la atribución "© OpenStreetMap contributors" que exige su licencia.
+El fondo del mapa es el mapa base gris de **Esri** (*World Light Gray Canvas*), que **carga el navegador de quien abre el mapa**. El pipeline no descarga nada. Se muestra su atribución.
+
+En el ensayo de la demo (01/12/2026) se descartaron dos proveedores, respetando sus reglas en lugar de forzarlas:
+- **`tile.openstreetmap.org`**: su política de uso bloquea los mapas abiertos como archivo local (sin cabecera *Referer*).
+- **CARTO**: ahora exige una clave de API.
 
 #### Sesgos conocidos y mitigación
 

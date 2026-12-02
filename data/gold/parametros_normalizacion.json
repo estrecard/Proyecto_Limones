@@ -26,7 +26,7 @@
   "tipo_cambio": {
     "min": 16.5262,
     "max": 20.6838,
-    "media": 18.2462,
-    "desv_std": 1.1248
+    "media": 18.246,
+    "desv_std": 1.1246
   }
 }

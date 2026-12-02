@@ -28,3 +28,8 @@ fecha,inicio,fin,interrupcion_min,delta_min,fase,actividad,comentarios
 2026-11-24,21:37,22:02,0,25,Codificación,Herramienta de medición antes/después con inyección de fallas,Estimado
 2026-11-24,22:02,22:37,0,35,Documentación,Publicación del dataset (datapackage; licencia) y ficha técnica,Estimado
 2026-11-24,22:37,22:57,0,20,Pruebas,7 pruebas de E3; ficha de entrega y relatoría,Estimado
+2026-12-01,19:20,19:50,0,30,Análisis,Rúbrica E4; tres hallazgos (backtest; bootstrap por bloques; Spearman),Estimado
+2026-12-01,19:50,20:30,0,40,Codificación,Tablero público (SVG) y demo en vivo con registros trampa y plan B,Estimado
+2026-12-01,20:30,21:00,0,30,Documentación,Presentación del pitch con guion,Estimado
+2026-12-01,21:00,21:50,0,50,Documentación,Reporte técnico final; reporte de inteligencia; modelo de negocio,Estimado
+2026-12-01,21:50,22:05,0,15,Pruebas,3 pruebas de E4 y revisión visual del tablero y los PDF,Estimado

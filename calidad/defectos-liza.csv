@@ -23,3 +23,5 @@ D21,2026-11-21,60 Verificación,Diseño,Pruebas,10,D19,El diseño usaba Overpass
 D22,2026-11-24,100 Entorno,Entorno,Revisión,5,,El comando de PowerShell que cambió las versiones de Actions leyó pipeline.yml sin -Encoding utf8 y dañó los acentos; se restauró desde git
 D23,2026-11-24,40 Asignación,Diseño,Pruebas,10,,La caché en CSV no distinguía vacío de nulo y cambiaba algunos id_registro; se cambió a JSON y una prueba compara con y sin caché
 D24,2026-11-24,60 Verificación,Pruebas,Pruebas,5,,La medición de memoria de Oro contaba la importación inicial de librerías (48 MB); se mide en una corrida aparte ya caliente
+D25,2026-12-01,60 Verificación,Diseño,Revisión,5,,El texto del pronóstico presentaba la cobertura del 80 % como resultado cuando es una calibración del rango; se corrigió la redacción
+D26,2026-12-01,70 Datos,Documentación,Revisión,5,,El reporte de inteligencia decía "en la misma semana" para medianas de 2023-2026; se corrigió

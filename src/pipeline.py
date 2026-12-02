@@ -16,6 +16,7 @@ import time
 from datetime import date, datetime, timedelta
 
 from src.ingest import banxico, inegi_geo, open_meteo, sniim
+from src.observatorio import hallazgos, tablero
 from src.quality import linaje
 from src.transform import geo, gold, silver
 from src.utils import cargar_config, obtener_logger, ruta
@@ -122,12 +123,28 @@ def main(argv=None):
         logger.error(f"Falló la validación de linaje: {e}")
         bitacora["errores"].append(f"linaje: {e}")
 
-    # 6. Bitácora de la ejecución
+    # 6. Hallazgos (pronóstico y estadísticas) con los datos de hoy
+    if "oro" in bitacora:
+        try:
+            h = hallazgos.calcular()
+            p1 = h["hallazgos"][0]["datos"]["pronostico"][0]
+            bitacora["pronostico_proxima_semana"] = [p1["bajo80"], p1["alto80"]]
+        except Exception as e:
+            logger.error(f"Fallaron los hallazgos: {e}")
+            bitacora["errores"].append(f"hallazgos: {e}")
+
+    # 7. Bitácora de la ejecución
     bitacora["duracion_seg"] = round(time.time() - inicio_ejecucion, 1)
     bitacora["estado"] = "error" if bitacora["errores"] else "ok"
     salida = ruta("logs") / "ejecuciones.jsonl"
     with open(salida, "a", encoding="utf-8") as f:
         f.write(json.dumps(bitacora, ensure_ascii=False) + "\n")
+
+    # 8. Tablero público (después de la bitácora, para que muestre esta misma ejecución)
+    try:
+        tablero.generar()
+    except Exception as e:  # el tablero no debe tumbar una ejecución que ya guardó sus datos
+        logger.error(f"Falló el tablero: {e}")
 
     logger.info(f"===== Fin: {bitacora['estado'].upper()} en {bitacora['duracion_seg']} s =====")
     return 1 if bitacora["errores"] else 0
