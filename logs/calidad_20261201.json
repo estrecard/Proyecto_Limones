@@ -1,9 +1,9 @@
 {
-  "fecha_ejecucion": "2026-12-01T21:18:33",
+  "fecha_ejecucion": "2026-12-01T21:30:10",
   "fuentes": {
     "sniim": {
-      "registros_bronce": 27627,
-      "reemplazados_por_captura_mas_reciente": 8284,
+      "registros_bronce": 28437,
+      "reemplazados_por_captura_mas_reciente": 9094,
       "registros_evaluados": 19343,
       "registros_plata": 19342,
       "registros_cuarentena": 1,
@@ -51,8 +51,8 @@
       "cq10_actualidad_ok": true
     },
     "open_meteo": {
-      "registros_bronce": 2104,
-      "reemplazados_por_captura_mas_reciente": 678,
+      "registros_bronce": 2152,
+      "reemplazados_por_captura_mas_reciente": 726,
       "registros_evaluados": 1426,
       "registros_plata": 1426,
       "registros_cuarentena": 0,
@@ -85,8 +85,8 @@
       "cq10_actualidad_ok": true
     },
     "banxico": {
-      "registros_bronce": 1416,
-      "reemplazados_por_captura_mas_reciente": 433,
+      "registros_bronce": 1464,
+      "reemplazados_por_captura_mas_reciente": 481,
       "registros_evaluados": 983,
       "registros_plata": 983,
       "registros_cuarentena": 0,
