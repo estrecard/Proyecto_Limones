@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T21:40:26",
+  "generado": "2026-12-04T01:07:44",
   "calibre": "#5",
   "hallazgos": [
     {
@@ -14,41 +14,41 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-11-30",
-        "ultimo_precio": 19.22,
+        "ultimo_precio": 19.17,
         "pronostico": [
           {
             "semana": "2026-12-07",
             "h": 1,
-            "pronostico": 19.22,
-            "bajo80": 16.71,
-            "alto80": 21.49,
+            "pronostico": 19.17,
+            "bajo80": 16.66,
+            "alto80": 21.43,
             "mae": 1.38,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-14",
             "h": 2,
-            "pronostico": 19.22,
-            "bajo80": 15.16,
-            "alto80": 23.22,
+            "pronostico": 19.17,
+            "bajo80": 15.1,
+            "alto80": 23.17,
             "mae": 2.23,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-21",
             "h": 3,
-            "pronostico": 19.22,
-            "bajo80": 14.58,
-            "alto80": 23.65,
+            "pronostico": 19.17,
+            "bajo80": 14.53,
+            "alto80": 23.59,
             "mae": 2.9,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-28",
             "h": 4,
-            "pronostico": 19.22,
-            "bajo80": 12.32,
-            "alto80": 24.24,
+            "pronostico": 19.17,
+            "bajo80": 12.26,
+            "alto80": 24.18,
             "mae": 3.61,
             "cobertura": 0.8
           }
@@ -80,7 +80,7 @@
             "h": 4,
             "MAE": 4.14,
             "RMSE": 5.62,
-            "MAPE": 16.06
+            "MAPE": 16.05
           },
           {
             "metodo": "Promedio 4 semanas",
@@ -136,7 +136,7 @@
             "h": 4,
             "MAE": 3.61,
             "RMSE": 4.51,
-            "MAPE": 15.04
+            "MAPE": 15.03
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
