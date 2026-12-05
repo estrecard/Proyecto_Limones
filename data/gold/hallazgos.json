@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-04T01:07:44",
+  "generado": "2026-12-05T07:51:01",
   "calibre": "#5",
   "hallazgos": [
     {
       "id": "H1",
       "titulo": "Ningún modelo le gana al precio de la semana pasada",
       "pregunta": "¿Qué tan bien se puede anticipar el precio nacional del #5?",
-      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.38/kg a 1 semana (6 %) y ±$3.61/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor.",
+      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.38/kg a 1 semana (6 %) y ±$3.60/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor.",
       "incertidumbre": "El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de cada 10 semanas; a 4 semanas mide unos $12/kg de ancho: el pronóstico a un mes es orientativo, no una promesa.",
       "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.4/kg) y tratar el mes siguiente como un rango, no como un número.",
       "metodo": "Validación con origen móvil; MAE, RMSE y MAPE por horizonte; intervalo 80 % con percentiles de los errores.",
@@ -14,42 +14,42 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-11-30",
-        "ultimo_precio": 19.17,
+        "ultimo_precio": 19.13,
         "pronostico": [
           {
             "semana": "2026-12-07",
             "h": 1,
-            "pronostico": 19.17,
-            "bajo80": 16.66,
-            "alto80": 21.43,
+            "pronostico": 19.13,
+            "bajo80": 16.62,
+            "alto80": 21.4,
             "mae": 1.38,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-14",
             "h": 2,
-            "pronostico": 19.17,
-            "bajo80": 15.1,
-            "alto80": 23.17,
+            "pronostico": 19.13,
+            "bajo80": 15.07,
+            "alto80": 23.13,
             "mae": 2.23,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-21",
             "h": 3,
-            "pronostico": 19.17,
-            "bajo80": 14.53,
-            "alto80": 23.59,
+            "pronostico": 19.13,
+            "bajo80": 14.49,
+            "alto80": 23.56,
             "mae": 2.9,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-28",
             "h": 4,
-            "pronostico": 19.17,
-            "bajo80": 12.26,
-            "alto80": 24.18,
-            "mae": 3.61,
+            "pronostico": 19.13,
+            "bajo80": 12.23,
+            "alto80": 24.15,
+            "mae": 3.6,
             "cobertura": 0.8
           }
         ],
@@ -134,7 +134,7 @@
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 4,
-            "MAE": 3.61,
+            "MAE": 3.6,
             "RMSE": 4.51,
             "MAPE": 15.03
           },
@@ -354,7 +354,7 @@
           },
           {
             "destino": "Colima: Centros de distribución de Colima",
-            "precio": 30.5,
+            "precio": 30.0,
             "distancia_km": 39.8,
             "comercios_5km": 169,
             "region": "Occidente",

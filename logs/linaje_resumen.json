@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-04T01:07:44",
+  "fecha": "2026-12-05T07:51:01",
   "filas_oro": 3478,
   "columnas": {
     "archivos_bronce": {
@@ -10,7 +10,7 @@
       "pct_trazable": 100.0
     },
     "archivo_bronce_clima": {
-      "valores_con_dato": 3463,
+      "valores_con_dato": 3478,
       "sin_linaje": 0,
       "archivos_no_encontrados": 0,
       "ejemplos_no_encontrados": [],
