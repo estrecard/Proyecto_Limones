@@ -1,0 +1,11 @@
+{
+  "fuente": "banxico",
+  "archivo": "banxico_20261208_105817.json",
+  "fecha_captura": "2026-12-08T10:58:17",
+  "url": "https://www.banxico.org.mx/SieAPIRest/service/v1/series/SF43718/datos/2026-11-03/2026-12-08",
+  "serie": "SF43718",
+  "periodo_inicio": "2026-11-03",
+  "periodo_fin": "2026-12-08",
+  "registros": 24,
+  "status_http": 200
+}
