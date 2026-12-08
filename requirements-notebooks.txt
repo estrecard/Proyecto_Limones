@@ -1,0 +1,4 @@
+# Solo para volver a ejecutar los notebooks de Análisis Estadístico (notebooks/). El pipeline no los necesita.
+-r requirements.txt
+matplotlib>=3.8
+jupyter>=1.0

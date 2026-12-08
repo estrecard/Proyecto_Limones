@@ -16,15 +16,37 @@
 |---|---|---|---|
 | 1a | Valores faltantes: diagnóstico MCAR/MAR/MNAR e imputación justificada | `src/transform/gold.py` → `diagnosticar_faltantes()`, `semanal_sniim()`, `semanal_dolar()` | [Reporte §2–3](reporte_limpieza.md#2-valores-faltantes-diagnóstico-del-mecanismo) |
 | 1b | Atípicos y ruido (IQR y Z-score robusto) | `tratar_atipicos()` | [Reporte §4](reporte_limpieza.md#4-atípicos-y-ruido) |
-| 1c | Normalización Min-Max y Z-score | `normalizar()` → columnas `_minmax` y `_z`; `data/gold/parametros_normalizacion.json` | [Reporte §8](reporte_limpieza.md#8-normalización-y-estandarización) |
+| 1c | Normalización Min-Max y Z-score | `normalizar()` → columnas `_minmax` y `_z`; `data/gold/parametros_normalizacion.json` | [Reporte §8](reporte_limpieza.md#8-normalización-y-estandarización) · análisis comparativo Min-Max contra Z-score en el §8.1 (agregado el 07/12) |
 | 1d | Discretización y jerarquías conceptuales | `discretizar()` → temporada, región, tamaño, terciles de lluvia y precio | [Reporte §7](reporte_limpieza.md#7-discretización-y-jerarquías-conceptuales) |
 | 1e | Reducción de datos | `semanal_sniim()` → agregación diaria → semanal y selección de variables y series | [Reporte §5](reporte_limpieza.md#5-reducción-de-datos) |
 | 2 | Integración y resolución de conflictos de esquema y tipos | `consolidar_sniim()`, `integrar()`; conversión de tipos en `src/transform/silver.py` | [Reporte §1 y §6](reporte_limpieza.md#6-integración-de-fuentes-heterogéneas) |
 | 3 | Puerta de calidad automática con **Pandera** y cuarentena con motivo | `src/quality/gates.py` (un `DataFrameSchema` por fuente) → `data/quarantine/*_cuarentena.csv` | [`docs/plan_calidad.md`](../plan_calidad.md) · `logs/calidad_AAAAMMDD.json` |
+| 3b | Diccionario de datos de la capa Oro | [`docs/diccionario_datos_oro.md`](../diccionario_datos_oro.md), generado por `src/publicacion/diccionario.py` | 4 tablas, tipo, % faltantes, rango y descripción por columna (agregado el 07/12) |
 | 4 | Ficha técnica y relatoría | Este archivo · [`docs/relatoria-E1.md`](../relatoria-E1.md) | — |
 
 Se entregan **scripts en `src/`** (opción permitida por la rúbrica). El reporte [`docs/E1/reporte_limpieza.md`](reporte_limpieza.md)
 se **genera automáticamente** en cada ejecución con los números reales de esa corrida.
+
+## 1b. Análisis Estadístico — pronóstico (Mtro. Joel)
+
+*Entregado el 07/12/2026, con la fecha ampliada.* Notebook: [`notebooks/E1_pronostico.ipynb`](../../notebooks/E1_pronostico.ipynb) ·
+código: [`src/estadistica/series.py`](../../src/estadistica/series.py), [`pronostico.py`](../../src/estadistica/pronostico.py) ·
+resultado: [`data/gold/pronostico_e1.json`](../../data/gold/pronostico_e1.json), que se recalcula en cada ejecución del pipeline.
+
+| Elemento | Dónde (notebook) | Resultado |
+|---|---|---|
+| Caracterización (tendencia, estacionalidad, ciclos) | §1 | 205 semanas (2023-01 a 2026-11); picos en marzo y agosto-septiembre, valle de octubre a diciembre |
+| Descomposición aditiva contra multiplicativa | §2 | Aditiva: la dispersión anual no crece con el nivel de forma significativa (r = 0.66, p = 0.34, 4 años) |
+| Estacionariedad: Dickey-Fuller aumentada | §3 | τ = −4.49, p < 0.001 en entrenamiento: estacionaria, **d = 0** |
+| ACF, PACF y correlación cruzada | §4 | PACF significativa en los rezagos 1–3. Lluvia: sin relación de 0 a 10 semanas y −0.27 a 12 semanas (se confunde con la estacionalidad). Dólar: correlación por tendencia común, no se usa |
+| Cuatro modelos más línea base | §5 | Suavizamiento simple, Holt, Holt-Winters aditivo (periodo 52) y ARIMA elegido por AIC en una malla p, q = 0…3: **ARIMA(3,0,2)**, AIC 183.1 |
+| Selección con datos no vistos | §6 y §6.1 | Origen móvil, 26 semanas, horizontes 1–4. **ARIMA: MAE $2.31, RMSE $3.12, MAPE 10.2 %**, el mejor. Gana de 2 a 4 semanas también en ventanas de 52 y 100; a 1 semana empata con "semana pasada" |
+| Residuos del ganador | §7 | Ljung-Box p = 0.44 (ruido blanco), Levene p = 0.94 (varianza estable), Shapiro p = 0.30 |
+| Pronóstico para el cliente | §8 y tablero | Próxima semana ≈ $20.21/kg (80 %: $16.62–$22.47). Intervalos a partir de los errores reales del backtest |
+
+Las pruebas (ADF con valores p de MacKinnon, ACF/PACF, suavizamiento, ARIMA por mínimos cuadrados condicionales y
+Ljung-Box) se programaron con numpy y scipy. Cada una se verifica con datos sintéticos de respuesta conocida en
+[`tests/test_estadistica.py`](../../tests/test_estadistica.py).
 
 ## 2. Flujo implementado
 

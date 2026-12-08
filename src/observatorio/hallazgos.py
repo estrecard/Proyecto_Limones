@@ -161,11 +161,12 @@ def pronostico(s: pd.Series) -> dict:
     m1 = tabla[(tabla["metodo"] == mejor) & (tabla["h"] == 1)].iloc[0]
     m4 = tabla[(tabla["metodo"] == mejor) & (tabla["h"] == 4)].iloc[0]
     return {
-        "id": "H1", "titulo": "Ningún modelo le gana al precio de la semana pasada",
+        "id": "H1", "titulo": "Entre los métodos simples, ninguno le gana al precio de la semana pasada",
         "pregunta": f"¿Qué tan bien se puede anticipar el precio nacional del {CALIBRE}?",
         "resultado": f"De 5 métodos probados en {len(errores) // len(HORIZONTES)} semanas, el mejor fue «{mejor}». Su error "
                      f"promedio es ±${m1['MAE']:.2f}/kg a 1 semana ({m1['MAPE']:.0f} %) y ±${m4['MAE']:.2f}/kg a 4 semanas "
-                     f"({m4['MAPE']:.0f} %). Repetir el patrón del año anterior fue el peor.",
+                     f"({m4['MAPE']:.0f} %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, "
+                     f"E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
         "incertidumbre": f"El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de "
                          f"cada 10 semanas; a 4 semanas mide unos ${puntos[-1]['alto80'] - puntos[-1]['bajo80']:.0f}/kg de "
                          "ancho: el pronóstico a un mes es orientativo, no una promesa.",

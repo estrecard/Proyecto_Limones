@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 05/12/2026 07:50.*
+*Generado automáticamente por `src/transform/gold.py` el 07/12/2026 15:47.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 
@@ -153,6 +153,41 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
 los parámetros deben recalcularse solo con el periodo de entrenamiento para no filtrar información del futuro.
+
+### 8.1 Análisis comparativo: Min-Max contra Z-score
+
+Las dos técnicas cambian la escala sin cambiar la forma de la distribución, pero responden distinto a los extremos.
+Se midió con los datos de esta ejecución:
+
+| Variable | Asimetría | Min-Max: mediana | Min-Max: ancho del 50 % central | Z-score: rango | Z-score: % con &#124;z&#124; > 3 |
+|---|---|---|---|---|---|
+| precio | 1.25 | 0.225 | 0.164 | -1.93 a 5.97 | 1.05 % |
+| lluvia_30d_mm | 1.63 | 0.058 | 0.311 | -0.76 a 3.6 | 2.47 % |
+| lluvia_semana_mm | 3.4 | 0.008 | 0.083 | -0.54 a 7.39 | 2.01 % |
+| temp_media | -0.23 | 0.562 | 0.312 | -2.78 a 2.38 | 0.0 % |
+| tipo_cambio | 0.57 | 0.384 | 0.385 | -1.53 a 2.17 | 0.0 % |
+
+**Cómo leer la tabla:**
+- **Min-Max depende de solo dos valores**, el mínimo y el máximo. Si una variable tiene un extremo muy alejado
+  (asimetría alta, como la lluvia, con muchas semanas en 0 mm y unas pocas de tormenta), el grueso de los datos
+  queda comprimido en una franja angosta cerca de 0. Lo muestra el ancho del 50 % central: entre más chico, más
+  información se pierde a la vista.
+- **Z-score usa todos los datos** (media y desviación). No tiene límites fijos, así que un extremo sigue viéndose
+  como extremo (|z| > 3) sin aplastar a los demás. Su debilidad es que la media y la desviación también se mueven
+  con los extremos.
+- **Ninguna de las dos corrige la asimetría.** Para eso sirve una transformación logarítmica, como la que se usó en
+  el E3 de Análisis Estadístico para distancia, comercios y población.
+
+**Decisión de uso en el proyecto:**
+
+| Técnica | Dónde se usa | Por qué |
+|---|---|---|
+| Min-Max `[0, 1]` | Tablero y comparaciones visuales | Escala acotada e intuitiva ("0 = el más bajo observado, 1 = el más alto") |
+| Z-score | PCA, clústeres y MANOVA (E3 de Análisis Estadístico) | Las técnicas basadas en varianza y distancias necesitan variables centradas con la misma varianza. Además, el PCA sobre datos estandarizados equivale a usar la matriz de correlación |
+| Ninguna | Pronóstico ARIMA (E1 de Análisis Estadístico) | El modelo trabaja en $/kg para que el error y el intervalo se lean en pesos. El ARIMA centra la serie en su media internamente |
+
+**Riesgo común a ambas:** si los parámetros se calculan con toda la serie y luego se evalúa un modelo, se filtra
+información del futuro. Por eso los modelos del E1 y E3 recalculan su propia escala dentro de cada ajuste.
 
 ## 9. Salidas en la capa Oro
 

@@ -20,12 +20,14 @@
 
 ## Análisis Estadístico
 
+*Entregado el 07/12/2026, con la fecha ampliada por el Mtro. Joel.*
+
 | Criterio de la rúbrica | Evidencia (enlace) | Nota del equipo |
 |---|---|---|
-| Diseño y principios (25) | Pendiente | |
-| Dos factores con interacción (20) | Pendiente | |
-| Completo vs. fraccionado (20) | Pendiente | |
-| Análisis y confirmación (25) | Pendiente | |
+| Diseño y principios (25) | [`notebooks/E2_experimento.ipynb`](../../notebooks/E2_experimento.ipynb), §0 y §1 · código: [`src/estadistica/experimento.py`](../../src/estadistica/experimento.py) · datos crudos: [`data/estadistica/`](../../data/estadistica/) | Ruta de ingeniería sobre el propio pipeline. El plan de la E0 era observacional (no se puede asignar la temporada ni la lluvia), y el notebook explica el cambio. 2³ (parser × caché × formato) con **3 réplicas como bloques** y **orden aleatorio con semilla fija** (2026). La respuesta es el tiempo, con control de tasa de error y de registros. Se declara el entorno (SO, Python, pandas, bs4, lxml). Cero peticiones al SNIIM: solo copias locales de Bronce |
+| Dos factores con interacción (20) | Mismo notebook, §2 | Parser × volumen (60/120/240 boletines), 3 réplicas, completamente aleatorizado. ANOVA de dos vías: parser F = 50.2, volumen F = 285.3, **interacción F = 7.9, p = 0.007**. La ventaja de lxml crece con el volumen. Supuestos: Shapiro p = 0.45, Levene p = 0.42 |
+| Completo vs. fraccionado (20) | Mismo notebook, §3 | 2⁴ completo (16 corridas) contra 2⁴⁻¹ con **D = ABC** (I = ABCD, resolución IV, 8 corridas: 50 % menos). Tabla de alias. Los efectos principales coinciden (B: −4.13 contra −4.07; D: 0.69 contra 0.69). La fracción **confunde AD con BC** (0.08 contra −0.31), y se explica con la interacción BC real del 2³ |
+| Análisis y confirmación (25) | Mismo notebook, §1.1, §1 y §4 | **Se revisaron los supuestos antes de leer p-valores.** En segundos, los residuos no son normales (Shapiro p = 0.002), así que se usa ANOVA en **log(tiempo)** (Shapiro p = 0.80, Levene p = 0.86). En log son significativos A, B, C, AB y BC; los bloques no. Gráficas de efectos principales e interacciones. Mejor configuración: lxml + caché + JSON, predicha 0.027 s. **Confirmación:** mediana de 0.023 s en 6 corridas, 0 errores, 137 veces más rápida que la peor |
 
 ## Calidad en los Sistemas de Información
 

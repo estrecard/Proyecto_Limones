@@ -401,7 +401,26 @@ def normalizar(t: pd.DataFrame, rep: dict):
         params[c] = {"min": round(float(mn), 4), "max": round(float(mx), 4),
                      "media": round(float(mu), 4), "desv_std": round(float(sd), 4)}
     rep["normalizacion"] = params
+    rep["normalizacion_comparacion"] = comparar_escalas(t, list(params))
     return t, params
+
+
+def comparar_escalas(t: pd.DataFrame, columnas: list) -> dict:
+    """Min-Max contra Z-score con los datos reales: cuánto comprime cada una al grueso de los datos y cómo trata a
+    los extremos. Min-Max depende de dos valores (mín y máx); Z-score de todos (media y desviación)."""
+    comp = {}
+    for c in columnas:
+        mm, z, x = t[f"{c}_minmax"].dropna(), t[f"{c}_z"].dropna(), t[c].dropna()
+        if x.empty:
+            continue
+        comp[c] = {
+            "asimetria": round(float(x.skew()), 2),
+            "minmax_rango_central": round(float(mm.quantile(.75) - mm.quantile(.25)), 3),   # ancho del 50 % central en [0, 1]
+            "minmax_mediana": round(float(mm.median()), 3),
+            "z_pct_fuera_de_3": round(float((z.abs() > 3).mean() * 100), 2),
+            "z_min": round(float(z.min()), 2), "z_max": round(float(z.max()), 2),
+        }
+    return comp
 
 
 def serie_nacional(t: pd.DataFrame) -> pd.DataFrame:
@@ -579,6 +598,38 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
 los parámetros deben recalcularse solo con el periodo de entrenamiento para no filtrar información del futuro.
+
+### 8.1 Análisis comparativo: Min-Max contra Z-score
+
+Las dos técnicas cambian la escala sin cambiar la forma de la distribución, pero responden distinto a los extremos.
+Se midió con los datos de esta ejecución:
+
+| Variable | Asimetría | Min-Max: mediana | Min-Max: ancho del 50 % central | Z-score: rango | Z-score: % con &#124;z&#124; > 3 |
+|---|---|---|---|---|---|
+""" + "\n".join(f"| {k} | {v['asimetria']} | {v['minmax_mediana']} | {v['minmax_rango_central']} | {v['z_min']} a {v['z_max']} | {v['z_pct_fuera_de_3']} % |"
+                for k, v in rep.get("normalizacion_comparacion", {}).items()) + """
+
+**Cómo leer la tabla:**
+- **Min-Max depende de solo dos valores**, el mínimo y el máximo. Si una variable tiene un extremo muy alejado
+  (asimetría alta, como la lluvia, con muchas semanas en 0 mm y unas pocas de tormenta), el grueso de los datos
+  queda comprimido en una franja angosta cerca de 0. Lo muestra el ancho del 50 % central: entre más chico, más
+  información se pierde a la vista.
+- **Z-score usa todos los datos** (media y desviación). No tiene límites fijos, así que un extremo sigue viéndose
+  como extremo (|z| > 3) sin aplastar a los demás. Su debilidad es que la media y la desviación también se mueven
+  con los extremos.
+- **Ninguna de las dos corrige la asimetría.** Para eso sirve una transformación logarítmica, como la que se usó en
+  el E3 de Análisis Estadístico para distancia, comercios y población.
+
+**Decisión de uso en el proyecto:**
+
+| Técnica | Dónde se usa | Por qué |
+|---|---|---|
+| Min-Max `[0, 1]` | Tablero y comparaciones visuales | Escala acotada e intuitiva ("0 = el más bajo observado, 1 = el más alto") |
+| Z-score | PCA, clústeres y MANOVA (E3 de Análisis Estadístico) | Las técnicas basadas en varianza y distancias necesitan variables centradas con la misma varianza. Además, el PCA sobre datos estandarizados equivale a usar la matriz de correlación |
+| Ninguna | Pronóstico ARIMA (E1 de Análisis Estadístico) | El modelo trabaja en $/kg para que el error y el intervalo se lean en pesos. El ARIMA centra la serie en su media internamente |
+
+**Riesgo común a ambas:** si los parámetros se calculan con toda la serie y luego se evalúa un modelo, se filtra
+información del futuro. Por eso los modelos del E1 y E3 recalculan su propia escala dentro de cada ajuste.
 
 ## 9. Salidas en la capa Oro
 

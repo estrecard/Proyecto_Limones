@@ -67,6 +67,27 @@ El dataset curado está en [`dataset/`](dataset/) bajo licencia **[CC BY 4.0](ht
 [`datapackage.json`](dataset/datapackage.json) y su ficha técnica [`docs/E3/datasheet.md`](docs/E3/datasheet.md).
 Descarga en un solo archivo: GitHub Release `dataset-v1.0.0`.
 
+## Análisis Estadístico (Mtro. Joel)
+
+Notebooks ejecutados, con sus resultados y gráficas visibles en GitHub:
+
+| Entrega | Notebook | Qué responde |
+|---|---|---|
+| E1 · Series de tiempo | [`notebooks/E1_pronostico.ipynb`](notebooks/E1_pronostico.ipynb) | Descomposición, Dickey-Fuller, ACF/PACF/CCF; suavizamiento simple, Holt, Holt-Winters y ARIMA; selección con 26 semanas no vistas; residuos; pronóstico con intervalo |
+| E2 · Diseño de experimentos | [`notebooks/E2_experimento.ipynb`](notebooks/E2_experimento.ipynb) | 2³ con bloques y aleatorización; dos factores con interacción; 2⁴ contra 2⁴⁻¹ (alias); supuestos y transformación log; corrida de confirmación |
+| E3 · Multivariado | [`notebooks/E3_multivariado.ipynb`](notebooks/E3_multivariado.ipynb) | Covarianza y correlación; Mardia y Q-Q de Mahalanobis; PCA con nombres de negocio; clústeres Ward y k-means; MANOVA (Wilks y Pillai) contra ANOVAs separados |
+
+Las pruebas estadísticas están programadas en [`src/estadistica/`](src/estadistica/) con numpy y scipy, y se
+verifican con datos sintéticos en [`tests/test_estadistica.py`](tests/test_estadistica.py). Para recalcular:
+
+```powershell
+python -m src.estadistica.pronostico      # E1 → data/gold/pronostico_e1.json (también lo hace el pipeline diario)
+python -m src.estadistica.multivariado    # E3 → data/gold/multivariado_e3.json (también lo hace el pipeline diario)
+python -m src.estadistica.experimento     # E2 → data/estadistica/ (≈ 2 min; se corre a mano, no en el pipeline)
+```
+
+Diccionario de datos de la capa Oro: [`docs/diccionario_datos_oro.md`](docs/diccionario_datos_oro.md).
+
 ## Estructura del repositorio
 
 ```
@@ -82,9 +103,10 @@ Proyecto_Limones/
 ├── src/
 │   ├── ingest/        # scrapers y clientes de API
 │   ├── quality/       # puertas de calidad, linaje y medición de rendimiento
-│   ├── publicacion/   # empaquetado del dataset para terceros
+│   ├── estadistica/   # series de tiempo, diseño de experimentos y multivariado (Análisis Estadístico)
+│   ├── publicacion/   # empaquetado del dataset y diccionario de datos
 │   └── transform/     # bronce → plata → oro
-├── notebooks/         # análisis estadístico
+├── notebooks/         # notebooks de Análisis Estadístico E1, E2 y E3 (ya ejecutados)
 ├── dashboard/         # observatorio en línea
 ├── docs/              # documentación
 ├── tests/             # pruebas automáticas
@@ -95,7 +117,7 @@ Proyecto_Limones/
 
 | Etiqueta | Entrega | Peso | Estado |
 |---|---|---|---|
-| `e0` | Propuesta, máquina de captura (Bronce) y sistema de calidad inicial — [`docs/E0/`](docs/E0/) | 10 % | Entregada (entrevista de campo pendiente) |
+| `e0` | Propuesta, máquina de captura (Bronce) y sistema de calidad inicial — [`docs/E0/`](docs/E0/) | 10 % | Entregada (entrevista de campo no realizada, declarada) |
 | `e1` | Limpieza estadística, puerta de calidad Pandera y capa Oro — [`docs/E1/`](docs/E1/) | 40 % | Entregada |
 | `e2` | Fuente geoespacial (INEGI + GeoPandas), ética y linaje — [`docs/E2/`](docs/E2/) | 20 % | Entregada |
 | `e3` | Optimización medida del pipeline y publicación del dataset con ficha técnica — [`docs/E3/`](docs/E3/) | 15 % | Entregada |

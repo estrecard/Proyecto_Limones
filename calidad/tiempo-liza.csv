@@ -33,3 +33,9 @@ fecha,inicio,fin,interrupcion_min,delta_min,fase,actividad,comentarios
 2026-12-01,20:30,21:00,0,30,Documentación,Presentación del pitch con guion,Estimado
 2026-12-01,21:00,21:50,0,50,Documentación,Reporte técnico final; reporte de inteligencia; modelo de negocio,Estimado
 2026-12-01,21:50,22:05,0,15,Pruebas,3 pruebas de E4 y revisión visual del tablero y los PDF,Estimado
+2026-12-07,10:00,11:30,0,90,Codificación,Laboratorio estadístico sin statsmodels: ADF; ACF/PACF; suavizamiento; ARIMA; Ljung-Box (E1 Estadística),Estimado; con asistencia de IA
+2026-12-07,11:30,12:15,0,45,Pruebas,Experimento E2 sobre el pipeline (70 corridas en copias locales) y análisis multivariado E3,Estimado; con asistencia de IA
+2026-12-07,12:15,13:45,0,90,Documentación,Notebooks E1 E2 E3 ejecutados y verificación de cada lectura contra sus números,Estimado; incluye D29-D31
+2026-12-07,13:45,14:30,0,45,Codificación,Tablero: sección de Análisis Estadístico; pipeline; diccionario de datos de Oro,Estimado; incluye D30
+2026-12-07,14:30,15:15,0,45,Documentación,Fichas de entrega; relatorías; Min-Max contra Z-score; nota de la entrevista no realizada,Estimado
+2026-12-07,15:15,15:35,0,20,Pruebas,18 pruebas nuevas (estadística y diccionario) y batería completa,Estimado

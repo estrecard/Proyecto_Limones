@@ -34,14 +34,16 @@ Cada cifra se rastrea hasta el archivo original del que salió.
 
 **Los tres hallazgos** (sección 6):
 
-1. **Ningún modelo le gana al precio de la semana pasada.** El error típico es de ±\$1.38/kg a una semana y ±\$3.60/kg a cuatro semanas: el mes siguiente se comunica como un rango, no como un número.
+1. **Ningún método simple le gana al precio de la semana pasada.** El error típico es de ±\$1.38/kg a una semana y ±\$3.60/kg a cuatro semanas: el mes siguiente se comunica como un rango, no como un número. Un ARIMA(3,0,2) (Análisis Estadístico E1) sí reduce el error de 2 a 4 semanas, entre 3 y 30 %, y a 1 semana empata.
 2. **De octubre a diciembre el limón #5 se paga 23 % menos** que de enero a septiembre (IC 95 %: −30 % a −7 %). Se cumplió en 3 de 4 años; en 2023 no.
 3. **La distancia a Tecomán no explica el precio de un mercado; la competencia sí.** Donde hay más fruterías a 5 km, el limón es más barato (ρ = −0.73, p = 0.007, n = 12): es correlación, no causa.
 
 **Lo que falta, declarado:**
-- la entrevista de campo con un productor real (E0);
-- la auditoría con ISO/IEC 25010 y 25012;
-- los análisis de diseño factorial y multivariado de Análisis Estadístico (E2 y E3).
+- la entrevista de campo con un productor real (E0): **no se realizó** y se declara en `docs/E0/entrevista.md`;
+- la auditoría con ISO/IEC 25010 y 25012.
+
+Los análisis de Análisis Estadístico (pronóstico, diseño factorial y multivariado) se completaron en diciembre:
+están en `notebooks/` y en la sección "Análisis estadístico" del tablero.
 
 Ver sección 12.
 
@@ -201,7 +203,7 @@ Detalle y cifras en `docs/E1/reporte_limpieza.md`.
 Los calcula `src/observatorio/hallazgos.py` en cada ejecución, con semilla fija (reproducibles), sobre el precio
 nacional semanal del calibre #5 (mediana entre mercados, 205 semanas).
 
-## 6.1 Hallazgo 1 · Ningún modelo le gana al precio de la semana pasada
+## 6.1 Hallazgo 1 · Entre los métodos simples, ninguno le gana al precio de la semana pasada
 
 **Método.** Validación con origen móvil (*backtest*) en las últimas 100 semanas: para cada semana se pronostica de
 1 a 4 semanas usando **solo** lo que se sabía en ese momento.
@@ -213,6 +215,10 @@ nacional semanal del calibre #5 (mediana entre mercados, 205 semanas).
 | Suavizamiento exponencial (α = 0.5) | \$1.86 | \$3.99 | 7.8 % | 16.6 % |
 | Promedio de 4 semanas | \$2.34 | \$4.30 | 9.8 % | 18.0 % |
 | Mismo periodo del año anterior | \$4.37 | \$4.14 | 17.6 % | 16.0 % |
+
+**Actualización de diciembre (Análisis Estadístico E1).** Se agregó un ARIMA(3,0,2), elegido por AIC, al mismo tipo
+de backtest. En 100 semanas su MAE fue de \$1.38 a 1 semana (empate con "semana pasada") y de \$3.00 a 4 semanas
+(18 % menos error). Ver `notebooks/E1_pronostico.ipynb`.
 
 **Incertidumbre.** El intervalo del 80 % sale de los percentiles 10 y 90 de los **errores reales** del backtest, sin
 suponer normalidad. A 4 semanas mide unos \$12/kg.
@@ -375,17 +381,17 @@ Edita `.env` y pega dos tokens gratuitos:
 - Que el SNIIM cambie su página; lo mitigan las pruebas con página real y la cuarentena.
 - Que la licencia gratuita de Open-Meteo no permita uso comercial; alternativa: CONAGUA/SMN o un servidor propio de Open-Meteo, que es de código abierto.
 
-**Siguiente paso.** Validar los precios con 10 productores y 3 empacadoras de Tecomán: sigue pendiente, junto con la
-entrevista de E0.
+**Siguiente paso.** Validar los precios con 10 productores y 3 empacadoras de Tecomán. Sigue pendiente; la
+entrevista de E0 no se realizó.
 
 # 12. Estado de los entregables y pendientes
 
 | Etapa | Ingeniería de Datos | Análisis Estadístico | Calidad en los SI |
 |---|---|---|---|
-| E0 | Entregada (98/100); entrevista de campo pendiente | — | Plan de calidad entregado |
-| E1 | Entregada: puerta Pandera, limpieza, Oro | Pronóstico: se cubre en E4 (sección 6.1); falta la descomposición y la prueba ADF | MTBF/MTTR y SQA IEEE 730: pendientes |
-| E2 | Entregada: INEGI + GeoPandas, ética y linaje | Diseño factorial 2³: pendiente | ISO/IEC 25010 y 25012, auditoría cruzada: pendientes |
-| E3 | Entregada: optimización medida, dataset CC BY 4.0 y *datasheet* | Análisis multivariado: pendiente | Pendiente |
+| E0 | Entregada (98/100); entrevista de campo no realizada (declarada) | — | Plan de calidad entregado |
+| E1 | Entregada: puerta Pandera, limpieza, Oro | Entregado en diciembre: descomposición, ADF, ACF/PACF, 4 modelos y ARIMA(3,0,2) ganador (`notebooks/E1_pronostico.ipynb`) | MTBF/MTTR y SQA IEEE 730: pendientes |
+| E2 | Entregada: INEGI + GeoPandas, ética y linaje | Entregado en diciembre: 2³ con bloques, dos factores, 2⁴ contra 2⁴⁻¹ y confirmación (`notebooks/E2_experimento.ipynb`) | ISO/IEC 25010 y 25012, auditoría cruzada: pendientes |
+| E3 | Entregada: optimización medida, dataset CC BY 4.0 y *datasheet* | Entregado en diciembre: Mardia, PCA, clústeres y MANOVA (`notebooks/E3_multivariado.ipynb`) | Pendiente |
 | E4 | Tablero, demo en vivo, hallazgos, este reporte | Hallazgos con incertidumbre (sección 6) | — |
 
 # 13. Lecciones aprendidas
@@ -403,7 +409,7 @@ entrevista de E0.
 - Se eligió el limón de Colima porque Tecomán es uno de los principales productores del país y el precio cambia mucho con la temporada.
 - Se definió la pregunta, se verificaron los robots.txt y se construyó la captura a Bronce del SNIIM, Open-Meteo y Banxico, con GitHub Actions.
 - Se escribió el plan de calidad con las 12 reglas.
-- La entrevista con un productor quedó pendiente: no se inventó.
+- La entrevista con un productor no se realizó, y no se inventó.
 
 **E1 · Limpieza (noviembre 12–13).**
 - Las 12 reglas se volvieron una puerta Pandera con cuarentena.
@@ -451,7 +457,7 @@ Se usó **Claude (Anthropic)** como asistente en todo el proyecto para:
 - redactar borradores de las relatorías y de este reporte, incluida la reflexión por materia.
 
 La autora ejecutó todo el código en su equipo y en GitHub Actions, verificó los resultados con las 49 pruebas
-automáticas y es responsable del contenido. La entrevista de campo no se generó con IA y sigue pendiente.
+automáticas y es responsable del contenido. La entrevista de campo no se realizó y no se generó con IA.
 
 # Referencias
 

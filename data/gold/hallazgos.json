@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-05T07:51:01",
+  "generado": "2026-12-07T15:45:21",
   "calibre": "#5",
   "hallazgos": [
     {
       "id": "H1",
-      "titulo": "Ningún modelo le gana al precio de la semana pasada",
+      "titulo": "Entre los métodos simples, ninguno le gana al precio de la semana pasada",
       "pregunta": "¿Qué tan bien se puede anticipar el precio nacional del #5?",
-      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.38/kg a 1 semana (6 %) y ±$3.60/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor.",
+      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.38/kg a 1 semana (6 %) y ±$3.60/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
       "incertidumbre": "El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de cada 10 semanas; a 4 semanas mide unos $12/kg de ancho: el pronóstico a un mes es orientativo, no una promesa.",
       "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.4/kg) y tratar el mes siguiente como un rango, no como un número.",
       "metodo": "Validación con origen móvil; MAE, RMSE y MAPE por horizonte; intervalo 80 % con percentiles de los errores.",

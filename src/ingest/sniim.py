@@ -20,11 +20,11 @@ logger = obtener_logger("sniim")
 
 
 # ----------------------------------------------------------------------------- lectura del HTML
-def leer_tabla(html: str) -> dict:
+def leer_tabla(html: str, parser: str = "lxml") -> dict:
     """Extrae del HTML de resultados el encabezado (producto, calidad, origen),
     la paginación y los renglones de precios. Se usa aquí para contar registros
     y después en la capa Plata para construir la tabla limpia."""
-    soup = BeautifulSoup(html, "lxml")
+    soup = BeautifulSoup(html, parser)  # parser variable solo para el experimento de E2
 
     # Encabezado: Producto | Calidad | Origen (tabla tblDatosGenerales)
     encabezado = {"producto": None, "calidad": None, "origen": None}

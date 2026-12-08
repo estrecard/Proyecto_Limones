@@ -61,4 +61,36 @@ los registros inválidos a cuarentena con su motivo, sin borrar nada.
 
 - Usar `data/gold/limon_semanal_nacional.csv` (calibre # 5) como variable objetivo del pronóstico.
 - Recalcular los parámetros de normalización solo con el periodo de entrenamiento al modelar.
-- Completar la entrevista de campo pendiente de la E0.
+- La entrevista de campo de la E0 finalmente no se realizó; ver la nota en [`docs/E0/entrevista.md`](E0/entrevista.md).
+
+## Análisis Estadístico — E1: pronóstico (entrega de diciembre)
+
+El pronóstico se entregó después, con la fecha que amplió el Mtro. Joel.
+Notebook: [`notebooks/E1_pronostico.ipynb`](../notebooks/E1_pronostico.ipynb).
+Código: [`src/estadistica/series.py`](../src/estadistica/series.py) y [`pronostico.py`](../src/estadistica/pronostico.py).
+
+- **Qué se hizo:** se caracterizó la serie nacional del limón #5 (205 semanas) y se descompuso (modelo aditivo).
+  Se probó la estacionariedad con Dickey-Fuller aumentada: es estacionaria, d = 0. Se leyeron la ACF, la PACF y la
+  correlación cruzada con lluvia y dólar. Compitieron cuatro modelos: suavizamiento simple, Holt, Holt-Winters y
+  ARIMA elegido por AIC. La selección se hizo con 26 semanas que los modelos no vieron.
+- **Decisión clave:** elegir el modelo por su error **fuera de la muestra** y no por el AIC ni por lo sofisticado.
+  Holt-Winters modela la estacionalidad, pero quedó peor que el ARIMA(3,0,2).
+- **Qué salió mal:** el primer optimizador del ARIMA se quedaba atorado y dejaba autocorrelación en los residuos.
+  Se reescribió centrando la serie en su media, con valores iniciales de Hannan-Rissanen y varios puntos de
+  arranque. Después, los residuos pasaron Ljung-Box (p ≈ 0.44). Defecto D28 del registro PSP.
+- **Qué se aprendió:** el hallazgo 1 del observatorio ("ningún método simple le gana a la semana pasada") y el
+  ARIMA no se contradicen. A 1 semana empatan; de 2 a 4 semanas el ARIMA reduce el error entre 3 y 30 %, y se
+  comprobó en ventanas de 26, 52 y 100 semanas.
+
+## Uso de IA generativa
+
+Se usó **Claude (Anthropic)** como asistente para:
+- diseñar las reglas de la puerta de calidad, el diagnóstico de faltantes y el tratamiento de atípicos;
+- programar `gold.py`, `gates.py` y sus pruebas;
+- redactar borradores del reporte de limpieza, la ficha de entrega y esta relatoría.
+
+En la entrega de Análisis Estadístico de diciembre, Claude programó las pruebas estadísticas sin statsmodels
+(ADF, ACF y PACF, suavizamiento, ARIMA, Ljung-Box) y armó el notebook.
+
+Todo el código se ejecutó y verificó con pruebas automáticas, incluidas las de `tests/test_estadistica.py`, que
+comprueban cada prueba estadística con datos sintéticos de respuesta conocida.

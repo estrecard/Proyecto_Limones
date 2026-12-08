@@ -142,6 +142,110 @@ def grafica_mercados(h2: dict) -> str:
     return svg(cuerpo, alto=H + 4, titulo="Precio mediano del #5 por mercado contra comercios cercanos")
 
 
+# ----------------------------------------------------------------------------- Análisis Estadístico (E1, E2, E3)
+def leer_json(ruta_archivo):
+    try:
+        return json.loads(ruta_archivo.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+
+
+def tarjeta_modelos(e1: dict) -> str:
+    filas = []
+    for f in e1["errores"]:
+        gana = f["modelo"] == e1["ganador"]
+        filas.append(f"<tr{' class=gana' if gana else ''}><td>{'★ ' if gana else ''}{e(f['modelo'])}</td>"
+                     f"<td class='n'>${f['MAE']:.2f}</td><td class='n'>${f['RMSE']:.2f}</td><td class='n'>{f['MAPE']:.1f} %</td>"
+                     f"<td class='n'>${f['MAE_h1']:.2f}</td><td class='n'>${f['MAE_h4']:.2f}</td></tr>")
+    lb, lev = e1["ljung_box"], e1["levene_varianza"]
+    return (f'<div class="card hall"><div class="tag">E1 · Pronóstico</div><h3>Cuatro modelos compitieron; ganó {e(e1["ganador"])}</h3>'
+            f'<p>Cada modelo pronosticó las últimas {e1["semanas_prueba"]} semanas sin haberlas visto (origen móvil, 1 a 4 semanas adelante). '
+            f'La serie es estacionaria (Dickey-Fuller p &lt; 0.001), así que no se diferencia.</p>'
+            f'<table><tr><th>Modelo</th><th>MAE</th><th>RMSE</th><th>MAPE</th><th>MAE 1 sem.</th><th>MAE 4 sem.</th></tr>{"".join(filas)}</table>'
+            f'<p class="inc"><b>Qué tan seguros estamos:</b> los residuos del ganador son ruido blanco (Ljung-Box p = {lb["p_valor"]:.2f}) '
+            f'con varianza estable (Levene p = {lev["p_valor"]:.2f}). La ventaja se repite al evaluar 26, 52 y 100 semanas (notebook E1). '
+            f'A 1 semana, "semana pasada" es igual o mejor (por eso el indicador de arriba y el hallazgo 1 la usan); '
+            f'de 2 a 4 semanas el ARIMA reduce el error porque sabe que el precio regresa a su media.</p>'
+            f'<p><b>Para el cliente:</b> {e(e1["frase_cliente"])}</p></div>')
+
+
+def grafica_pca(e3: dict) -> str:
+    """Dispersión CP1 × CP2 coloreada por clúster; viewBox propio y angosto para que el texto se lea en la tarjeta."""
+    pts = e3["puntos"]
+    orden = ["Grandes y volátiles", "Lejanos y mejor pagados", "Estables y baratos"]
+    clase = {c: f"c{i + 1}" for i, c in enumerate(orden)}
+    ancho, alto = 480, 330
+    mg = {"izq": 14, "der": 14, "arr": 26, "aba": 28}
+    xs, ys = [p["CP1"] for p in pts], [p["CP2"] for p in pts]
+    x = escala(min(xs) - 0.3, max(xs) + 0.3, mg["izq"], ancho - mg["der"])
+    y = escala(min(ys) - 0.3, max(ys) + 0.3, alto - mg["aba"], mg["arr"])
+    partes = [f'<line x1="{x(0):.1f}" x2="{x(0):.1f}" y1="{mg["arr"]}" y2="{alto - mg["aba"]}" class="rejilla"/>',
+              f'<line x1="{mg["izq"]}" x2="{ancho - mg["der"]}" y1="{y(0):.1f}" y2="{y(0):.1f}" class="rejilla"/>']
+    for p in pts:
+        partes.append(f'<circle cx="{x(p["CP1"]):.1f}" cy="{y(p["CP2"]):.1f}" r="6" class="punto {clase.get(p.get("cluster"), "c3")} anillo">'
+                      f'<title>{e(p.get("ciudad", p["mercado"]))} · clúster: {e(p.get("cluster", "—"))} · región: {e(p["grupo"])} · '
+                      f'${p["precio"]:.2f}/kg</title></circle>')
+    # etiquetas directas: el mercado más extremo de cada clúster y Colima (además de la leyenda)
+    etiquetar = {max(pts, key=lambda p: p["CP1"])["destino"], max(pts, key=lambda p: p["CP2"])["destino"],
+                 min(pts, key=lambda p: p["CP2"])["destino"], min(pts, key=lambda p: p["CP1"])["destino"]}
+    for p in pts:
+        if p["destino"] in etiquetar:
+            ancla = "end" if x(p["CP1"]) > ancho * 0.6 else "start"
+            dx = -10 if ancla == "end" else 10
+            dy = -12 if ancla == "end" else 4
+            partes.append(f'<text x="{x(p["CP1"]) + dx:.1f}" y="{y(p["CP2"]) + dy:.1f}" class="etiqueta chica" '
+                          f'text-anchor="{ancla}">{e(p.get("ciudad", ""))}</text>')
+    n = e3.get("nombres", {})
+    v = e3.get("varianza_explicada", [0, 0])
+    partes.append(f'<text x="{ancho - mg["der"]}" y="{alto - 6}" class="eje" text-anchor="end">CP1 · {e(n.get("CP1", ""))} ({100 * v[0]:.0f} %) →</text>')
+    partes.append(f'<text x="{mg["izq"]}" y="14" class="eje">↑ CP2 · {e(n.get("CP2", ""))} ({100 * v[1]:.0f} %)</text>')
+    return (f'<svg viewBox="0 0 {ancho} {alto}" role="img" aria-label="Mapa de componentes principales de los mercados" '
+            f'preserveAspectRatio="xMidYMid meet">{"".join(partes)}</svg>')
+
+
+def tarjeta_pca(e3: dict) -> str:
+    man = e3["manova"]["pillai"]
+    v = e3["varianza_explicada"]
+    leyenda = ('<div class="leyenda">' + "".join(
+        f'<span><i class="c{i + 1}"></i>{e(c)}</span>' for i, c in
+        enumerate(["Grandes y volátiles", "Lejanos y mejor pagados", "Estables y baratos"])) + '</div>')
+    return (f'<div class="card hall"><div class="tag">E3 · Multivariado</div><h3>Los mercados se agrupan por tamaño y lejanía, no por región</h3>'
+            f'<p>Componentes principales de 7 variables de {e3["n_mercados"]} mercados: 3 componentes explican {100 * sum(v[:3]):.0f} % '
+            f'de la variación. Ward y k-means forman los mismos 3 grupos. Pasa el cursor sobre un punto para ver el mercado.</p>'
+            f'{leyenda}{grafica_pca(e3)}'
+            f'<p class="inc"><b>Qué tan seguros estamos:</b> la región no explica el perfil de precios (MANOVA, Pillai p = {man["p_valor"]:.2f}). '
+            f'Los grupos se traslapan (silueta {e3.get("clusteres", {}).get("silueta", 0):.2f}) y son solo {e3["n_mercados"]} mercados.</p>'
+            f'<p><b>Qué hacer con esto:</b> los mercados lejanos del norte pagan unos $5/kg más que los estables, si el flete lo permite; '
+            f'Guadalajara y Monterrey mueven volumen pero con precio inestable.</p></div>')
+
+
+def tarjeta_experimento(e2: dict) -> str:
+    m = e2["mejor_combinacion"]
+    conf = e2.get("tiempo_confirmacion_mediana_s", e2["tiempo_confirmacion_s"])
+    veces = e2["tiempo_peor_s"] / max(conf, 1e-9)
+    return (f'<div class="card hall"><div class="tag">E2 · Diseño de experimentos</div><h3>¿Qué hace rápido al pipeline?</h3>'
+            f'<p>Experimento factorial 2³ con bloques (parser × caché × formato, 3 réplicas aleatorizadas), dos factores con interacción '
+            f'y fracción 2⁴⁻¹. Todo sobre copias locales: cero peticiones al SNIIM.</p>'
+            f'<div class="kpis"><div class="kpi"><div class="l">Mejor configuración</div><div class="v" style="font-size:20px">'
+            f'{e(m["A_parser"])} · caché · {e(m["C_formato"]).upper()}</div><div class="d">0 errores, mismos registros</div></div>'
+            f'<div class="kpi"><div class="l">Más rápido que la peor</div><div class="v">{veces:.0f}×</div>'
+            f'<div class="d">{e2["tiempo_peor_s"]:.2f} s → {conf:.3f} s (mediana de la confirmación)</div></div></div>'
+            f'<p class="inc"><b>Qué tan seguros estamos:</b> la caché explica casi todo el ahorro; el parser y el formato solo importan '
+            f'en interacción con ella. Los tiempos son de una máquina ({e(e2["entorno"]["sistema"].split()[0])}, Python {e(e2["entorno"]["python"])}).</p></div>')
+
+
+def seccion_estadistica() -> str:
+    e1 = leer_json(ruta("gold") / "pronostico_e1.json")
+    e3 = leer_json(ruta("gold") / "multivariado_e3.json")
+    e2 = leer_json(RAIZ / "data" / "estadistica" / "experimento_resumen.json")
+    tarjetas = [t for t in [tarjeta_modelos(e1) if e1 else "", tarjeta_pca(e3) if e3 else "",
+                            tarjeta_experimento(e2) if e2 else ""] if t]
+    if not tarjetas:
+        return ""
+    return ('<h2>Análisis estadístico <small>los notebooks completos están en <a href="https://github.com/estrecard/Proyecto_Limones/tree/main/notebooks">notebooks/</a></small></h2>'
+            f'<div class="grid2">{"".join(tarjetas)}</div>')
+
+
 # ----------------------------------------------------------------------------- datos de operación
 def bitacora(n=10) -> list:
     p = RAIZ / "logs" / "ejecuciones.jsonl"
@@ -175,10 +279,10 @@ def fecha_corta(iso: str) -> str:
 CSS = """
 :root{color-scheme:light;--surface-0:#f6f5f2;--surface-1:#ffffff;--text-primary:#191919;--text-secondary:#5c5c5c;
 --grid:#e6e4df;--border:#e2dfd8;--series-1:#257de0;--series-2:#f47230;--good:#0a7c2f;--good-bg:#e7f5eb;
---bad:#b42318;--bad-bg:#fdecea;--lime:#4d7c0f}
+--bad:#b42318;--bad-bg:#fdecea;--lime:#4d7c0f;--series-3:#00b894}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface-0:#121212;--surface-1:#1c1c1c;--text-primary:#efefef;
 --text-secondary:#a3a3a3;--grid:#2e2e2e;--border:#333;--series-1:#338ced;--series-2:#e76624;--good:#4ade80;--good-bg:#12291a;
---bad:#f87171;--bad-bg:#3a1414;--lime:#a3e635}}
+--bad:#f87171;--bad-bg:#3a1414;--lime:#a3e635;--series-3:#00a888}}
 *{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 background:var(--surface-0);color:var(--text-primary)}
 header{padding:28px 24px 18px;max-width:1120px;margin:auto}
@@ -198,7 +302,7 @@ h3{margin:0 0 4px;font-size:17px}
 .inc{background:var(--surface-0);border-radius:8px;padding:8px 10px;font-size:14px}
 .tag{font-size:12px;font-weight:700;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--border)}
-th{color:var(--text-secondary);font-weight:600}td.n{text-align:right;font-variant-numeric:tabular-nums}
+th{color:var(--text-secondary);font-weight:600}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .leyenda{display:flex;gap:16px;font-size:13px;color:var(--text-secondary);margin:6px 0}
 .leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 svg{width:100%;height:auto;display:block}
@@ -208,6 +312,8 @@ svg{width:100%;height:auto;display:block}
 .linea{fill:none;stroke-width:2;stroke-linejoin:round}.s1.linea{stroke:var(--series-1)}.punteada{stroke-dasharray:5 4}
 .banda{fill:var(--series-1);opacity:.14}.punto.s1{fill:var(--series-1)}.anillo{stroke:var(--surface-1);stroke-width:2}
 .barra.s1{fill:var(--series-1)}.barra.s2{fill:var(--series-2)}.hit{fill:transparent}.hit:hover{fill:var(--grid);opacity:.5}
+.punto.c1,i.c1{fill:var(--series-1);background:var(--series-1)}.punto.c2,i.c2{fill:var(--series-2);background:var(--series-2)}
+.punto.c3,i.c3{fill:var(--series-3);background:var(--series-3)}tr.gana td{font-weight:700}
 iframe{width:100%;height:460px;border:1px solid var(--border);border-radius:12px;margin-top:12px;background:var(--surface-1)}
 footer{color:var(--text-secondary);font-size:13px;max-width:1120px;margin:auto;padding:0 24px 40px}
 a{color:var(--series-1)}
@@ -303,6 +409,8 @@ def generar() -> str:
 <iframe src="mapa.html" title="Mapa de mercados" loading="lazy"></iframe></div>
 </div>
 
+{seccion_estadistica()}
+
 <h2>1 · ¿De dónde salen los datos?</h2>
 <div class="card"><table><tr><th>Fuente</th><th>Cómo se obtiene</th><th>Dato más reciente</th><th>Última captura</th><th>Última ejecución</th></tr>
 {''.join(filas_f)}</table>
@@ -318,7 +426,7 @@ Lo que falla va a cuarentena con su motivo; nunca se borra en silencio. Atípico
 <h2>3 · ¿Por qué confiar en el sistema? <small>{sin_fallas} de {total_ej} ejecuciones sin error</small></h2>
 <div class="card"><table><tr><th>Ejecución</th><th>Modo</th><th>Estado</th><th>Duración</th><th>Registros SNIIM</th><th>Cuarentena</th><th>Trazable</th><th>Errores</th></tr>
 {''.join(filas_b)}</table>
-<p class="d">Se ejecuta solo de lunes a viernes (GitHub Actions) · {e(str(tot_ok))} registros validados · 46 pruebas automáticas ·
+<p class="d">Se ejecuta solo de lunes a viernes (GitHub Actions) · {e(str(tot_ok))} registros validados · pruebas automáticas (<code>pytest</code>) ·
 cada cifra se rastrea hasta su archivo original (<code>python -m src.quality.linaje</code>).</p></div>
 </main>
 <footer>Datos: SNIIM (Secretaría de Economía) · Weather data by Open-Meteo.com (CC BY 4.0) · Banco de México (SIE) ·

@@ -15,7 +15,7 @@
 | # | Entregable solicitado | Ubicación en el repositorio | Estado |
 |---|---|---|---|
 | 1 | Propuesta del observatorio: ficha, 3 preguntas analíticas y plan de recopilación con análisis ético y legal | [`docs/E0/propuesta.md`](propuesta.md) | ✅ |
-| 1 | Entrevista de campo (≥ 15 min) | [`docs/E0/entrevista.md`](entrevista.md) | 🟡 Pendiente |
+| 1 | Entrevista de campo (≥ 15 min) | [`docs/E0/entrevista.md`](entrevista.md) | ⚪ No realizada (declarado) |
 | 2a | Extractor ético ejecutándose automáticamente con GitHub Actions | [`.github/workflows/pipeline.yml`](../../.github/workflows/pipeline.yml) · [`src/pipeline.py`](../../src/pipeline.py) · [`src/ingest/`](../../src/ingest/) | ✅ |
 | 2b | Serie histórica en crudo con ≥ 36 periodos | [`data/bronze/`](../../data/bronze/) — 47 meses (ene 2023 – nov 2026) | ✅ |
 | 3a | Registros PSP abiertos | [`calidad/tiempo-liza.csv`](../../calidad/tiempo-liza.csv) · [`calidad/defectos-liza.csv`](../../calidad/defectos-liza.csv) | ✅ |
@@ -65,6 +65,6 @@ python -m src.quality.reporte      # resumen de calidad
 ## 6. Observaciones
 
 - Entrega posterior a la fecha límite (09/11/2026).
-- La entrevista de campo está pendiente; se agregará a `docs/E0/entrevista.md` y a la sección 2 de la propuesta, y se actualizará la etiqueta `e0`.
+- La entrevista de campo no se realizó. `docs/E0/entrevista.md` lo declara, explica qué la sustituye (revisión documental, sin validación con usuarios) y conserva el guion. La etiqueta `e0` no se movió.
 - Además de lo solicitado para la E0, el repositorio ya incluye la capa Plata con puertas de calidad (CQ-01 a CQ-12), la cuarentena y 25 pruebas automáticas.
 - Limitación conocida: en la computadora local, el Control inteligente de aplicaciones de Windows bloquea `pyarrow`, así que la capa Plata se guarda en CSV (con Parquet cuando está disponible, como en GitHub Actions).

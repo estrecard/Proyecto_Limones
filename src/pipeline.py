@@ -133,6 +133,24 @@ def main(argv=None):
             logger.error(f"Fallaron los hallazgos: {e}")
             bitacora["errores"].append(f"hallazgos: {e}")
 
+        # 6b. Análisis Estadístico: pronóstico E1 (ARIMA vs suavizamiento) y multivariado E3 (PCA, MANOVA, clústeres)
+        try:
+            from src.estadistica import multivariado, pronostico
+            e1 = pronostico.evaluar()
+            bitacora["pronostico_e1"] = {"ganador": e1["ganador"], "mae": e1["errores"][0]["MAE"]}
+            e3 = multivariado.analizar()
+            bitacora["multivariado_e3"] = {"manova_p": e3["manova"]["pillai"]["p_valor"]}
+        except Exception as e:  # la estadística es complementaria: se registra el error, pero los datos ya quedaron
+            logger.error(f"Falló el análisis estadístico: {e}")
+            bitacora["errores"].append(f"estadistica: {e}")
+
+        try:  # diccionario de datos de Oro, siempre al día con las columnas reales
+            from src.publicacion import diccionario
+            diccionario.generar()
+        except Exception as e:
+            logger.error(f"Falló el diccionario de datos: {e}")
+            bitacora["errores"].append(f"diccionario: {e}")
+
     # 7. Bitácora de la ejecución
     bitacora["duracion_seg"] = round(time.time() - inicio_ejecucion, 1)
     bitacora["estado"] = "error" if bitacora["errores"] else "ok"

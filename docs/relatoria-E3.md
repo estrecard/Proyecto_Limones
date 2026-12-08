@@ -71,3 +71,27 @@ Se usó **Claude (Anthropic)** como asistente para perfilar el pipeline, propone
 de medición, el empaquetado del dataset y sus pruebas, y redactar borradores de la ficha técnica, la ficha de entrega y esta
 relatoría, incluidos los párrafos de aprendizajes, que la autora revisó. Las mediciones de `docs/E3/optimizacion.md` se
 ejecutaron en la laptop de la autora, y todo el código se ejecutó y verificó con las pruebas automáticas.
+
+## Análisis Estadístico — E3: análisis multivariado (entrega de diciembre)
+
+Notebook: [`notebooks/E3_multivariado.ipynb`](../notebooks/E3_multivariado.ipynb).
+Código: [`src/estadistica/multivariado.py`](../src/estadistica/multivariado.py). El mapa del PCA está en el tablero.
+
+- **Qué se hizo:**
+  - Se armó una matriz de 16 mercados × 7 variables: precio, volatilidad, amplitud estacional, mezcla de calibres,
+    distancia, competencia y población.
+  - Se revisó la normalidad multivariada con Mardia y un Q-Q de Mahalanobis.
+  - Se aplicó PCA sobre datos estandarizados (3 componentes, 81 %).
+  - Se formaron clústeres con Ward y k-means.
+  - Se hizo una MANOVA por región, con Wilks y Pillai, comparada contra ANOVAs separados.
+- **Decisiones:**
+  - Las variables geográficas van en logaritmo.
+  - Norte se une con Noroeste, y Occidente con Golfo-Sureste, para no tener grupos de 2 mercados.
+  - No se hace MANOVA sobre los clústeres, porque sería circular.
+- **Qué se aprendió:**
+  - **La región no explica el perfil de precios** (MANOVA p ≈ 0.33). Lo que distingue a los mercados es su tamaño
+    y su lejanía.
+  - Precio y estabilidad son componentes independientes.
+  - Los clústeres son estables (Ward = k-means), pero débiles (silueta ≈ 0.23), y así se reporta.
+
+**Uso de IA en esta parte:** Claude (Anthropic) programó el módulo y armó el notebook. Los resultados se ejecutaron y se verificaron con las pruebas de `tests/test_estadistica.py`.

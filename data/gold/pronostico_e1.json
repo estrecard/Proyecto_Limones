@@ -1,0 +1,162 @@
+{
+  "generado": "2026-12-07T20:45:41",
+  "calibre": "#5",
+  "semanas": 205,
+  "inicio": "2023-01-02",
+  "fin": "2026-11-30",
+  "prueba_desde": "2026-06-08",
+  "semanas_prueba": 26,
+  "adf_entrenamiento": {
+    "estadistico": -4.494,
+    "p_valor": 0.0002,
+    "rezagos": 2,
+    "criticos": {
+      "1%": -3.43,
+      "5%": -2.86,
+      "10%": -2.57
+    },
+    "estacionaria": true,
+    "n": 179
+  },
+  "d": 0,
+  "arima_orden": [
+    3,
+    0,
+    2
+  ],
+  "arima_aic_top5": [
+    {
+      "p": 3,
+      "d": 0,
+      "q": 2,
+      "AIC": 183.11
+    },
+    {
+      "p": 3,
+      "d": 0,
+      "q": 3,
+      "AIC": 185.11
+    },
+    {
+      "p": 3,
+      "d": 0,
+      "q": 1,
+      "AIC": 186.13
+    },
+    {
+      "p": 1,
+      "d": 0,
+      "q": 3,
+      "AIC": 187.91
+    },
+    {
+      "p": 2,
+      "d": 0,
+      "q": 3,
+      "AIC": 188.62
+    }
+  ],
+  "errores": [
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "MAE": 2.301,
+      "RMSE": 3.112,
+      "MAPE": 10.18,
+      "MAE_h1": 1.669,
+      "MAE_h2": 2.312,
+      "MAE_h3": 2.513,
+      "MAE_h4": 2.782
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "MAE": 2.546,
+      "RMSE": 3.506,
+      "MAPE": 11.57,
+      "MAE_h1": 1.522,
+      "MAE_h2": 2.384,
+      "MAE_h3": 2.847,
+      "MAE_h4": 3.564
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "MAE": 2.546,
+      "RMSE": 3.506,
+      "MAPE": 11.57,
+      "MAE_h1": 1.522,
+      "MAE_h2": 2.384,
+      "MAE_h3": 2.847,
+      "MAE_h4": 3.565
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "MAE": 2.887,
+      "RMSE": 3.755,
+      "MAPE": 12.54,
+      "MAE_h1": 2.001,
+      "MAE_h2": 2.741,
+      "MAE_h3": 3.185,
+      "MAE_h4": 3.736
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "MAE": 3.483,
+      "RMSE": 4.642,
+      "MAPE": 15.48,
+      "MAE_h1": 1.803,
+      "MAE_h2": 3.004,
+      "MAE_h3": 3.932,
+      "MAE_h4": 5.437
+    }
+  ],
+  "ganador": "ARIMA(3, 0, 2)",
+  "ljung_box": {
+    "Q": 5.24,
+    "gl": 5,
+    "p_valor": 0.3875,
+    "ruido_blanco": true
+  },
+  "levene_varianza": {
+    "estadistico": 0.004,
+    "p_valor": 0.9488,
+    "varianza_estable": true
+  },
+  "pronostico": [
+    {
+      "semana": "2026-12-07",
+      "h": 1,
+      "pronostico": 19.85,
+      "bajo80": 16.26,
+      "alto80": 22.11,
+      "bajo95": 15.72,
+      "alto95": 24.29
+    },
+    {
+      "semana": "2026-12-14",
+      "h": 2,
+      "pronostico": 21.24,
+      "bajo80": 17.89,
+      "alto80": 24.51,
+      "bajo95": 14.92,
+      "alto95": 25.23
+    },
+    {
+      "semana": "2026-12-21",
+      "h": 3,
+      "pronostico": 22.1,
+      "bajo80": 16.14,
+      "alto80": 25.35,
+      "bajo95": 14.44,
+      "alto95": 25.89
+    },
+    {
+      "semana": "2026-12-28",
+      "h": 4,
+      "pronostico": 23.53,
+      "bajo80": 16.72,
+      "alto80": 27.07,
+      "bajo95": 15.29,
+      "alto95": 27.7
+    }
+  ],
+  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $19.85/kg en las centrales de abasto; con 80 % de probabilidad, entre $16.26 y $22.11. Es un precio de referencia al mayoreo, no el que se paga en la huerta."
+}

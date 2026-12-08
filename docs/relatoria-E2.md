@@ -69,3 +69,29 @@ Se usó **Claude (Anthropic)** como asistente para proponer el diseño de la fue
 (`inegi_geo.py`, `geo.py`, `linaje.py` y sus pruebas), investigar las políticas de uso de OpenStreetMap y del INEGI y redactar borradores de
 la declaración de ética, la ficha de entrega y esta relatoría. Todo el código se ejecutó y verificó en el repositorio,
 y las decisiones se revisaron antes de integrarlas.
+
+## Análisis Estadístico — E2: diseño de experimentos (entrega de diciembre)
+
+Notebook: [`notebooks/E2_experimento.ipynb`](../notebooks/E2_experimento.ipynb).
+Código: [`src/estadistica/experimento.py`](../src/estadistica/experimento.py).
+
+- **Cambio de plan:** en la E0 propuse un ANOVA observacional de temporada × calibre × lluvia. No es un
+  experimento, porque no puedo asignar la temporada ni la lluvia, y se repetía con el E1 y el E3. Tomé la **ruta de
+  ingeniería**: experimentar con el propio pipeline (parser, caché, formato de salida y volumen), donde sí controlo
+  los factores, aleatorizo y repito.
+- **Qué se hizo:**
+  - un 2³ con 3 bloques y orden aleatorio con semilla;
+  - un diseño de dos factores (parser × volumen) con interacción;
+  - un 2⁴ completo contra una fracción 2⁴⁻¹ (D = ABC, resolución IV);
+  - una corrida de confirmación.
+
+  Todo se corrió con las copias locales de Bronce, sin una sola petición al SNIIM.
+- **Qué salió mal:** el ANOVA en segundos violaba la normalidad de los residuos (Shapiro p ≈ 0.002). En escala
+  logarítmica los supuestos se cumplen, y **la conclusión sobre el formato cambió**: en segundos "no importaba"; en
+  log sí, cuando hay caché.
+- **Qué se aprendió:**
+  - La caché explica casi todo el ahorro (≈ 99 %), y el parser y el formato actúan en interacción con ella.
+  - La fracción 2⁴⁻¹ recuperó los efectos principales con la mitad de las corridas, pero confundió AD con BC. Fue
+    ver con datos reales el costo de los alias.
+
+**Uso de IA en esta parte:** Claude (Anthropic) programó el módulo y armó el notebook. Los resultados se ejecutaron y se verificaron con las pruebas de `tests/test_estadistica.py`.
