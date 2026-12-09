@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T10:58:41",
+  "generado": "2026-12-09T11:27:37",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -13,95 +13,95 @@
   "mardia": {
     "n": 16,
     "p": 7,
-    "asimetria_b1p": 27.116,
-    "chi2_asimetria": 72.31,
+    "asimetria_b1p": 27.107,
+    "chi2_asimetria": 72.28,
     "gl_asimetria": 84,
-    "p_asimetria": 0.8147,
-    "curtosis_b2p": 53.849,
+    "p_asimetria": 0.8153,
+    "curtosis_b2p": 53.846,
     "esperada_curtosis": 63,
     "z_curtosis": -1.631,
-    "p_curtosis": 0.103,
+    "p_curtosis": 0.1029,
     "normal_multivariada": true
   },
   "varianza_explicada": [
-    0.3675,
-    0.2367,
-    0.2098,
-    0.0915,
+    0.3674,
+    0.2366,
+    0.2099,
+    0.0916,
     0.0578,
     0.0241,
     0.0126
   ],
   "autovalores": [
-    2.573,
-    1.657,
-    1.468,
+    2.572,
+    1.656,
+    1.469,
     0.641,
-    0.404,
+    0.405,
     0.169,
     0.088
   ],
   "cargas": {
     "CP1": {
-      "precio_mediano": -0.252,
+      "precio_mediano": -0.251,
       "volatilidad_cv": 0.852,
       "amplitud_estacional": 0.779,
-      "pct_calibre5": 0.42,
-      "log_distancia_km": -0.207,
+      "pct_calibre5": 0.422,
+      "log_distancia_km": -0.21,
       "log_comercios_5km": 0.716,
-      "log_poblacion": 0.666
+      "log_poblacion": 0.664
     },
     "CP2": {
-      "precio_mediano": -0.278,
-      "volatilidad_cv": 0.144,
+      "precio_mediano": -0.282,
+      "volatilidad_cv": 0.142,
       "amplitud_estacional": 0.235,
-      "pct_calibre5": -0.669,
-      "log_distancia_km": 0.862,
-      "log_comercios_5km": -0.315,
-      "log_poblacion": 0.464
+      "pct_calibre5": -0.668,
+      "log_distancia_km": 0.861,
+      "log_comercios_5km": -0.311,
+      "log_poblacion": 0.466
     },
     "CP3": {
-      "precio_mediano": 0.906,
-      "volatilidad_cv": 0.301,
+      "precio_mediano": 0.905,
+      "volatilidad_cv": 0.302,
       "amplitud_estacional": 0.482,
-      "pct_calibre5": 0.179,
-      "log_distancia_km": 0.133,
-      "log_comercios_5km": -0.509,
-      "log_poblacion": -0.13
+      "pct_calibre5": 0.176,
+      "log_distancia_km": 0.137,
+      "log_comercios_5km": -0.511,
+      "log_poblacion": -0.129
     },
     "CP4": {
-      "precio_mediano": -0.028,
-      "volatilidad_cv": -0.266,
-      "amplitud_estacional": -0.136,
-      "pct_calibre5": 0.522,
-      "log_distancia_km": 0.152,
-      "log_comercios_5km": -0.227,
-      "log_poblacion": 0.451
+      "precio_mediano": -0.027,
+      "volatilidad_cv": -0.267,
+      "amplitud_estacional": -0.135,
+      "pct_calibre5": 0.524,
+      "log_distancia_km": 0.153,
+      "log_comercios_5km": -0.226,
+      "log_poblacion": 0.45
     },
     "CP5": {
-      "precio_mediano": -0.082,
-      "volatilidad_cv": -0.057,
-      "amplitud_estacional": 0.107,
-      "pct_calibre5": 0.254,
-      "log_distancia_km": 0.406,
-      "log_comercios_5km": 0.203,
-      "log_poblacion": -0.335
+      "precio_mediano": -0.081,
+      "volatilidad_cv": -0.058,
+      "amplitud_estacional": 0.109,
+      "pct_calibre5": 0.253,
+      "log_distancia_km": 0.405,
+      "log_comercios_5km": 0.204,
+      "log_poblacion": -0.336
     },
     "CP6": {
-      "precio_mediano": -0.037,
-      "volatilidad_cv": 0.297,
-      "amplitud_estacional": -0.251,
-      "pct_calibre5": 0.071,
-      "log_distancia_km": 0.058,
+      "precio_mediano": -0.039,
+      "volatilidad_cv": 0.296,
+      "amplitud_estacional": -0.25,
+      "pct_calibre5": 0.072,
+      "log_distancia_km": 0.059,
       "log_comercios_5km": -0.077,
-      "log_poblacion": -0.044
+      "log_poblacion": -0.045
     },
     "CP7": {
       "precio_mediano": 0.174,
-      "volatilidad_cv": -0.018,
+      "volatilidad_cv": -0.017,
       "amplitud_estacional": -0.112,
       "pct_calibre5": -0.046,
-      "log_distancia_km": 0.072,
+      "log_distancia_km": 0.073,
       "log_comercios_5km": 0.175,
       "log_poblacion": 0.084
     }
@@ -118,7 +118,7 @@
       "destino": "Aguascalientes: Centro Comercial Agropecuario de Aguascalientes",
       "grupo": "Centro-Norte",
       "CP1": 0.667,
-      "CP2": -0.514,
+      "CP2": -0.504,
       "precio": 18.63,
       "cluster": "Estables y baratos"
     },
@@ -127,8 +127,8 @@
       "ciudad": "La Paz",
       "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
       "grupo": "Norte y Noroeste",
-      "CP1": -1.079,
-      "CP2": -0.671,
+      "CP1": -1.077,
+      "CP2": -0.683,
       "precio": 32.5,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -137,8 +137,8 @@
       "ciudad": "Chihuahua",
       "destino": "Chihuahua: Central de Abasto de Chihuahua",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.695,
-      "CP2": 1.82,
+      "CP1": -0.698,
+      "CP2": 1.816,
       "precio": 24.65,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -147,8 +147,8 @@
       "ciudad": "Cd. Juárez",
       "destino": "Chihuahua: Mercado de Abasto de Cd. Juárez",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.126,
-      "CP2": 2.283,
+      "CP1": -0.131,
+      "CP2": 2.278,
       "precio": 26.0,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -157,8 +157,8 @@
       "ciudad": "Torreón",
       "destino": "Coahuila: Central de Abasto de La Laguna, Torreón",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.768,
-      "CP2": -0.385,
+      "CP1": -0.771,
+      "CP2": -0.384,
       "precio": 24.03,
       "cluster": "Estables y baratos"
     },
@@ -167,8 +167,8 @@
       "ciudad": "Colima",
       "destino": "Colima: Centros de distribución de Colima",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.643,
-      "CP2": -3.408,
+      "CP1": -1.625,
+      "CP2": -3.412,
       "precio": 30.0,
       "cluster": "Estables y baratos"
     },
@@ -178,7 +178,7 @@
       "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
       "grupo": "Norte y Noroeste",
       "CP1": -0.093,
-      "CP2": -0.413,
+      "CP2": -0.419,
       "precio": 27.0,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -187,8 +187,8 @@
       "ciudad": "Guadalajara (F. Ángeles)",
       "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.241,
-      "CP2": -0.479,
+      "CP1": 3.242,
+      "CP2": -0.468,
       "precio": 19.1,
       "cluster": "Grandes y volátiles"
     },
@@ -197,8 +197,8 @@
       "ciudad": "Guadalajara (Abasto)",
       "destino": "Jalisco: Mercado de Abasto de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.575,
-      "CP2": -0.602,
+      "CP1": 3.576,
+      "CP2": -0.596,
       "precio": 25.57,
       "cluster": "Grandes y volátiles"
     },
@@ -207,7 +207,7 @@
       "ciudad": "Monterrey (Estrella)",
       "destino": "Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza",
       "grupo": "Norte y Noroeste",
-      "CP1": 1.736,
+      "CP1": 1.737,
       "CP2": 0.003,
       "precio": 25.0,
       "cluster": "Grandes y volátiles"
@@ -217,8 +217,8 @@
       "ciudad": "San Luis Potosí",
       "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
       "grupo": "Centro-Norte",
-      "CP1": -0.018,
-      "CP2": -0.342,
+      "CP1": -0.02,
+      "CP2": -0.332,
       "precio": 18.16,
       "cluster": "Estables y baratos"
     },
@@ -227,8 +227,8 @@
       "ciudad": "Cd. Obregón",
       "destino": "Sonora: Central de Abasto de Cd. Obregón",
       "grupo": "Norte y Noroeste",
-      "CP1": -1.279,
-      "CP2": 0.75,
+      "CP1": -1.282,
+      "CP2": 0.748,
       "precio": 21.05,
       "cluster": "Estables y baratos"
     },
@@ -237,8 +237,8 @@
       "ciudad": "Hermosillo",
       "destino": "Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.158,
-      "CP2": 0.674,
+      "CP1": -0.16,
+      "CP2": 0.67,
       "precio": 26.25,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -247,8 +247,8 @@
       "ciudad": "Villahermosa",
       "destino": "Tabasco: Central de Abasto de Villahermosa",
       "grupo": "Occidente y Golfo",
-      "CP1": -0.307,
-      "CP2": 1.165,
+      "CP1": -0.31,
+      "CP2": 1.167,
       "precio": 21.33,
       "cluster": "Estables y baratos"
     },
@@ -257,8 +257,8 @@
       "ciudad": "Veracruz (Malibrán)",
       "destino": "Veracruz: Mercado Malibrán",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.039,
-      "CP2": 0.604,
+      "CP1": -1.042,
+      "CP2": 0.609,
       "precio": 20.2,
       "cluster": "Estables y baratos"
     },
@@ -267,8 +267,8 @@
       "ciudad": "Zacatecas",
       "destino": "Zacatecas: Mercado de Abasto de Zacatecas",
       "grupo": "Centro-Norte",
-      "CP1": -2.015,
-      "CP2": -0.486,
+      "CP1": -2.014,
+      "CP2": -0.491,
       "precio": 24.4,
       "cluster": "Estables y baratos"
     }
@@ -278,18 +278,18 @@
     "grupos": 3,
     "respuestas": 3,
     "wilks": {
-      "lambda": 0.5669,
-      "F": 1.203,
+      "lambda": 0.5664,
+      "F": 1.205,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3414
+      "p_valor": 0.3406
     },
     "pillai": {
-      "traza": 0.4661,
-      "F": 1.215,
+      "traza": 0.467,
+      "F": 1.219,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3328
+      "p_valor": 0.3312
     }
   },
   "anovas_separados": [
@@ -300,8 +300,8 @@
     },
     {
       "variable": "volatilidad_cv",
-      "F": 1.457,
-      "p_valor": 0.2686
+      "F": 1.469,
+      "p_valor": 0.266
     },
     {
       "variable": "amplitud_estacional",

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T10:58:41",
+  "generado": "2026-12-09T11:27:36",
   "calibre": "#5",
   "semanas": 206,
   "inicio": "2023-01-02",
@@ -59,104 +59,104 @@
   "errores": [
     {
       "modelo": "ARIMA(3, 0, 2)",
-      "MAE": 2.256,
-      "RMSE": 3.065,
-      "MAPE": 10.07,
-      "MAE_h1": 1.49,
-      "MAE_h2": 2.258,
-      "MAE_h3": 2.538,
-      "MAE_h4": 2.826
+      "MAE": 2.247,
+      "RMSE": 3.061,
+      "MAPE": 10.02,
+      "MAE_h1": 1.493,
+      "MAE_h2": 2.241,
+      "MAE_h3": 2.522,
+      "MAE_h4": 2.818
     },
     {
       "modelo": "Línea base: semana pasada",
-      "MAE": 2.506,
-      "RMSE": 3.464,
-      "MAPE": 11.49,
-      "MAE_h1": 1.351,
-      "MAE_h2": 2.31,
-      "MAE_h3": 2.883,
-      "MAE_h4": 3.629
+      "MAE": 2.534,
+      "RMSE": 3.479,
+      "MAPE": 11.61,
+      "MAE_h1": 1.378,
+      "MAE_h2": 2.338,
+      "MAE_h3": 2.913,
+      "MAE_h4": 3.66
     },
     {
       "modelo": "Suavizamiento exponencial simple",
-      "MAE": 2.506,
-      "RMSE": 3.464,
-      "MAPE": 11.49,
-      "MAE_h1": 1.352,
-      "MAE_h2": 2.31,
-      "MAE_h3": 2.884,
-      "MAE_h4": 3.63
+      "MAE": 2.535,
+      "RMSE": 3.479,
+      "MAPE": 11.61,
+      "MAE_h1": 1.379,
+      "MAE_h2": 2.338,
+      "MAE_h3": 2.913,
+      "MAE_h4": 3.66
     },
     {
       "modelo": "Holt-Winters aditivo",
-      "MAE": 2.894,
-      "RMSE": 3.757,
-      "MAPE": 12.7,
-      "MAE_h1": 1.812,
-      "MAE_h2": 2.678,
-      "MAE_h3": 3.271,
-      "MAE_h4": 3.959
+      "MAE": 2.923,
+      "RMSE": 3.78,
+      "MAPE": 12.82,
+      "MAE_h1": 1.839,
+      "MAE_h2": 2.706,
+      "MAE_h3": 3.3,
+      "MAE_h4": 3.989
     },
     {
       "modelo": "Holt (tendencia)",
-      "MAE": 3.437,
-      "RMSE": 4.611,
-      "MAPE": 15.39,
-      "MAE_h1": 1.615,
-      "MAE_h2": 2.887,
-      "MAE_h3": 3.974,
-      "MAE_h4": 5.533
+      "MAE": 3.465,
+      "RMSE": 4.625,
+      "MAPE": 15.51,
+      "MAE_h1": 1.642,
+      "MAE_h2": 2.915,
+      "MAE_h3": 4.004,
+      "MAE_h4": 5.564
     }
   ],
   "ganador": "ARIMA(3, 0, 2)",
   "ljung_box": {
     "Q": 4.81,
     "gl": 5,
-    "p_valor": 0.4397,
+    "p_valor": 0.4391,
     "ruido_blanco": true
   },
   "levene_varianza": {
-    "estadistico": 0.0,
-    "p_valor": 0.9954,
+    "estadistico": 0.001,
+    "p_valor": 0.9714,
     "varianza_estable": true
   },
   "pronostico": [
     {
       "semana": "2026-12-14",
       "h": 1,
-      "pronostico": 21.16,
-      "bajo80": 17.58,
-      "alto80": 23.02,
-      "bajo95": 17.04,
-      "alto95": 24.21
+      "pronostico": 21.99,
+      "bajo80": 18.41,
+      "alto80": 23.85,
+      "bajo95": 17.87,
+      "alto95": 25.04
     },
     {
       "semana": "2026-12-21",
       "h": 2,
-      "pronostico": 22.37,
-      "bajo80": 19.03,
-      "alto80": 25.61,
-      "bajo95": 16.06,
-      "alto95": 26.36
+      "pronostico": 23.26,
+      "bajo80": 19.91,
+      "alto80": 26.49,
+      "bajo95": 16.94,
+      "alto95": 27.25
     },
     {
       "semana": "2026-12-28",
       "h": 3,
-      "pronostico": 23.43,
-      "bajo80": 17.48,
-      "alto80": 26.69,
-      "bajo95": 15.78,
-      "alto95": 27.23
+      "pronostico": 24.33,
+      "bajo80": 18.37,
+      "alto80": 27.59,
+      "bajo95": 16.68,
+      "alto95": 28.13
     },
     {
       "semana": "2027-01-04",
       "h": 4,
-      "pronostico": 24.53,
-      "bajo80": 17.71,
-      "alto80": 28.07,
-      "bajo95": 16.29,
-      "alto95": 28.7
+      "pronostico": 25.38,
+      "bajo80": 18.56,
+      "alto80": 28.92,
+      "bajo95": 17.14,
+      "alto95": 29.54
     }
   ],
-  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.16/kg en las centrales de abasto; con 80 % de probabilidad, entre $17.58 y $23.02. Es un precio de referencia al mayoreo, no el que se paga en la huerta."
+  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.99/kg en las centrales de abasto; con 80 % de probabilidad, entre $18.41 y $23.85. Es un precio de referencia al mayoreo, no el que se paga en la huerta."
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T10:58:22",
+  "generado": "2026-12-09T11:27:26",
   "calibre": "#5",
   "hallazgos": [
     {
@@ -14,41 +14,41 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-12-07",
-        "ultimo_precio": 20.13,
+        "ultimo_precio": 20.83,
         "pronostico": [
           {
             "semana": "2026-12-14",
             "h": 1,
-            "pronostico": 20.13,
-            "bajo80": 17.62,
-            "alto80": 22.4,
+            "pronostico": 20.83,
+            "bajo80": 18.32,
+            "alto80": 23.1,
             "mae": 1.38,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-21",
             "h": 2,
-            "pronostico": 20.13,
-            "bajo80": 16.07,
-            "alto80": 24.13,
+            "pronostico": 20.83,
+            "bajo80": 16.77,
+            "alto80": 24.83,
             "mae": 2.22,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-28",
             "h": 3,
-            "pronostico": 20.13,
-            "bajo80": 15.49,
-            "alto80": 24.56,
+            "pronostico": 20.83,
+            "bajo80": 16.19,
+            "alto80": 25.26,
             "mae": 2.92,
             "cobertura": 0.8
           },
           {
             "semana": "2027-01-04",
             "h": 4,
-            "pronostico": 20.13,
-            "bajo80": 13.22,
-            "alto80": 25.15,
+            "pronostico": 20.83,
+            "bajo80": 13.93,
+            "alto80": 25.85,
             "mae": 3.63,
             "cobertura": 0.8
           }
@@ -78,9 +78,9 @@
           {
             "metodo": "Mismo periodo del año anterior",
             "h": 4,
-            "MAE": 4.07,
+            "MAE": 4.06,
             "RMSE": 5.56,
-            "MAPE": 15.59
+            "MAPE": 15.58
           },
           {
             "metodo": "Promedio 4 semanas",
@@ -108,7 +108,7 @@
             "h": 4,
             "MAE": 4.32,
             "RMSE": 5.33,
-            "MAPE": 18.08
+            "MAPE": 18.11
           },
           {
             "metodo": "Semana pasada (ingenuo)",
@@ -136,7 +136,7 @@
             "h": 4,
             "MAE": 3.63,
             "RMSE": 4.52,
-            "MAPE": 15.14
+            "MAPE": 15.17
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
@@ -162,9 +162,9 @@
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 4,
-            "MAE": 3.79,
+            "MAE": 3.78,
             "RMSE": 4.7,
-            "MAPE": 16.06
+            "MAPE": 16.02
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
@@ -191,8 +191,8 @@
             "metodo": "Suavizamiento exponencial (α=0.5)",
             "h": 4,
             "MAE": 4.01,
-            "RMSE": 4.93,
-            "MAPE": 16.74
+            "RMSE": 4.94,
+            "MAPE": 16.77
           }
         ]
       }
@@ -212,7 +212,7 @@
           -30.1,
           -8.4
         ],
-        "kruskal_p": 7.5e-11,
+        "kruskal_p": 8.06e-11,
         "por_anio": [
           {
             "anio": 2023,
@@ -302,7 +302,7 @@
           },
           {
             "mes": 12,
-            "mediana": 20.6,
+            "mediana": 20.77,
             "semanas": 15
           }
         ]
@@ -358,7 +358,7 @@
             "distancia_km": 39.8,
             "comercios_5km": 169,
             "region": "Occidente",
-            "semanas": 205
+            "semanas": 206
           },
           {
             "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
