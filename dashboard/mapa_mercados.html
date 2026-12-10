@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_b36a53229a60e0f9aaaafdd23dd9ddd7 {
+                #map_184e681360f4ac8956d646ba296ef762 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -261,14 +261,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_b36a53229a60e0f9aaaafdd23dd9ddd7" ></div>
+            <div class="folium-map" id="map_184e681360f4ac8956d646ba296ef762" ></div>
         
 </body>
 <script>
     
     
-            var map_b36a53229a60e0f9aaaafdd23dd9ddd7 = L.map(
-                "map_b36a53229a60e0f9aaaafdd23dd9ddd7",
+            var map_184e681360f4ac8956d646ba296ef762 = L.map(
+                "map_184e681360f4ac8956d646ba296ef762",
                 {
                     center: [23.5, -102.5],
                     crs: L.CRS.EPSG3857,
@@ -285,7 +285,7 @@
 
         
     
-            var tile_layer_68fda594d403a29d238350e23d65b2fc = L.tileLayer(
+            var tile_layer_fe5962c70b8f92a24e57b59ee47080f7 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -302,17 +302,17 @@
             );
         
     
-            tile_layer_68fda594d403a29d238350e23d65b2fc.addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            tile_layer_fe5962c70b8f92a24e57b59ee47080f7.addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var marker_7d8d83b25cb5ac509845942126fd2454 = L.marker(
+            var marker_aa96cc737050c29f0572d5ff9b89651f = L.marker(
                 [18.9105028, -103.8735475],
                 {
 }
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var icon_2c4ed5e5c536da80b07d637be07bf451 = L.AwesomeMarkers.icon(
+            var icon_b837db87a57c6bfa56abd04d7581bb1d = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -323,7 +323,7 @@
             );
         
     
-            marker_7d8d83b25cb5ac509845942126fd2454.bindTooltip(
+            marker_aa96cc737050c29f0572d5ff9b89651f.bindTooltip(
                 `<div>
                      Tecomán, Colima (origen del limón)
                  </div>`,
@@ -334,7 +334,7 @@
         
     
                 {
-                    const element = marker_7d8d83b25cb5ac509845942126fd2454.getElement();
+                    const element = marker_aa96cc737050c29f0572d5ff9b89651f.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -342,39 +342,39 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_7d8d83b25cb5ac509845942126fd2454.setIcon(icon_2c4ed5e5c536da80b07d637be07bf451);
+                marker_aa96cc737050c29f0572d5ff9b89651f.setIcon(icon_b837db87a57c6bfa56abd04d7581bb1d);
             
     
-            var poly_line_40a1923ee47b04699bbea0877d6a3809 = L.polyline(
+            var poly_line_1b6ad5341985070c17a21be621605528 = L.polyline(
                 [[18.9105028, -103.8735475], [21.8798228, -102.2960467]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_6c9ae87dab64e49edd7a2744dd003375 = L.circleMarker(
+            var circle_marker_8a742452aecaadea54ac2277104ff6ee = L.circleMarker(
                 [21.8798228, -102.2960467],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#149340", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.776115124328651, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_9705b9a0447b0d0323986d37ba68742a = L.popup({
+        var popup_c0b922369253694b2b81755a6582379d = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_dc6a954510b82351777c84b0b73f53b4 = $(`<div id="html_dc6a954510b82351777c84b0b73f53b4" style="width: 100.0%; height: 100.0%;"><b>Aguascalientes: Central de Abasto de Aguascalientes</b><br>Distancia a Tecomán: 366.2 km<br>Precio mediano (12 meses): 18.86 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 746</div>`)[0];
-                popup_9705b9a0447b0d0323986d37ba68742a.setContent(html_dc6a954510b82351777c84b0b73f53b4);
+                var html_b8784add9528802aa93fdaf91293ebe4 = $(`<div id="html_b8784add9528802aa93fdaf91293ebe4" style="width: 100.0%; height: 100.0%;"><b>Aguascalientes: Central de Abasto de Aguascalientes</b><br>Distancia a Tecomán: 366.2 km<br>Precio mediano (12 meses): 18.86 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 746</div>`)[0];
+                popup_c0b922369253694b2b81755a6582379d.setContent(html_b8784add9528802aa93fdaf91293ebe4);
             
         
 
-        circle_marker_6c9ae87dab64e49edd7a2744dd003375.bindPopup(popup_9705b9a0447b0d0323986d37ba68742a)
+        circle_marker_8a742452aecaadea54ac2277104ff6ee.bindPopup(popup_c0b922369253694b2b81755a6582379d)
         ;
 
         
     
     
-            circle_marker_6c9ae87dab64e49edd7a2744dd003375.bindTooltip(
+            circle_marker_8a742452aecaadea54ac2277104ff6ee.bindTooltip(
                 `<div>
                      Central de Abasto de Aguascalientes: $18.86/kg
                  </div>`,
@@ -384,36 +384,36 @@
             );
         
     
-            var poly_line_cb8a8a6f1eb6630559f587c8e9352aff = L.polyline(
+            var poly_line_26d9fa11e56f0a55fe2fa1c92418cdc7 = L.polyline(
                 [[18.9105028, -103.8735475], [21.8798228, -102.2960467]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_4ff39ebab04e9a29cdef9063285b2de5 = L.circleMarker(
+            var circle_marker_4b23d0aa4a04240704b054ac3f59d63d = L.circleMarker(
                 [21.8798228, -102.2960467],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0f9640", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.776115124328651, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_6e8144a21a35efc33a47f9e2ba8fa42c = L.popup({
+        var popup_6ad5aa4078564c212cc4da25be3044ca = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_8b3ebbebd8abe87b02c641f5a04b21d9 = $(`<div id="html_8b3ebbebd8abe87b02c641f5a04b21d9" style="width: 100.0%; height: 100.0%;"><b>Aguascalientes: Centro Comercial Agropecuario de Aguascalientes</b><br>Distancia a Tecomán: 366.2 km<br>Precio mediano (12 meses): 18.42 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 746</div>`)[0];
-                popup_6e8144a21a35efc33a47f9e2ba8fa42c.setContent(html_8b3ebbebd8abe87b02c641f5a04b21d9);
+                var html_2e0d7a7ff34907c1600c753946179491 = $(`<div id="html_2e0d7a7ff34907c1600c753946179491" style="width: 100.0%; height: 100.0%;"><b>Aguascalientes: Centro Comercial Agropecuario de Aguascalientes</b><br>Distancia a Tecomán: 366.2 km<br>Precio mediano (12 meses): 18.42 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 746</div>`)[0];
+                popup_6ad5aa4078564c212cc4da25be3044ca.setContent(html_2e0d7a7ff34907c1600c753946179491);
             
         
 
-        circle_marker_4ff39ebab04e9a29cdef9063285b2de5.bindPopup(popup_6e8144a21a35efc33a47f9e2ba8fa42c)
+        circle_marker_4b23d0aa4a04240704b054ac3f59d63d.bindPopup(popup_6ad5aa4078564c212cc4da25be3044ca)
         ;
 
         
     
     
-            circle_marker_4ff39ebab04e9a29cdef9063285b2de5.bindTooltip(
+            circle_marker_4b23d0aa4a04240704b054ac3f59d63d.bindTooltip(
                 `<div>
                      Centro Comercial Agropecuario de Aguascalientes: $18.42/kg
                  </div>`,
@@ -423,36 +423,36 @@
             );
         
     
-            var poly_line_cc33577a86d58b23f404bb47b34fcff1 = L.polyline(
+            var poly_line_6b77b8f4b718153698160607273bcc10 = L.polyline(
                 [[18.9105028, -103.8735475], [24.148745, -110.30659]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_f9985a13b06ccf2f2a963c3e22601c31 = L.circleMarker(
+            var circle_marker_913dedcb445f63c34cb66f2126e34cb7 = L.circleMarker(
                 [24.148745, -110.30659],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f90340", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.748659987951896, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_7210e0dbebfe88e0dc8adfb38ce4aed6 = L.popup({
+        var popup_0a7dd9bd527bdd1b7b343773e99b583b = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_2c4276e655ec75a95926383d62163fd5 = $(`<div id="html_2c4276e655ec75a95926383d62163fd5" style="width: 100.0%; height: 100.0%;"><b>Baja California Sur: Unión de Comerciantes de La Paz</b><br>Distancia a Tecomán: 879.2 km<br>Precio mediano (12 meses): 40.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 100</div>`)[0];
-                popup_7210e0dbebfe88e0dc8adfb38ce4aed6.setContent(html_2c4276e655ec75a95926383d62163fd5);
+                var html_f2bbe87cbe3610124fca17fc6413fcdf = $(`<div id="html_f2bbe87cbe3610124fca17fc6413fcdf" style="width: 100.0%; height: 100.0%;"><b>Baja California Sur: Unión de Comerciantes de La Paz</b><br>Distancia a Tecomán: 879.2 km<br>Precio mediano (12 meses): 40.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 100</div>`)[0];
+                popup_0a7dd9bd527bdd1b7b343773e99b583b.setContent(html_f2bbe87cbe3610124fca17fc6413fcdf);
             
         
 
-        circle_marker_f9985a13b06ccf2f2a963c3e22601c31.bindPopup(popup_7210e0dbebfe88e0dc8adfb38ce4aed6)
+        circle_marker_913dedcb445f63c34cb66f2126e34cb7.bindPopup(popup_0a7dd9bd527bdd1b7b343773e99b583b)
         ;
 
         
     
     
-            circle_marker_f9985a13b06ccf2f2a963c3e22601c31.bindTooltip(
+            circle_marker_913dedcb445f63c34cb66f2126e34cb7.bindTooltip(
                 `<div>
                      Unión de Comerciantes de La Paz: $40.00/kg
                  </div>`,
@@ -462,36 +462,36 @@
             );
         
     
-            var poly_line_dd80bfe10bc2085868b961b72da6e506 = L.polyline(
+            var poly_line_697386f9589ad4d1aec697ee07ffbf93 = L.polyline(
                 [[18.9105028, -103.8735475], [28.6367939, -106.0763067]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_2037ed41c0b676bff1fb6b69b1e55d15 = L.circleMarker(
+            var circle_marker_1e0191761b1d0e1a208fb2258b740702 = L.circleMarker(
                 [28.6367939, -106.0763067],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#208b40", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.2730436871277755, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_95c257a351d93931821edc01fb9b3dd3 = L.popup({
+        var popup_b1dda53065e678c94431b929dd801918 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_0855e3581e2ba986664246ac18cae660 = $(`<div id="html_0855e3581e2ba986664246ac18cae660" style="width: 100.0%; height: 100.0%;"><b>Chihuahua: Central de Abasto de Chihuahua</b><br>Distancia a Tecomán: 1095.6 km<br>Precio mediano (12 meses): 20.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 53</div>`)[0];
-                popup_95c257a351d93931821edc01fb9b3dd3.setContent(html_0855e3581e2ba986664246ac18cae660);
+                var html_f0ff6582a465243c430cf289f33c87ef = $(`<div id="html_f0ff6582a465243c430cf289f33c87ef" style="width: 100.0%; height: 100.0%;"><b>Chihuahua: Central de Abasto de Chihuahua</b><br>Distancia a Tecomán: 1095.6 km<br>Precio mediano (12 meses): 20.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 53</div>`)[0];
+                popup_b1dda53065e678c94431b929dd801918.setContent(html_f0ff6582a465243c430cf289f33c87ef);
             
         
 
-        circle_marker_2037ed41c0b676bff1fb6b69b1e55d15.bindPopup(popup_95c257a351d93931821edc01fb9b3dd3)
+        circle_marker_1e0191761b1d0e1a208fb2258b740702.bindPopup(popup_b1dda53065e678c94431b929dd801918)
         ;
 
         
     
     
-            circle_marker_2037ed41c0b676bff1fb6b69b1e55d15.bindTooltip(
+            circle_marker_1e0191761b1d0e1a208fb2258b740702.bindTooltip(
                 `<div>
                      Central de Abasto de Chihuahua: $20.00/kg
                  </div>`,
@@ -501,36 +501,36 @@
             );
         
     
-            var poly_line_778d13bfc4c7a643713f5297b2409556 = L.polyline(
+            var poly_line_6e3c33c50903b1b6deaa6fee328018a9 = L.polyline(
                 [[18.9105028, -103.8735475], [31.7464653, -106.4850186]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_e5a98623a2679fba61bdc673508b3a18 = L.circleMarker(
+            var circle_marker_c85e3669ffd0fa4bf6fd2350989ba85d = L.circleMarker(
                 [31.7464653, -106.4850186],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#616240", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.331739770754436, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_d3b00763220454666f84fe7a0a513df3 = L.popup({
+        var popup_1b76479e11cc184f9ebf56ad1d2b1e8e = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_b621365703a805a6f6084b8746254bbe = $(`<div id="html_b621365703a805a6f6084b8746254bbe" style="width: 100.0%; height: 100.0%;"><b>Chihuahua: Mercado de Abasto de Cd. Juárez</b><br>Distancia a Tecomán: 1441.8 km<br>Precio mediano (12 meses): 26.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 58</div>`)[0];
-                popup_d3b00763220454666f84fe7a0a513df3.setContent(html_b621365703a805a6f6084b8746254bbe);
+                var html_3791867907fb54516719127ed81adfc9 = $(`<div id="html_3791867907fb54516719127ed81adfc9" style="width: 100.0%; height: 100.0%;"><b>Chihuahua: Mercado de Abasto de Cd. Juárez</b><br>Distancia a Tecomán: 1441.8 km<br>Precio mediano (12 meses): 26.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 58</div>`)[0];
+                popup_1b76479e11cc184f9ebf56ad1d2b1e8e.setContent(html_3791867907fb54516719127ed81adfc9);
             
         
 
-        circle_marker_e5a98623a2679fba61bdc673508b3a18.bindPopup(popup_d3b00763220454666f84fe7a0a513df3)
+        circle_marker_c85e3669ffd0fa4bf6fd2350989ba85d.bindPopup(popup_1b76479e11cc184f9ebf56ad1d2b1e8e)
         ;
 
         
     
     
-            circle_marker_e5a98623a2679fba61bdc673508b3a18.bindTooltip(
+            circle_marker_c85e3669ffd0fa4bf6fd2350989ba85d.bindTooltip(
                 `<div>
                      Mercado de Abasto de Cd. Juárez: $26.00/kg
                  </div>`,
@@ -540,36 +540,36 @@
             );
         
     
-            var poly_line_7ec744567d52a08bb480cb2703b9d7e1 = L.polyline(
+            var poly_line_8a9be9c4ecf6f78a8af3d1510c0e120a = L.polyline(
                 [[18.9105028, -103.8735475], [25.5417533, -103.4530606]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_4ad5f58ed812c7fc67d4fac650fbbe1c = L.circleMarker(
+            var circle_marker_3ba4817f130e4ac0507ce7c5506d41d9 = L.circleMarker(
                 [25.5417533, -103.4530606],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#039d40", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.905092156810252, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_a739e8872bf79df6711ff5fc37084e24 = L.popup({
+        var popup_a25c06c39cf21941269d9ccb28a976b0 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_1b885a1264f99de92c002a339da4fef6 = $(`<div id="html_1b885a1264f99de92c002a339da4fef6" style="width: 100.0%; height: 100.0%;"><b>Coahuila: Central de Abasto de La Laguna, Torreón</b><br>Distancia a Tecomán: 732.2 km<br>Precio mediano (12 meses): 17.33 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 276</div>`)[0];
-                popup_a739e8872bf79df6711ff5fc37084e24.setContent(html_1b885a1264f99de92c002a339da4fef6);
+                var html_61088eb5b2bc943e6f3372a96e1682a7 = $(`<div id="html_61088eb5b2bc943e6f3372a96e1682a7" style="width: 100.0%; height: 100.0%;"><b>Coahuila: Central de Abasto de La Laguna, Torreón</b><br>Distancia a Tecomán: 732.2 km<br>Precio mediano (12 meses): 17.33 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 276</div>`)[0];
+                popup_a25c06c39cf21941269d9ccb28a976b0.setContent(html_61088eb5b2bc943e6f3372a96e1682a7);
             
         
 
-        circle_marker_4ad5f58ed812c7fc67d4fac650fbbe1c.bindPopup(popup_a739e8872bf79df6711ff5fc37084e24)
+        circle_marker_3ba4817f130e4ac0507ce7c5506d41d9.bindPopup(popup_a25c06c39cf21941269d9ccb28a976b0)
         ;
 
         
     
     
-            circle_marker_4ad5f58ed812c7fc67d4fac650fbbe1c.bindTooltip(
+            circle_marker_3ba4817f130e4ac0507ce7c5506d41d9.bindTooltip(
                 `<div>
                      Central de Abasto de La Laguna, Torreón: $17.33/kg
                  </div>`,
@@ -579,36 +579,36 @@
             );
         
     
-            var poly_line_55bca62e98acb17bce3b9b807296b476 = L.polyline(
+            var poly_line_556390e413839c97669aaefa83d33b9f = L.polyline(
                 [[18.9105028, -103.8735475], [19.2429222, -103.7281189]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_dc4629466578906dd1e6fa8ea8d0f5b9 = L.circleMarker(
+            var circle_marker_b74a78a3a8006013a62036dd47267437 = L.circleMarker(
                 [19.2429222, -103.7281189],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0040", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.273257984337466, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_43371dbc8b2a3a4e20bf9c373fab1043 = L.popup({
+        var popup_133da5f46ea66fb95060bd1761f0c28d = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_3927b53fadacd3d536330f1f258a8f4a = $(`<div id="html_3927b53fadacd3d536330f1f258a8f4a" style="width: 100.0%; height: 100.0%;"><b>Colima: Centros de distribución de Colima</b><br>Distancia a Tecomán: 39.8 km<br>Precio mediano (12 meses): 40.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 169</div>`)[0];
-                popup_43371dbc8b2a3a4e20bf9c373fab1043.setContent(html_3927b53fadacd3d536330f1f258a8f4a);
+                var html_741dbc18636e2d1798328f8b7e536acc = $(`<div id="html_741dbc18636e2d1798328f8b7e536acc" style="width: 100.0%; height: 100.0%;"><b>Colima: Centros de distribución de Colima</b><br>Distancia a Tecomán: 39.8 km<br>Precio mediano (12 meses): 40.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 169</div>`)[0];
+                popup_133da5f46ea66fb95060bd1761f0c28d.setContent(html_741dbc18636e2d1798328f8b7e536acc);
             
         
 
-        circle_marker_dc4629466578906dd1e6fa8ea8d0f5b9.bindPopup(popup_43371dbc8b2a3a4e20bf9c373fab1043)
+        circle_marker_b74a78a3a8006013a62036dd47267437.bindPopup(popup_133da5f46ea66fb95060bd1761f0c28d)
         ;
 
         
     
     
-            circle_marker_dc4629466578906dd1e6fa8ea8d0f5b9.bindTooltip(
+            circle_marker_b74a78a3a8006013a62036dd47267437.bindTooltip(
                 `<div>
                      Centros de distribución de Colima: $40.50/kg
                  </div>`,
@@ -618,36 +618,36 @@
             );
         
     
-            var poly_line_22b2212b8db8814be16af7a03d4d8ce7 = L.polyline(
+            var poly_line_6aad69efa3bb3f552ad15d56300a1c71 = L.polyline(
                 [[18.9105028, -103.8735475], [25.5701072, -103.4964169]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_8e6804bcf72626d5d570e6ddea5a9407 = L.circleMarker(
+            var circle_marker_4f2f19c18a1ccaa9f89c9cde4b7a3693 = L.circleMarker(
                 [25.5701072, -103.4964169],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#715840", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.2866696522286105, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_2d6563d8bba054f9ceefdc762f4d9579 = L.popup({
+        var popup_ec63c62cbecccd7a7f53976147895099 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_04a810b7557c022b1e9ecd5abbc3cf36 = $(`<div id="html_04a810b7557c022b1e9ecd5abbc3cf36" style="width: 100.0%; height: 100.0%;"><b>Durango: Centro de Distribución y Abasto de Gómez Palacio</b><br>Distancia a Tecomán: 735.0 km<br>Precio mediano (12 meses): 27.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 171</div>`)[0];
-                popup_2d6563d8bba054f9ceefdc762f4d9579.setContent(html_04a810b7557c022b1e9ecd5abbc3cf36);
+                var html_975e70242886a8b8baba00dfd7b3ab43 = $(`<div id="html_975e70242886a8b8baba00dfd7b3ab43" style="width: 100.0%; height: 100.0%;"><b>Durango: Centro de Distribución y Abasto de Gómez Palacio</b><br>Distancia a Tecomán: 735.0 km<br>Precio mediano (12 meses): 27.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 171</div>`)[0];
+                popup_ec63c62cbecccd7a7f53976147895099.setContent(html_975e70242886a8b8baba00dfd7b3ab43);
             
         
 
-        circle_marker_8e6804bcf72626d5d570e6ddea5a9407.bindPopup(popup_2d6563d8bba054f9ceefdc762f4d9579)
+        circle_marker_4f2f19c18a1ccaa9f89c9cde4b7a3693.bindPopup(popup_ec63c62cbecccd7a7f53976147895099)
         ;
 
         
     
     
-            circle_marker_8e6804bcf72626d5d570e6ddea5a9407.bindTooltip(
+            circle_marker_4f2f19c18a1ccaa9f89c9cde4b7a3693.bindTooltip(
                 `<div>
                      Centro de Distribución y Abasto de Gómez Palacio: $27.50/kg
                  </div>`,
@@ -657,36 +657,36 @@
             );
         
     
-            var poly_line_74ed1fed621cb6cef43533fd147a74ac = L.polyline(
+            var poly_line_645f0085f8c4eba28ddb43a15d02d229 = L.polyline(
                 [[18.9105028, -103.8735475], [20.6763889, -103.3422222]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_f12d68564aa22e7c6e9fe05594ccf198 = L.circleMarker(
+            var circle_marker_c9d631ada4d6f66696322bd040ecf7ad = L.circleMarker(
                 [20.6763889, -103.3422222],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00a040", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_ec9d6d81e5df21c283efb4340ffb6a89 = L.popup({
+        var popup_153eb6d6a1760b551949b37be8a42a36 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_b557d9184499745973d788253b10605f = $(`<div id="html_b557d9184499745973d788253b10605f" style="width: 100.0%; height: 100.0%;"><b>Jalisco: Mercado Felipe Ángeles de Guadalajara</b><br>Distancia a Tecomán: 202.6 km<br>Precio mediano (12 meses): 17.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 2093</div>`)[0];
-                popup_ec9d6d81e5df21c283efb4340ffb6a89.setContent(html_b557d9184499745973d788253b10605f);
+                var html_44efd19c86e4e8d6635caf0d9f651058 = $(`<div id="html_44efd19c86e4e8d6635caf0d9f651058" style="width: 100.0%; height: 100.0%;"><b>Jalisco: Mercado Felipe Ángeles de Guadalajara</b><br>Distancia a Tecomán: 202.6 km<br>Precio mediano (12 meses): 17.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 2093</div>`)[0];
+                popup_153eb6d6a1760b551949b37be8a42a36.setContent(html_44efd19c86e4e8d6635caf0d9f651058);
             
         
 
-        circle_marker_f12d68564aa22e7c6e9fe05594ccf198.bindPopup(popup_ec9d6d81e5df21c283efb4340ffb6a89)
+        circle_marker_c9d631ada4d6f66696322bd040ecf7ad.bindPopup(popup_153eb6d6a1760b551949b37be8a42a36)
         ;
 
         
     
     
-            circle_marker_f12d68564aa22e7c6e9fe05594ccf198.bindTooltip(
+            circle_marker_c9d631ada4d6f66696322bd040ecf7ad.bindTooltip(
                 `<div>
                      Mercado Felipe Ángeles de Guadalajara: $17.00/kg
                  </div>`,
@@ -696,36 +696,36 @@
             );
         
     
-            var poly_line_d486afeebfb9a0bc307dcf3fed7dd5fc = L.polyline(
+            var poly_line_f0d63b158de4ca86685a1b5213b67bc5 = L.polyline(
                 [[18.9105028, -103.8735475], [20.6763889, -103.3422222]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_e6829227ca192924bfe91d02a2c47835 = L.circleMarker(
+            var circle_marker_3d09d7b636869754e1bbfb90632ec880 = L.circleMarker(
                 [20.6763889, -103.3422222],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7a5240", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_c8d1ff484c91f2001e3544c7a0815a12 = L.popup({
+        var popup_099341f529329906701dc337166fcf0f = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_ae858bf024bb0dbccbec9726bb970d0c = $(`<div id="html_ae858bf024bb0dbccbec9726bb970d0c" style="width: 100.0%; height: 100.0%;"><b>Jalisco: Mercado de Abasto de Guadalajara</b><br>Distancia a Tecomán: 202.6 km<br>Precio mediano (12 meses): 28.33 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 2093</div>`)[0];
-                popup_c8d1ff484c91f2001e3544c7a0815a12.setContent(html_ae858bf024bb0dbccbec9726bb970d0c);
+                var html_5191604cfe73bdabf3f9c99be61cfefe = $(`<div id="html_5191604cfe73bdabf3f9c99be61cfefe" style="width: 100.0%; height: 100.0%;"><b>Jalisco: Mercado de Abasto de Guadalajara</b><br>Distancia a Tecomán: 202.6 km<br>Precio mediano (12 meses): 28.33 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 2093</div>`)[0];
+                popup_099341f529329906701dc337166fcf0f.setContent(html_5191604cfe73bdabf3f9c99be61cfefe);
             
         
 
-        circle_marker_e6829227ca192924bfe91d02a2c47835.bindPopup(popup_c8d1ff484c91f2001e3544c7a0815a12)
+        circle_marker_3d09d7b636869754e1bbfb90632ec880.bindPopup(popup_099341f529329906701dc337166fcf0f)
         ;
 
         
     
     
-            circle_marker_e6829227ca192924bfe91d02a2c47835.bindTooltip(
+            circle_marker_3d09d7b636869754e1bbfb90632ec880.bindTooltip(
                 `<div>
                      Mercado de Abasto de Guadalajara: $28.33/kg
                  </div>`,
@@ -735,36 +735,36 @@
             );
         
     
-            var poly_line_8429bff812ec1b04a6c71dbcf9959f39 = L.polyline(
+            var poly_line_d79eef3c22b5f31147659ce07b533efb = L.polyline(
                 [[18.9105028, -103.8735475], [25.7552528, -100.2895861]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_bae737596adf3499abe62949c335c7b3 = L.circleMarker(
+            var circle_marker_7e631db905c716ca9f2b14274b952718 = L.circleMarker(
                 [25.7552528, -100.2895861],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#566940", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.44104557619513, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_bb9a9edccc44e1fe29fa133fc481ef69 = L.popup({
+        var popup_d02feb3ea8f8f8d8b42791ab0f27aebd = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_44403c39206e34b056f0e8ca9b4a947f = $(`<div id="html_44403c39206e34b056f0e8ca9b4a947f" style="width: 100.0%; height: 100.0%;"><b>Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza</b><br>Distancia a Tecomán: 839.0 km<br>Precio mediano (12 meses): 25.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 645</div>`)[0];
-                popup_bb9a9edccc44e1fe29fa133fc481ef69.setContent(html_44403c39206e34b056f0e8ca9b4a947f);
+                var html_6e65f6a12772e83870b47f8c2a008870 = $(`<div id="html_6e65f6a12772e83870b47f8c2a008870" style="width: 100.0%; height: 100.0%;"><b>Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza</b><br>Distancia a Tecomán: 839.0 km<br>Precio mediano (12 meses): 25.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 645</div>`)[0];
+                popup_d02feb3ea8f8f8d8b42791ab0f27aebd.setContent(html_6e65f6a12772e83870b47f8c2a008870);
             
         
 
-        circle_marker_bae737596adf3499abe62949c335c7b3.bindPopup(popup_bb9a9edccc44e1fe29fa133fc481ef69)
+        circle_marker_7e631db905c716ca9f2b14274b952718.bindPopup(popup_d02feb3ea8f8f8d8b42791ab0f27aebd)
         ;
 
         
     
     
-            circle_marker_bae737596adf3499abe62949c335c7b3.bindTooltip(
+            circle_marker_7e631db905c716ca9f2b14274b952718.bindTooltip(
                 `<div>
                      Mercado de Abasto Estrella de San Nicolás de los Garza: $25.00/kg
                  </div>`,
@@ -774,36 +774,36 @@
             );
         
     
-            var poly_line_ad59d6fc0cca748ef4f4b88c3776730d = L.polyline(
+            var poly_line_218fdf2ba4dad178b17272da4d04eb1b = L.polyline(
                 [[18.9105028, -103.8735475], [22.151655, -100.9769581]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_b937c1a2adcd3c41a04f4845bd783b11 = L.circleMarker(
+            var circle_marker_157716e2232687bdd3a2760f1ba0f923 = L.circleMarker(
                 [22.151655, -100.9769581],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0c9840", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.758602173814534, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_89827da6c1dd039b03eac65e721c34b1 = L.popup({
+        var popup_0d3bc87e486bb132b311dcba313bb92c = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_31912c8fb2b9e8c84288f8ef6ae28e69 = $(`<div id="html_31912c8fb2b9e8c84288f8ef6ae28e69" style="width: 100.0%; height: 100.0%;"><b>San Luis Potosí: Centro de Abasto de San Luis Potosí</b><br>Distancia a Tecomán: 467.2 km<br>Precio mediano (12 meses): 18.16 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 462</div>`)[0];
-                popup_89827da6c1dd039b03eac65e721c34b1.setContent(html_31912c8fb2b9e8c84288f8ef6ae28e69);
+                var html_41eee5fe5be4da5cbd88f67ffb298749 = $(`<div id="html_41eee5fe5be4da5cbd88f67ffb298749" style="width: 100.0%; height: 100.0%;"><b>San Luis Potosí: Centro de Abasto de San Luis Potosí</b><br>Distancia a Tecomán: 467.2 km<br>Precio mediano (12 meses): 18.16 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 462</div>`)[0];
+                popup_0d3bc87e486bb132b311dcba313bb92c.setContent(html_41eee5fe5be4da5cbd88f67ffb298749);
             
         
 
-        circle_marker_b937c1a2adcd3c41a04f4845bd783b11.bindPopup(popup_89827da6c1dd039b03eac65e721c34b1)
+        circle_marker_157716e2232687bdd3a2760f1ba0f923.bindPopup(popup_0d3bc87e486bb132b311dcba313bb92c)
         ;
 
         
     
     
-            circle_marker_b937c1a2adcd3c41a04f4845bd783b11.bindTooltip(
+            circle_marker_157716e2232687bdd3a2760f1ba0f923.bindTooltip(
                 `<div>
                      Centro de Abasto de San Luis Potosí: $18.16/kg
                  </div>`,
@@ -813,36 +813,36 @@
             );
         
     
-            var poly_line_38a6a7e11343d7234b3acbeb471be9ea = L.polyline(
+            var poly_line_e61697d36a4eaff9e14d89a244895b5d = L.polyline(
                 [[18.9105028, -103.8735475], [23.2003158, -106.4222214]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_99038ffef544fa247e7094094cacb5df = L.circleMarker(
+            var circle_marker_ab14a8667bc112dc5f9f8e9a71166c56 = L.circleMarker(
                 [23.2003158, -106.4222214],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f5040", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.978382936752596, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_9e4f487604f8c2feb0435a8e2f5545b8 = L.popup({
+        var popup_94115efa657fd460760d1b9a567dcea1 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_4e9a256faaf3406ea27face1f43c5e44 = $(`<div id="html_4e9a256faaf3406ea27face1f43c5e44" style="width: 100.0%; height: 100.0%;"><b>Sinaloa: Zona de Abasto de Mazatlán</b><br>Distancia a Tecomán: 541.5 km<br>Precio mediano (12 meses): <br>Fruterías y mayoristas de frutas y verduras a 5 km: 128</div>`)[0];
-                popup_9e4f487604f8c2feb0435a8e2f5545b8.setContent(html_4e9a256faaf3406ea27face1f43c5e44);
+                var html_63d7e3040cbc1e06f9d8c63d30c6d29e = $(`<div id="html_63d7e3040cbc1e06f9d8c63d30c6d29e" style="width: 100.0%; height: 100.0%;"><b>Sinaloa: Zona de Abasto de Mazatlán</b><br>Distancia a Tecomán: 541.5 km<br>Precio mediano (12 meses): <br>Fruterías y mayoristas de frutas y verduras a 5 km: 128</div>`)[0];
+                popup_94115efa657fd460760d1b9a567dcea1.setContent(html_63d7e3040cbc1e06f9d8c63d30c6d29e);
             
         
 
-        circle_marker_99038ffef544fa247e7094094cacb5df.bindPopup(popup_9e4f487604f8c2feb0435a8e2f5545b8)
+        circle_marker_ab14a8667bc112dc5f9f8e9a71166c56.bindPopup(popup_94115efa657fd460760d1b9a567dcea1)
         ;
 
         
     
     
-            circle_marker_99038ffef544fa247e7094094cacb5df.bindTooltip(
+            circle_marker_ab14a8667bc112dc5f9f8e9a71166c56.bindTooltip(
                 `<div>
                      Zona de Abasto de Mazatlán: 
                  </div>`,
@@ -852,36 +852,36 @@
             );
         
     
-            var poly_line_2355f535e7eecf4758ec66541865442b = L.polyline(
+            var poly_line_98b22fefbc9d5084729410485c277b22 = L.polyline(
                 [[18.9105028, -103.8735475], [27.4964889, -109.9327161]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_013d143bd1b8a46634c06fb92fc7c031 = L.circleMarker(
+            var circle_marker_29e5c2689d5f05bc8038a66a6c36b07f = L.circleMarker(
                 [27.4964889, -109.9327161],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#596740", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.1770641281021295, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_74b94c31fdc87539cdffb40ce447a8c5 = L.popup({
+        var popup_daad3e122bf98c4e09f47138a0f608ac = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_6ce47c0f945140e2c523499f54018b25 = $(`<div id="html_6ce47c0f945140e2c523499f54018b25" style="width: 100.0%; height: 100.0%;"><b>Sonora: Central de Abasto de Cd. Obregón</b><br>Distancia a Tecomán: 1129.7 km<br>Precio mediano (12 meses): 25.26 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 155</div>`)[0];
-                popup_74b94c31fdc87539cdffb40ce447a8c5.setContent(html_6ce47c0f945140e2c523499f54018b25);
+                var html_7f32e60ff22d8ff15e0e81a4801961ea = $(`<div id="html_7f32e60ff22d8ff15e0e81a4801961ea" style="width: 100.0%; height: 100.0%;"><b>Sonora: Central de Abasto de Cd. Obregón</b><br>Distancia a Tecomán: 1129.7 km<br>Precio mediano (12 meses): 25.26 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 155</div>`)[0];
+                popup_daad3e122bf98c4e09f47138a0f608ac.setContent(html_7f32e60ff22d8ff15e0e81a4801961ea);
             
         
 
-        circle_marker_013d143bd1b8a46634c06fb92fc7c031.bindPopup(popup_74b94c31fdc87539cdffb40ce447a8c5)
+        circle_marker_29e5c2689d5f05bc8038a66a6c36b07f.bindPopup(popup_daad3e122bf98c4e09f47138a0f608ac)
         ;
 
         
     
     
-            circle_marker_013d143bd1b8a46634c06fb92fc7c031.bindTooltip(
+            circle_marker_29e5c2689d5f05bc8038a66a6c36b07f.bindTooltip(
                 `<div>
                      Central de Abasto de Cd. Obregón: $25.26/kg
                  </div>`,
@@ -891,36 +891,36 @@
             );
         
     
-            var poly_line_8aae404efd1106486b0d356d69084c0d = L.polyline(
+            var poly_line_bd646dbbddd1b30ab2aa1cdbb7417ca1 = L.polyline(
                 [[18.9105028, -103.8735475], [29.0748997, -110.9585347]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_e34c832c048488e511d971bc00c2ac45 = L.circleMarker(
+            var circle_marker_43158a994b3b23ba42fcb51d0cf2a32c = L.circleMarker(
                 [29.0748997, -110.9585347],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#715840", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.583478966655516, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_b9e369abb52a09c0823502ef8f687a0a = L.popup({
+        var popup_1be3414a9160a5655915912c1c26f400 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_a504870c95ed00923d47a1dcfc1acba3 = $(`<div id="html_a504870c95ed00923d47a1dcfc1acba3" style="width: 100.0%; height: 100.0%;"><b>Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo</b><br>Distancia a Tecomán: 1330.5 km<br>Precio mediano (12 meses): 27.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 82</div>`)[0];
-                popup_b9e369abb52a09c0823502ef8f687a0a.setContent(html_a504870c95ed00923d47a1dcfc1acba3);
+                var html_7158fdb32c4003ce7164129031767786 = $(`<div id="html_7158fdb32c4003ce7164129031767786" style="width: 100.0%; height: 100.0%;"><b>Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo</b><br>Distancia a Tecomán: 1330.5 km<br>Precio mediano (12 meses): 27.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 82</div>`)[0];
+                popup_1be3414a9160a5655915912c1c26f400.setContent(html_7158fdb32c4003ce7164129031767786);
             
         
 
-        circle_marker_e34c832c048488e511d971bc00c2ac45.bindPopup(popup_b9e369abb52a09c0823502ef8f687a0a)
+        circle_marker_43158a994b3b23ba42fcb51d0cf2a32c.bindPopup(popup_1be3414a9160a5655915912c1c26f400)
         ;
 
         
     
     
-            circle_marker_e34c832c048488e511d971bc00c2ac45.bindTooltip(
+            circle_marker_43158a994b3b23ba42fcb51d0cf2a32c.bindTooltip(
                 `<div>
                      Mercado de Abasto Francisco I. Madero de Hermosillo: $27.50/kg
                  </div>`,
@@ -930,36 +930,36 @@
             );
         
     
-            var poly_line_3d36476b30dec672cd814f9429bf0f4e = L.polyline(
+            var poly_line_09226456caf8518aedf1ff0edc3d347a = L.polyline(
                 [[18.9105028, -103.8735475], [17.9878375, -92.9194161]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_274f285a2e4d16b79ff45301a03cd8b2 = L.circleMarker(
+            var circle_marker_fc4f0b94cfaeb2d0034cece84dfbd89b = L.circleMarker(
                 [17.9878375, -92.9194161],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3d7940", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.553697024481128, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_ae4b6bb415cfbf88f0aa9a9afd737312 = L.popup({
+        var popup_2465e0d89ee745a65cb8b1f6f98f0f1a = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_1bb8981717df4ebfad011611d597ef22 = $(`<div id="html_1bb8981717df4ebfad011611d597ef22" style="width: 100.0%; height: 100.0%;"><b>Tabasco: Central de Abasto de Villahermosa</b><br>Distancia a Tecomán: 1159.5 km<br>Precio mediano (12 meses): 22.67 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 413</div>`)[0];
-                popup_ae4b6bb415cfbf88f0aa9a9afd737312.setContent(html_1bb8981717df4ebfad011611d597ef22);
+                var html_3382d059cdb3f2536e1ded4080a53c67 = $(`<div id="html_3382d059cdb3f2536e1ded4080a53c67" style="width: 100.0%; height: 100.0%;"><b>Tabasco: Central de Abasto de Villahermosa</b><br>Distancia a Tecomán: 1159.5 km<br>Precio mediano (12 meses): 22.67 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 413</div>`)[0];
+                popup_2465e0d89ee745a65cb8b1f6f98f0f1a.setContent(html_3382d059cdb3f2536e1ded4080a53c67);
             
         
 
-        circle_marker_274f285a2e4d16b79ff45301a03cd8b2.bindPopup(popup_ae4b6bb415cfbf88f0aa9a9afd737312)
+        circle_marker_fc4f0b94cfaeb2d0034cece84dfbd89b.bindPopup(popup_2465e0d89ee745a65cb8b1f6f98f0f1a)
         ;
 
         
     
     
-            circle_marker_274f285a2e4d16b79ff45301a03cd8b2.bindTooltip(
+            circle_marker_fc4f0b94cfaeb2d0034cece84dfbd89b.bindTooltip(
                 `<div>
                      Central de Abasto de Villahermosa: $22.67/kg
                  </div>`,
@@ -969,36 +969,36 @@
             );
         
     
-            var poly_line_7c71a8c86271a2ed010c8e86ce72caf5 = L.polyline(
+            var poly_line_9d868f60fdee5b8559b5c1892deae3dd = L.polyline(
                 [[18.9105028, -103.8735475], [19.1903233, -96.1530275]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_22e60b799f8d2061c6233538a5661208 = L.circleMarker(
+            var circle_marker_49d3da9849859b534cd1f90fffbfae2e = L.circleMarker(
                 [19.1903233, -96.1530275],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3b7a40", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.55659322367271, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_e279e3d17b65d3d5bd570127e6fd3a98 = L.popup({
+        var popup_02f62d9bf293dc9339287afc93e7e261 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_bf4a84586acf415fe99d435cd704d41d = $(`<div id="html_bf4a84586acf415fe99d435cd704d41d" style="width: 100.0%; height: 100.0%;"><b>Veracruz: Mercado Malibrán</b><br>Distancia a Tecomán: 811.2 km<br>Precio mediano (12 meses): 22.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 679</div>`)[0];
-                popup_e279e3d17b65d3d5bd570127e6fd3a98.setContent(html_bf4a84586acf415fe99d435cd704d41d);
+                var html_e30accbb79881a414912609d73f19117 = $(`<div id="html_e30accbb79881a414912609d73f19117" style="width: 100.0%; height: 100.0%;"><b>Veracruz: Mercado Malibrán</b><br>Distancia a Tecomán: 811.2 km<br>Precio mediano (12 meses): 22.50 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 679</div>`)[0];
+                popup_02f62d9bf293dc9339287afc93e7e261.setContent(html_e30accbb79881a414912609d73f19117);
             
         
 
-        circle_marker_22e60b799f8d2061c6233538a5661208.bindPopup(popup_e279e3d17b65d3d5bd570127e6fd3a98)
+        circle_marker_49d3da9849859b534cd1f90fffbfae2e.bindPopup(popup_02f62d9bf293dc9339287afc93e7e261)
         ;
 
         
     
     
-            circle_marker_22e60b799f8d2061c6233538a5661208.bindTooltip(
+            circle_marker_49d3da9849859b534cd1f90fffbfae2e.bindTooltip(
                 `<div>
                      Mercado Malibrán: $22.50/kg
                  </div>`,
@@ -1008,36 +1008,36 @@
             );
         
     
-            var poly_line_ee46c11399610882b734f5a1627e0388 = L.polyline(
+            var poly_line_b18e2616ffacc948674f53b91b0bcd3e = L.polyline(
                 [[18.9105028, -103.8735475], [22.7760961, -102.5718364]],
                 {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#888", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.5, "smoothFactor": 1.0, "stroke": true, "weight": 1}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-            var circle_marker_788a41ec629573ed0c50addbe2796b8f = L.circleMarker(
+            var circle_marker_c37d87ee16a2c5b6c66f13a66f5bb2d1 = L.circleMarker(
                 [22.7760961, -102.5718364],
                 {"bubblingMouseEvents": true, "color": "#ffffff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d4740", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.472978670940745, "stroke": true, "weight": 1.5}
-            ).addTo(map_b36a53229a60e0f9aaaafdd23dd9ddd7);
+            ).addTo(map_184e681360f4ac8956d646ba296ef762);
         
     
-        var popup_97e68e0502f8671f5e1767e1dfcbf452 = L.popup({
+        var popup_bfda0475d55bd9852a92a58703c4f185 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_670f035d6591297d5bd542325dc09b75 = $(`<div id="html_670f035d6591297d5bd542325dc09b75" style="width: 100.0%; height: 100.0%;"><b>Zacatecas: Mercado de Abasto de Zacatecas</b><br>Distancia a Tecomán: 447.0 km<br>Precio mediano (12 meses): 30.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 200</div>`)[0];
-                popup_97e68e0502f8671f5e1767e1dfcbf452.setContent(html_670f035d6591297d5bd542325dc09b75);
+                var html_155bef4853afd96e6f1f1140dc051c6f = $(`<div id="html_155bef4853afd96e6f1f1140dc051c6f" style="width: 100.0%; height: 100.0%;"><b>Zacatecas: Mercado de Abasto de Zacatecas</b><br>Distancia a Tecomán: 447.0 km<br>Precio mediano (12 meses): 30.00 $/kg<br>Fruterías y mayoristas de frutas y verduras a 5 km: 200</div>`)[0];
+                popup_bfda0475d55bd9852a92a58703c4f185.setContent(html_155bef4853afd96e6f1f1140dc051c6f);
             
         
 
-        circle_marker_788a41ec629573ed0c50addbe2796b8f.bindPopup(popup_97e68e0502f8671f5e1767e1dfcbf452)
+        circle_marker_c37d87ee16a2c5b6c66f13a66f5bb2d1.bindPopup(popup_bfda0475d55bd9852a92a58703c4f185)
         ;
 
         
     
     
-            circle_marker_788a41ec629573ed0c50addbe2796b8f.bindTooltip(
+            circle_marker_c37d87ee16a2c5b6c66f13a66f5bb2d1.bindTooltip(
                 `<div>
                      Mercado de Abasto de Zacatecas: $30.00/kg
                  </div>`,
@@ -1047,7 +1047,7 @@
             );
         
     
-            map_b36a53229a60e0f9aaaafdd23dd9ddd7.fitBounds(
+            map_184e681360f4ac8956d646ba296ef762.fitBounds(
                 [[17.9878375, -110.9585347], [31.7464653, -92.9194161]],
                 {"padding": [20, 20]}
             );

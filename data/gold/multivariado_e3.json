@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T11:27:37",
+  "generado": "2026-12-10T14:31:27",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -38,7 +38,7 @@
     1.469,
     0.641,
     0.405,
-    0.169,
+    0.168,
     0.088
   ],
   "cargas": {
@@ -61,7 +61,7 @@
       "log_poblacion": 0.466
     },
     "CP3": {
-      "precio_mediano": 0.905,
+      "precio_mediano": 0.904,
       "volatilidad_cv": 0.302,
       "amplitud_estacional": 0.482,
       "pct_calibre5": 0.176,
@@ -84,7 +84,7 @@
       "amplitud_estacional": 0.109,
       "pct_calibre5": 0.253,
       "log_distancia_km": 0.405,
-      "log_comercios_5km": 0.204,
+      "log_comercios_5km": 0.205,
       "log_poblacion": -0.336
     },
     "CP6": {
@@ -99,7 +99,7 @@
     "CP7": {
       "precio_mediano": 0.174,
       "volatilidad_cv": -0.017,
-      "amplitud_estacional": -0.112,
+      "amplitud_estacional": -0.113,
       "pct_calibre5": -0.046,
       "log_distancia_km": 0.073,
       "log_comercios_5km": 0.175,
@@ -128,7 +128,7 @@
       "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
       "grupo": "Norte y Noroeste",
       "CP1": -1.077,
-      "CP2": -0.683,
+      "CP2": -0.684,
       "precio": 32.5,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -137,7 +137,7 @@
       "ciudad": "Chihuahua",
       "destino": "Chihuahua: Central de Abasto de Chihuahua",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.698,
+      "CP1": -0.697,
       "CP2": 1.816,
       "precio": 24.65,
       "cluster": "Lejanos y mejor pagados"
@@ -157,7 +157,7 @@
       "ciudad": "Torreón",
       "destino": "Coahuila: Central de Abasto de La Laguna, Torreón",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.771,
+      "CP1": -0.772,
       "CP2": -0.384,
       "precio": 24.03,
       "cluster": "Estables y baratos"
@@ -217,7 +217,7 @@
       "ciudad": "San Luis Potosí",
       "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
       "grupo": "Centro-Norte",
-      "CP1": -0.02,
+      "CP1": -0.019,
       "CP2": -0.332,
       "precio": 18.16,
       "cluster": "Estables y baratos"
@@ -257,7 +257,7 @@
       "ciudad": "Veracruz (Malibrán)",
       "destino": "Veracruz: Mercado Malibrán",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.042,
+      "CP1": -1.041,
       "CP2": 0.609,
       "precio": 20.2,
       "cluster": "Estables y baratos"
@@ -278,18 +278,18 @@
     "grupos": 3,
     "respuestas": 3,
     "wilks": {
-      "lambda": 0.5664,
+      "lambda": 0.5665,
       "F": 1.205,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3406
+      "p_valor": 0.3407
     },
     "pillai": {
       "traza": 0.467,
-      "F": 1.219,
+      "F": 1.218,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3312
+      "p_valor": 0.3313
     }
   },
   "anovas_separados": [
@@ -300,8 +300,8 @@
     },
     {
       "variable": "volatilidad_cv",
-      "F": 1.469,
-      "p_valor": 0.266
+      "F": 1.468,
+      "p_valor": 0.2661
     },
     {
       "variable": "amplitud_estacional",
