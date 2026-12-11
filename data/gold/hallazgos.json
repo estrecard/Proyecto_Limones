@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T14:31:08",
+  "generado": "2026-12-11T15:10:17",
   "calibre": "#5",
   "hallazgos": [
     {
@@ -14,41 +14,41 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-12-07",
-        "ultimo_precio": 21.44,
+        "ultimo_precio": 21.5,
         "pronostico": [
           {
             "semana": "2026-12-14",
             "h": 1,
-            "pronostico": 21.44,
-            "bajo80": 18.93,
-            "alto80": 23.71,
+            "pronostico": 21.5,
+            "bajo80": 18.99,
+            "alto80": 23.77,
             "mae": 1.38,
             "cobertura": 0.8
           },
           {
             "semana": "2026-12-21",
             "h": 2,
-            "pronostico": 21.44,
-            "bajo80": 17.38,
-            "alto80": 25.44,
+            "pronostico": 21.5,
+            "bajo80": 17.44,
+            "alto80": 25.5,
             "mae": 2.22,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-28",
             "h": 3,
-            "pronostico": 21.44,
-            "bajo80": 16.8,
-            "alto80": 25.87,
+            "pronostico": 21.5,
+            "bajo80": 16.86,
+            "alto80": 25.93,
             "mae": 2.92,
             "cobertura": 0.8
           },
           {
             "semana": "2027-01-04",
             "h": 4,
-            "pronostico": 21.44,
-            "bajo80": 14.54,
-            "alto80": 26.46,
+            "pronostico": 21.5,
+            "bajo80": 14.59,
+            "alto80": 26.52,
             "mae": 3.64,
             "cobertura": 0.8
           }
@@ -108,7 +108,7 @@
             "h": 4,
             "MAE": 4.33,
             "RMSE": 5.33,
-            "MAPE": 18.13
+            "MAPE": 18.14
           },
           {
             "metodo": "Semana pasada (ingenuo)",
@@ -192,7 +192,7 @@
             "h": 4,
             "MAE": 4.02,
             "RMSE": 4.94,
-            "MAPE": 16.79
+            "MAPE": 16.8
           }
         ]
       }
@@ -212,7 +212,7 @@
           -30.1,
           -8.4
         ],
-        "kruskal_p": 8.83e-11,
+        "kruskal_p": 9e-11,
         "por_anio": [
           {
             "anio": 2023,

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T14:31:27",
+  "generado": "2026-12-11T15:10:32",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -27,7 +27,7 @@
     0.3674,
     0.2366,
     0.2099,
-    0.0916,
+    0.0917,
     0.0578,
     0.0241,
     0.0126
@@ -36,7 +36,7 @@
     2.572,
     1.656,
     1.469,
-    0.641,
+    0.642,
     0.405,
     0.168,
     0.088
@@ -52,22 +52,22 @@
       "log_poblacion": 0.664
     },
     "CP2": {
-      "precio_mediano": -0.282,
+      "precio_mediano": -0.283,
       "volatilidad_cv": 0.142,
       "amplitud_estacional": 0.235,
       "pct_calibre5": -0.668,
       "log_distancia_km": 0.861,
-      "log_comercios_5km": -0.311,
-      "log_poblacion": 0.466
+      "log_comercios_5km": -0.31,
+      "log_poblacion": 0.467
     },
     "CP3": {
       "precio_mediano": 0.904,
       "volatilidad_cv": 0.302,
       "amplitud_estacional": 0.482,
-      "pct_calibre5": 0.176,
+      "pct_calibre5": 0.175,
       "log_distancia_km": 0.137,
       "log_comercios_5km": -0.511,
-      "log_poblacion": -0.129
+      "log_poblacion": -0.128
     },
     "CP4": {
       "precio_mediano": -0.027,
@@ -93,7 +93,7 @@
       "amplitud_estacional": -0.25,
       "pct_calibre5": 0.072,
       "log_distancia_km": 0.059,
-      "log_comercios_5km": -0.077,
+      "log_comercios_5km": -0.078,
       "log_poblacion": -0.045
     },
     "CP7": {
@@ -118,7 +118,7 @@
       "destino": "Aguascalientes: Centro Comercial Agropecuario de Aguascalientes",
       "grupo": "Centro-Norte",
       "CP1": 0.667,
-      "CP2": -0.504,
+      "CP2": -0.503,
       "precio": 18.63,
       "cluster": "Estables y baratos"
     },
@@ -128,7 +128,7 @@
       "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
       "grupo": "Norte y Noroeste",
       "CP1": -1.077,
-      "CP2": -0.684,
+      "CP2": -0.685,
       "precio": 32.5,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -137,8 +137,8 @@
       "ciudad": "Chihuahua",
       "destino": "Chihuahua: Central de Abasto de Chihuahua",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.697,
-      "CP2": 1.816,
+      "CP1": -0.698,
+      "CP2": 1.815,
       "precio": 24.65,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -147,8 +147,8 @@
       "ciudad": "Cd. Juárez",
       "destino": "Chihuahua: Mercado de Abasto de Cd. Juárez",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.131,
-      "CP2": 2.278,
+      "CP1": -0.132,
+      "CP2": 2.277,
       "precio": 26.0,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -167,8 +167,8 @@
       "ciudad": "Colima",
       "destino": "Colima: Centros de distribución de Colima",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.625,
-      "CP2": -3.412,
+      "CP1": -1.623,
+      "CP2": -3.413,
       "precio": 30.0,
       "cluster": "Estables y baratos"
     },
@@ -178,7 +178,7 @@
       "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
       "grupo": "Norte y Noroeste",
       "CP1": -0.093,
-      "CP2": -0.419,
+      "CP2": -0.42,
       "precio": 27.0,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -187,8 +187,8 @@
       "ciudad": "Guadalajara (F. Ángeles)",
       "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.242,
-      "CP2": -0.468,
+      "CP1": 3.243,
+      "CP2": -0.467,
       "precio": 19.1,
       "cluster": "Grandes y volátiles"
     },
@@ -197,7 +197,7 @@
       "ciudad": "Guadalajara (Abasto)",
       "destino": "Jalisco: Mercado de Abasto de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.576,
+      "CP1": 3.577,
       "CP2": -0.596,
       "precio": 25.57,
       "cluster": "Grandes y volátiles"
@@ -218,7 +218,7 @@
       "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
       "grupo": "Centro-Norte",
       "CP1": -0.019,
-      "CP2": -0.332,
+      "CP2": -0.331,
       "precio": 18.16,
       "cluster": "Estables y baratos"
     },
@@ -247,7 +247,7 @@
       "ciudad": "Villahermosa",
       "destino": "Tabasco: Central de Abasto de Villahermosa",
       "grupo": "Occidente y Golfo",
-      "CP1": -0.31,
+      "CP1": -0.311,
       "CP2": 1.167,
       "precio": 21.33,
       "cluster": "Estables y baratos"
@@ -257,8 +257,8 @@
       "ciudad": "Veracruz (Malibrán)",
       "destino": "Veracruz: Mercado Malibrán",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.041,
-      "CP2": 0.609,
+      "CP1": -1.042,
+      "CP2": 0.61,
       "precio": 20.2,
       "cluster": "Estables y baratos"
     },
@@ -278,18 +278,18 @@
     "grupos": 3,
     "respuestas": 3,
     "wilks": {
-      "lambda": 0.5665,
+      "lambda": 0.5664,
       "F": 1.205,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3407
+      "p_valor": 0.3405
     },
     "pillai": {
-      "traza": 0.467,
-      "F": 1.218,
+      "traza": 0.4671,
+      "F": 1.219,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3313
+      "p_valor": 0.3311
     }
   },
   "anovas_separados": [
@@ -300,8 +300,8 @@
     },
     {
       "variable": "volatilidad_cv",
-      "F": 1.468,
-      "p_valor": 0.2661
+      "F": 1.47,
+      "p_valor": 0.2658
     },
     {
       "variable": "amplitud_estacional",

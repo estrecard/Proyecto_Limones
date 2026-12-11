@@ -1,0 +1,14 @@
+{
+  "fuente": "sniim",
+  "archivo": "sniim_423_202612_20261211_151010.html",
+  "fecha_captura": "2026-12-11T15:10:10",
+  "url": "http://www.economia-sniim.gob.mx/NUEVO/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=01%2F12%2F2026&fechaFinal=11%2F12%2F2026&ProductoId=423&OrigenId=8&Origen=Colima&DestinoId=-1&Destino=Todos&PreciosPorId=2&RegistrosPorPagina=1000",
+  "producto_id": 423,
+  "producto": "Limón c/semilla sin clasificación",
+  "origen": "Colima",
+  "periodo_inicio": "2026-12-01",
+  "periodo_fin": "2026-12-11",
+  "registros": 33,
+  "paginas": 1,
+  "status_http": 200
+}
