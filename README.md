@@ -9,7 +9,21 @@ Tecnológico Nacional de México, campus Colima
 | Análisis Estadístico para Ciencia de Datos | Mtro. Joel |
 | Calidad en los Sistemas de Información | Mtra. Isis |
 
-**Integrante:** Liza la foránea (trabajo individual)
+**Integrante:** Estrella Elizabeth Cárdenas Cuevas (trabajo individual)
+
+> ### Análisis Estadístico (Mtro. Joel): dónde está todo
+> | Qué | Enlace |
+> |---|---|
+> | **Interfaz interactiva** (pronóstico, diseño de experimentos, multivariado y pruebas de hipótesis) | **[Laboratorio estadístico](https://estrecard.github.io/Proyecto_Limones/laboratorio.html)** |
+> | Tablero público del observatorio | [estrecard.github.io/Proyecto_Limones](https://estrecard.github.io/Proyecto_Limones/) |
+> | **Catálogo de las 29 pruebas de hipótesis** (H₀, estadístico, p, decisión) | [`docs/pruebas_estadisticas.md`](docs/pruebas_estadisticas.md) |
+> | E1 · Pronóstico (series de tiempo) | [`notebooks/E1_pronostico.ipynb`](notebooks/E1_pronostico.ipynb) |
+> | E2 · Diseño de experimentos (2³ con bloques, dos factores, 2⁴ vs 2⁴⁻¹) | [`notebooks/E2_experimento.ipynb`](notebooks/E2_experimento.ipynb) |
+> | E3 · Multivariado (Mardia, PCA, MANOVA) | [`notebooks/E3_multivariado.ipynb`](notebooks/E3_multivariado.ipynb) |
+> | Código de los análisis y sus pruebas automáticas | [`src/estadistica/`](src/estadistica/) · [`tests/test_estadistica.py`](tests/test_estadistica.py) · [`tests/test_laboratorio.py`](tests/test_laboratorio.py) |
+>
+> Las etiquetas `e1`, `e2` y `e3` se crearon antes de esta parte; la entrega de Análisis Estadístico está en la etiqueta
+> [`estadistica`](https://github.com/estrecard/Proyecto_Limones/tree/estadistica) y en la rama principal.
 
 ## ¿Qué es LimónLab Colima?
 

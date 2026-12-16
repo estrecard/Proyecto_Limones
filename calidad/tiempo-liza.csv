@@ -39,3 +39,5 @@ fecha,inicio,fin,interrupcion_min,delta_min,fase,actividad,comentarios
 2026-12-07,13:45,14:30,0,45,Codificación,Tablero: sección de Análisis Estadístico; pipeline; diccionario de datos de Oro,Estimado; incluye D30
 2026-12-07,14:30,15:15,0,45,Documentación,Fichas de entrega; relatorías; Min-Max contra Z-score; nota de la entrevista no realizada,Estimado
 2026-12-07,15:15,15:35,0,20,Pruebas,18 pruebas nuevas (estadística y diccionario) y batería completa,Estimado
+2026-12-16,00:00,01:30,0,90,Codificación,Interfaz interactiva docs/laboratorio.html (E1 E2 E3 y pruebas) y catálogo de pruebas de hipótesis src/estadistica/pruebas.py,Estimado; con asistencia de IA; retroalimentación del Mtro. Joel
+2026-12-16,01:30,02:00,0,30,Pruebas,7 pruebas automáticas nuevas (test_laboratorio.py) y revisión visual de las 4 pestañas,Estimado

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T19:35:01",
+  "generado": "2026-12-16T00:32:43",
   "calibre": "#5",
   "semanas": 207,
   "inicio": "2023-01-02",
@@ -59,13 +59,13 @@
   "errores": [
     {
       "modelo": "ARIMA(3, 0, 2)",
-      "MAE": 2.037,
-      "RMSE": 2.77,
-      "MAPE": 9.15,
-      "MAE_h1": 1.434,
-      "MAE_h2": 1.897,
-      "MAE_h3": 2.261,
-      "MAE_h4": 2.637
+      "MAE": 2.031,
+      "RMSE": 2.767,
+      "MAPE": 9.12,
+      "MAE_h1": 1.459,
+      "MAE_h2": 1.884,
+      "MAE_h3": 2.248,
+      "MAE_h4": 2.613
     },
     {
       "modelo": "Línea base: semana pasada",
@@ -158,5 +158,4351 @@
       "alto95": 28.91
     }
   ],
-  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.98/kg en las centrales de abasto; con 80 % de probabilidad, entre $19.31 y $23.84. Es un precio de referencia al mayoreo, no el que se paga en la huerta."
+  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.98/kg en las centrales de abasto; con 80 % de probabilidad, entre $19.31 y $23.84. Es un precio de referencia al mayoreo, no el que se paga en la huerta.",
+  "shapiro_residuos": {
+    "estadistico": 0.9922,
+    "p_valor": 0.3456,
+    "normales": true
+  },
+  "adf_diferencia": {
+    "estadistico": -6.231,
+    "p_valor": 0.0,
+    "rezagos": 1,
+    "criticos": {
+      "1%": -3.43,
+      "5%": -2.86,
+      "10%": -2.57
+    },
+    "estacionaria": true,
+    "n": 180
+  },
+  "historia": [
+    {
+      "semana": "2023-01-02",
+      "precio": 26.6
+    },
+    {
+      "semana": "2023-01-09",
+      "precio": 25.6
+    },
+    {
+      "semana": "2023-01-16",
+      "precio": 24.47
+    },
+    {
+      "semana": "2023-01-23",
+      "precio": 25.0
+    },
+    {
+      "semana": "2023-01-30",
+      "precio": 24.48
+    },
+    {
+      "semana": "2023-02-06",
+      "precio": 24.5
+    },
+    {
+      "semana": "2023-02-13",
+      "precio": 24.5
+    },
+    {
+      "semana": "2023-02-20",
+      "precio": 25.0
+    },
+    {
+      "semana": "2023-02-27",
+      "precio": 28.8
+    },
+    {
+      "semana": "2023-03-06",
+      "precio": 28.2
+    },
+    {
+      "semana": "2023-03-13",
+      "precio": 30.0
+    },
+    {
+      "semana": "2023-03-20",
+      "precio": 30.0
+    },
+    {
+      "semana": "2023-03-27",
+      "precio": 32.9
+    },
+    {
+      "semana": "2023-04-03",
+      "precio": 36.83
+    },
+    {
+      "semana": "2023-04-10",
+      "precio": 37.6
+    },
+    {
+      "semana": "2023-04-17",
+      "precio": 35.1
+    },
+    {
+      "semana": "2023-04-24",
+      "precio": 31.6
+    },
+    {
+      "semana": "2023-05-01",
+      "precio": 27.5
+    },
+    {
+      "semana": "2023-05-08",
+      "precio": 25.33
+    },
+    {
+      "semana": "2023-05-15",
+      "precio": 24.8
+    },
+    {
+      "semana": "2023-05-22",
+      "precio": 27.0
+    },
+    {
+      "semana": "2023-05-29",
+      "precio": 24.0
+    },
+    {
+      "semana": "2023-06-05",
+      "precio": 24.52
+    },
+    {
+      "semana": "2023-06-12",
+      "precio": 24.07
+    },
+    {
+      "semana": "2023-06-19",
+      "precio": 24.75
+    },
+    {
+      "semana": "2023-06-26",
+      "precio": 24.88
+    },
+    {
+      "semana": "2023-07-03",
+      "precio": 24.93
+    },
+    {
+      "semana": "2023-07-10",
+      "precio": 25.13
+    },
+    {
+      "semana": "2023-07-17",
+      "precio": 25.7
+    },
+    {
+      "semana": "2023-07-24",
+      "precio": 27.93
+    },
+    {
+      "semana": "2023-07-31",
+      "precio": 27.1
+    },
+    {
+      "semana": "2023-08-07",
+      "precio": 26.25
+    },
+    {
+      "semana": "2023-08-14",
+      "precio": 27.75
+    },
+    {
+      "semana": "2023-08-21",
+      "precio": 30.0
+    },
+    {
+      "semana": "2023-08-28",
+      "precio": 30.0
+    },
+    {
+      "semana": "2023-09-04",
+      "precio": 33.08
+    },
+    {
+      "semana": "2023-09-11",
+      "precio": 36.8
+    },
+    {
+      "semana": "2023-09-18",
+      "precio": 39.0
+    },
+    {
+      "semana": "2023-09-25",
+      "precio": 40.2
+    },
+    {
+      "semana": "2023-10-02",
+      "precio": 39.2
+    },
+    {
+      "semana": "2023-10-09",
+      "precio": 39.0
+    },
+    {
+      "semana": "2023-10-16",
+      "precio": 34.5
+    },
+    {
+      "semana": "2023-10-23",
+      "precio": 29.72
+    },
+    {
+      "semana": "2023-10-30",
+      "precio": 28.25
+    },
+    {
+      "semana": "2023-11-06",
+      "precio": 27.0
+    },
+    {
+      "semana": "2023-11-13",
+      "precio": 24.2
+    },
+    {
+      "semana": "2023-11-20",
+      "precio": 21.58
+    },
+    {
+      "semana": "2023-11-27",
+      "precio": 21.58
+    },
+    {
+      "semana": "2023-12-04",
+      "precio": 21.9
+    },
+    {
+      "semana": "2023-12-11",
+      "precio": 22.17
+    },
+    {
+      "semana": "2023-12-18",
+      "precio": 24.8
+    },
+    {
+      "semana": "2023-12-25",
+      "precio": 26.67
+    },
+    {
+      "semana": "2024-01-01",
+      "precio": 25.5
+    },
+    {
+      "semana": "2024-01-08",
+      "precio": 25.0
+    },
+    {
+      "semana": "2024-01-15",
+      "precio": 24.9
+    },
+    {
+      "semana": "2024-01-22",
+      "precio": 23.4
+    },
+    {
+      "semana": "2024-01-29",
+      "precio": 21.1
+    },
+    {
+      "semana": "2024-02-05",
+      "precio": 21.71
+    },
+    {
+      "semana": "2024-02-12",
+      "precio": 22.0
+    },
+    {
+      "semana": "2024-02-19",
+      "precio": 22.0
+    },
+    {
+      "semana": "2024-02-26",
+      "precio": 23.05
+    },
+    {
+      "semana": "2024-03-04",
+      "precio": 23.77
+    },
+    {
+      "semana": "2024-03-11",
+      "precio": 24.07
+    },
+    {
+      "semana": "2024-03-18",
+      "precio": 24.54
+    },
+    {
+      "semana": "2024-03-25",
+      "precio": 25.83
+    },
+    {
+      "semana": "2024-04-01",
+      "precio": 26.25
+    },
+    {
+      "semana": "2024-04-08",
+      "precio": 26.66
+    },
+    {
+      "semana": "2024-04-15",
+      "precio": 26.57
+    },
+    {
+      "semana": "2024-04-22",
+      "precio": 26.86
+    },
+    {
+      "semana": "2024-04-29",
+      "precio": 25.79
+    },
+    {
+      "semana": "2024-05-06",
+      "precio": 25.16
+    },
+    {
+      "semana": "2024-05-13",
+      "precio": 24.5
+    },
+    {
+      "semana": "2024-05-20",
+      "precio": 24.57
+    },
+    {
+      "semana": "2024-05-27",
+      "precio": 22.75
+    },
+    {
+      "semana": "2024-06-03",
+      "precio": 22.1
+    },
+    {
+      "semana": "2024-06-10",
+      "precio": 22.8
+    },
+    {
+      "semana": "2024-06-17",
+      "precio": 22.53
+    },
+    {
+      "semana": "2024-06-24",
+      "precio": 21.15
+    },
+    {
+      "semana": "2024-07-01",
+      "precio": 20.4
+    },
+    {
+      "semana": "2024-07-08",
+      "precio": 20.3
+    },
+    {
+      "semana": "2024-07-15",
+      "precio": 24.35
+    },
+    {
+      "semana": "2024-07-22",
+      "precio": 24.5
+    },
+    {
+      "semana": "2024-07-29",
+      "precio": 27.67
+    },
+    {
+      "semana": "2024-08-05",
+      "precio": 32.15
+    },
+    {
+      "semana": "2024-08-12",
+      "precio": 31.33
+    },
+    {
+      "semana": "2024-08-19",
+      "precio": 32.5
+    },
+    {
+      "semana": "2024-08-26",
+      "precio": 33.16
+    },
+    {
+      "semana": "2024-09-02",
+      "precio": 36.5
+    },
+    {
+      "semana": "2024-09-09",
+      "precio": 37.25
+    },
+    {
+      "semana": "2024-09-16",
+      "precio": 38.0
+    },
+    {
+      "semana": "2024-09-23",
+      "precio": 36.6
+    },
+    {
+      "semana": "2024-09-30",
+      "precio": 32.19
+    },
+    {
+      "semana": "2024-10-07",
+      "precio": 26.85
+    },
+    {
+      "semana": "2024-10-14",
+      "precio": 21.97
+    },
+    {
+      "semana": "2024-10-21",
+      "precio": 19.2
+    },
+    {
+      "semana": "2024-10-28",
+      "precio": 18.25
+    },
+    {
+      "semana": "2024-11-04",
+      "precio": 18.43
+    },
+    {
+      "semana": "2024-11-11",
+      "precio": 17.27
+    },
+    {
+      "semana": "2024-11-18",
+      "precio": 17.0
+    },
+    {
+      "semana": "2024-11-25",
+      "precio": 19.05
+    },
+    {
+      "semana": "2024-12-02",
+      "precio": 18.85
+    },
+    {
+      "semana": "2024-12-09",
+      "precio": 16.77
+    },
+    {
+      "semana": "2024-12-16",
+      "precio": 17.24
+    },
+    {
+      "semana": "2024-12-23",
+      "precio": 14.59
+    },
+    {
+      "semana": "2024-12-30",
+      "precio": 16.84
+    },
+    {
+      "semana": "2025-01-06",
+      "precio": 16.84
+    },
+    {
+      "semana": "2025-01-13",
+      "precio": 17.9
+    },
+    {
+      "semana": "2025-01-20",
+      "precio": 17.37
+    },
+    {
+      "semana": "2025-01-27",
+      "precio": 18.7
+    },
+    {
+      "semana": "2025-02-03",
+      "precio": 19.0
+    },
+    {
+      "semana": "2025-02-10",
+      "precio": 18.9
+    },
+    {
+      "semana": "2025-02-17",
+      "precio": 20.25
+    },
+    {
+      "semana": "2025-02-24",
+      "precio": 22.75
+    },
+    {
+      "semana": "2025-03-03",
+      "precio": 25.32
+    },
+    {
+      "semana": "2025-03-10",
+      "precio": 26.95
+    },
+    {
+      "semana": "2025-03-17",
+      "precio": 29.44
+    },
+    {
+      "semana": "2025-03-24",
+      "precio": 26.84
+    },
+    {
+      "semana": "2025-03-31",
+      "precio": 26.73
+    },
+    {
+      "semana": "2025-04-07",
+      "precio": 26.93
+    },
+    {
+      "semana": "2025-04-14",
+      "precio": 23.96
+    },
+    {
+      "semana": "2025-04-21",
+      "precio": 25.42
+    },
+    {
+      "semana": "2025-04-28",
+      "precio": 24.25
+    },
+    {
+      "semana": "2025-05-05",
+      "precio": 23.15
+    },
+    {
+      "semana": "2025-05-12",
+      "precio": 23.65
+    },
+    {
+      "semana": "2025-05-19",
+      "precio": 22.8
+    },
+    {
+      "semana": "2025-05-26",
+      "precio": 20.9
+    },
+    {
+      "semana": "2025-06-02",
+      "precio": 21.85
+    },
+    {
+      "semana": "2025-06-09",
+      "precio": 21.8
+    },
+    {
+      "semana": "2025-06-16",
+      "precio": 21.45
+    },
+    {
+      "semana": "2025-06-23",
+      "precio": 20.81
+    },
+    {
+      "semana": "2025-06-30",
+      "precio": 20.88
+    },
+    {
+      "semana": "2025-07-07",
+      "precio": 21.36
+    },
+    {
+      "semana": "2025-07-14",
+      "precio": 21.85
+    },
+    {
+      "semana": "2025-07-21",
+      "precio": 22.3
+    },
+    {
+      "semana": "2025-07-28",
+      "precio": 25.75
+    },
+    {
+      "semana": "2025-08-04",
+      "precio": 28.18
+    },
+    {
+      "semana": "2025-08-11",
+      "precio": 26.64
+    },
+    {
+      "semana": "2025-08-18",
+      "precio": 25.32
+    },
+    {
+      "semana": "2025-08-25",
+      "precio": 25.67
+    },
+    {
+      "semana": "2025-09-01",
+      "precio": 25.45
+    },
+    {
+      "semana": "2025-09-08",
+      "precio": 26.07
+    },
+    {
+      "semana": "2025-09-15",
+      "precio": 27.5
+    },
+    {
+      "semana": "2025-09-22",
+      "precio": 21.83
+    },
+    {
+      "semana": "2025-09-29",
+      "precio": 21.77
+    },
+    {
+      "semana": "2025-10-06",
+      "precio": 21.16
+    },
+    {
+      "semana": "2025-10-13",
+      "precio": 19.96
+    },
+    {
+      "semana": "2025-10-20",
+      "precio": 19.25
+    },
+    {
+      "semana": "2025-10-27",
+      "precio": 19.36
+    },
+    {
+      "semana": "2025-11-03",
+      "precio": 18.15
+    },
+    {
+      "semana": "2025-11-10",
+      "precio": 16.85
+    },
+    {
+      "semana": "2025-11-17",
+      "precio": 16.25
+    },
+    {
+      "semana": "2025-11-24",
+      "precio": 17.7
+    },
+    {
+      "semana": "2025-12-01",
+      "precio": 17.6
+    },
+    {
+      "semana": "2025-12-08",
+      "precio": 20.6
+    },
+    {
+      "semana": "2025-12-15",
+      "precio": 20.77
+    },
+    {
+      "semana": "2025-12-22",
+      "precio": 22.0
+    },
+    {
+      "semana": "2025-12-29",
+      "precio": 22.5
+    },
+    {
+      "semana": "2026-01-05",
+      "precio": 22.5
+    },
+    {
+      "semana": "2026-01-12",
+      "precio": 24.62
+    },
+    {
+      "semana": "2026-01-19",
+      "precio": 27.15
+    },
+    {
+      "semana": "2026-01-26",
+      "precio": 29.12
+    },
+    {
+      "semana": "2026-02-02",
+      "precio": 32.9
+    },
+    {
+      "semana": "2026-02-09",
+      "precio": 34.63
+    },
+    {
+      "semana": "2026-02-16",
+      "precio": 34.74
+    },
+    {
+      "semana": "2026-02-23",
+      "precio": 33.6
+    },
+    {
+      "semana": "2026-03-02",
+      "precio": 35.26
+    },
+    {
+      "semana": "2026-03-09",
+      "precio": 36.53
+    },
+    {
+      "semana": "2026-03-16",
+      "precio": 36.84
+    },
+    {
+      "semana": "2026-03-23",
+      "precio": 38.0
+    },
+    {
+      "semana": "2026-03-30",
+      "precio": 35.33
+    },
+    {
+      "semana": "2026-04-06",
+      "precio": 33.66
+    },
+    {
+      "semana": "2026-04-13",
+      "precio": 30.0
+    },
+    {
+      "semana": "2026-04-20",
+      "precio": 30.0
+    },
+    {
+      "semana": "2026-04-27",
+      "precio": 27.5
+    },
+    {
+      "semana": "2026-05-04",
+      "precio": 25.82
+    },
+    {
+      "semana": "2026-05-11",
+      "precio": 21.8
+    },
+    {
+      "semana": "2026-05-18",
+      "precio": 22.5
+    },
+    {
+      "semana": "2026-05-25",
+      "precio": 22.5
+    },
+    {
+      "semana": "2026-06-01",
+      "precio": 22.5
+    },
+    {
+      "semana": "2026-06-08",
+      "precio": 27.9
+    },
+    {
+      "semana": "2026-06-15",
+      "precio": 25.4
+    },
+    {
+      "semana": "2026-06-22",
+      "precio": 21.9
+    },
+    {
+      "semana": "2026-06-29",
+      "precio": 23.3
+    },
+    {
+      "semana": "2026-07-06",
+      "precio": 25.2
+    },
+    {
+      "semana": "2026-07-13",
+      "precio": 25.0
+    },
+    {
+      "semana": "2026-07-20",
+      "precio": 25.0
+    },
+    {
+      "semana": "2026-07-27",
+      "precio": 25.0
+    },
+    {
+      "semana": "2026-08-03",
+      "precio": 26.0
+    },
+    {
+      "semana": "2026-08-10",
+      "precio": 26.0
+    },
+    {
+      "semana": "2026-08-17",
+      "precio": 26.0
+    },
+    {
+      "semana": "2026-08-24",
+      "precio": 30.0
+    },
+    {
+      "semana": "2026-08-31",
+      "precio": 30.0
+    },
+    {
+      "semana": "2026-09-07",
+      "precio": 29.12
+    },
+    {
+      "semana": "2026-09-14",
+      "precio": 30.0
+    },
+    {
+      "semana": "2026-09-21",
+      "precio": 30.33
+    },
+    {
+      "semana": "2026-09-28",
+      "precio": 26.47
+    },
+    {
+      "semana": "2026-10-05",
+      "precio": 26.2
+    },
+    {
+      "semana": "2026-10-12",
+      "precio": 21.21
+    },
+    {
+      "semana": "2026-10-19",
+      "precio": 20.01
+    },
+    {
+      "semana": "2026-10-26",
+      "precio": 17.66
+    },
+    {
+      "semana": "2026-11-02",
+      "precio": 15.96
+    },
+    {
+      "semana": "2026-11-09",
+      "precio": 17.8
+    },
+    {
+      "semana": "2026-11-16",
+      "precio": 18.62
+    },
+    {
+      "semana": "2026-11-23",
+      "precio": 19.05
+    },
+    {
+      "semana": "2026-11-30",
+      "precio": 19.13
+    },
+    {
+      "semana": "2026-12-07",
+      "precio": 21.5
+    },
+    {
+      "semana": "2026-12-14",
+      "precio": 21.0
+    }
+  ],
+  "acf": [
+    1.0,
+    0.9411,
+    0.8418,
+    0.7109,
+    0.5627,
+    0.4152,
+    0.2744,
+    0.1417,
+    0.0176,
+    -0.0827,
+    -0.1579,
+    -0.2075,
+    -0.2367,
+    -0.2496,
+    -0.2485,
+    -0.2397,
+    -0.2249,
+    -0.199,
+    -0.1646,
+    -0.1197,
+    -0.0642,
+    0.0004,
+    0.0626,
+    0.1255,
+    0.1794,
+    0.2145,
+    0.2265,
+    0.2147,
+    0.1893,
+    0.1502,
+    0.1067
+  ],
+  "pacf": [
+    1.0,
+    0.9411,
+    -0.383,
+    -0.2486,
+    -0.1189,
+    0.0094,
+    -0.0329,
+    -0.0826,
+    -0.0978,
+    0.0819,
+    0.0441,
+    0.005,
+    -0.0551,
+    -0.0298,
+    0.0092,
+    -0.0326,
+    -0.0369,
+    0.0603,
+    0.0448,
+    0.0715,
+    0.0654,
+    0.0685,
+    -0.0331,
+    0.06,
+    -0.0325,
+    -0.0913,
+    -0.1,
+    -0.049,
+    0.0699,
+    0.0014,
+    0.0228
+  ],
+  "banda_acf": 0.1457,
+  "backtest": [
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-06-22",
+      "real": 21.9,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-06-22",
+      "real": 21.9,
+      "pronostico": 25.53
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 25.66
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 25.8
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.93
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-06-22",
+      "real": 21.9,
+      "pronostico": 25.61
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 25.79
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 26.09
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 27.11
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-06-22",
+      "real": 21.9,
+      "pronostico": 25.47
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 25.61
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 25.65
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.75
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-06-22",
+      "real": 21.9,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 20.61
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 19.31
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 18.02
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 16.72
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 22.72
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.02
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 24.05
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.31
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 21.31
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 21.08
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 21.12
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 21.41
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-06-29",
+      "real": 23.3,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 21.9
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.05
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 22.8
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 22.55
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 22.31
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.51
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 24.54
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.8
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 26.56
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.47
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 23.66
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 23.97
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 24.27
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-07-06",
+      "real": 25.2,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 23.3
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.76
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 26.33
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 26.89
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 27.46
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.94
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 27.19
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 27.98
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 27.52
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.72
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 26.16
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 26.69
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-07-13",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.28
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.55
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.82
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.1
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 26.42
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 27.19
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 26.73
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.08
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.29
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.56
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.77
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.94
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-07-20",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.17
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.34
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.51
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.69
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 26.05
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.6
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 24.92
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.62
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.21
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.4
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.56
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.7
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-07-27",
+      "real": 25.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.11
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.21
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.32
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 25.43
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 24.67
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 24.08
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.83
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.61
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.15
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.3
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.43
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 25.56
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-08-03",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 25.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.44
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.88
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 27.32
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 27.76
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 25.09
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.8
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 27.61
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 30.11
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.32
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.5
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.64
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.66
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-08-10",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.28
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.55
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.83
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 27.11
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 27.61
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 28.39
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 30.91
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 34.07
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.13
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.24
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.26
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.27
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-08-17",
+      "real": 26.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.17
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.35
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.52
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 26.69
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 27.1
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 29.6
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 32.71
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 35.32
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.09
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.1
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.11
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 26.07
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-08-24",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 26.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 31.59
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 33.19
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 34.79
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 36.38
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 31.93
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 35.03
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 37.64
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 37.55
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 30.76
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 31.02
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 31.03
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.67
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-08-31",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 31.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 32.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 32.99
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 33.99
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 33.45
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 36.08
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 35.94
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 36.02
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 30.11
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 30.08
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 29.71
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 29.28
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-09-07",
+      "real": 29.12,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 29.13
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 29.13
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 29.13
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 29.13
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 29.45
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 29.77
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.09
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 30.41
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 32.64
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 32.47
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 32.57
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 31.96
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 28.91
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 28.48
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 28.05
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 27.49
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-09-14",
+      "real": 30.0,
+      "pronostico": 29.12
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 29.12
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 29.12
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 29.12
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.52
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 31.04
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 31.56
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 32.08
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.39
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.44
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 29.83
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.6
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 29.78
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 29.41
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 28.87
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 28.29
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-09-21",
+      "real": 30.33,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 30.0
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.78
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 31.23
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 31.69
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 32.14
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.39
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 29.78
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.55
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 22.61
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.07
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 29.57
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 29.0
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 28.31
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-09-28",
+      "real": 26.47,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 30.33
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 25.36
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 24.25
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 23.14
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 22.03
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 26.55
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 23.23
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 19.2
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 17.23
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 25.3
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 24.52
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 23.79
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 23.42
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-10-05",
+      "real": 26.2,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 26.47
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 25.41
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 24.61
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 23.82
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 23.02
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 22.93
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 18.89
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 16.92
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 15.36
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 25.59
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 24.91
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 24.55
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 24.16
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-10-12",
+      "real": 21.21,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 26.2
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 18.86
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 16.5
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 14.14
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 11.78
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 17.39
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 15.43
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 13.88
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 11.26
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 20.35
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 19.13
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 19.36
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 19.04
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-10-19",
+      "real": 20.01,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 21.21
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 18.1
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 16.19
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 14.27
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 12.36
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 17.58
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 16.0
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 13.41
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 10.98
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 19.37
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 18.99
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 19.21
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 19.58
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-10-26",
+      "real": 17.66,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 20.01
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 15.58
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 13.51
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 11.44
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 9.37
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 16.07
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 13.47
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 11.05
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 10.9
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 17.59
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 17.34
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 18.38
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 18.91
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-11-02",
+      "real": 15.96,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 17.66
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 14.02
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 12.08
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 10.14
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 8.21
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 13.38
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 10.96
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 10.81
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 10.3
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 15.27
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 16.18
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 16.63
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 18.39
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-11-09",
+      "real": 17.8,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 15.96
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 17.2
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 16.61
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 16.02
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 15.43
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 14.55
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 14.4
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 13.89
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 14.19
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 18.41
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 19.46
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 20.52
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 21.82
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-11-16",
+      "real": 18.62,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 17.8
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 4,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 18.56
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 18.5
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 18.43
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 4,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 18.37
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 17.75
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 17.27
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 17.58
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 4,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.19
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 19.71
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 20.79
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 22.08
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 4,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 23.22
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-11-23",
+      "real": 19.05,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 4,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 18.62
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 3,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 19.17
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.29
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 3,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.42
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 18.37
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 18.67
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 3,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 20.32
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 20.5
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 21.36
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 3,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 22.95
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-11-30",
+      "real": 19.13,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 3,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.05
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.13
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 2,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.13
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.24
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 2,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.35
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.31
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 2,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 20.98
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.81
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 2,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 21.2
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-12-07",
+      "real": 21.5,
+      "pronostico": 19.13
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 2,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 19.13
+    },
+    {
+      "modelo": "Suavizamiento exponencial simple",
+      "h": 1,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 21.5
+    },
+    {
+      "modelo": "Holt (tendencia)",
+      "h": 1,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 22.45
+    },
+    {
+      "modelo": "Holt-Winters aditivo",
+      "h": 1,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 22.81
+    },
+    {
+      "modelo": "ARIMA(3, 0, 2)",
+      "h": 1,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 22.78
+    },
+    {
+      "modelo": "Línea base: semana pasada",
+      "h": 1,
+      "semana": "2026-12-14",
+      "real": 21.0,
+      "pronostico": 21.5
+    }
+  ]
 }

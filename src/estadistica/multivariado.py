@@ -211,7 +211,7 @@ def nombre_componente(cargas: pd.Series, umbral: float = 0.5) -> str:
         return "Inestabilidad del precio"
     if "log_distancia_km" in pos:
         return "Lejanía de Tecomán"
-    if "precio_mediano" in pos and "log_comercios_5km" in neg:
+    if "precio_mediano" in pos and cargas.get("log_comercios_5km", 0) <= -0.4:   # margen: la carga ronda −0.5 según los datos de la semana
         return "Precio alto con poca competencia"
     if "precio_mediano" in pos:
         return "Nivel de precio"

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T19:35:01",
+  "generado": "2026-12-16T00:36:49",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -109,7 +109,7 @@
   "nombres": {
     "CP1": "Mercado grande y volátil",
     "CP2": "Lejanía de Tecomán",
-    "CP3": "Nivel de precio"
+    "CP3": "Precio alto con poca competencia"
   },
   "puntos": [
     {

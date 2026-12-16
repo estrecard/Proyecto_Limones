@@ -26,10 +26,12 @@
 
 ## Análisis Estadístico
 
-*Entregado el 07/12/2026, con la fecha ampliada por el Mtro. Joel.*
+*Entregado el 07/12/2026, con la fecha ampliada por el Mtro. Joel. El 16/12/2026 se agregaron la interfaz interactiva y el catálogo de pruebas de hipótesis, según la retroalimentación del maestro.*
 
 | Criterio de la rúbrica | Evidencia (enlace) | Nota del equipo |
 |---|---|---|
+| **Interfaz interactiva** | [Laboratorio estadístico, pestaña E3](https://estrecard.github.io/Proyecto_Limones/laboratorio.html#e3) | Mapa CP1 × CP2 coloreado por clúster o región, con el perfil de cada mercado al dar clic; gráfica de sedimentación; cargas por componente; MANOVA |
+| **Pruebas de hipótesis** | [Catálogo](../pruebas_estadisticas.md) · [pestaña de pruebas](https://estrecard.github.io/Proyecto_Limones/laboratorio.html#pr) | Mardia (asimetría y curtosis), Wilks, Pillai y los ANOVA separados de comparación |
 | Matriz de datos, vector de medias, covarianza y correlación | [`notebooks/E3_multivariado.ipynb`](../../notebooks/E3_multivariado.ipynb), §0 y §1 · código: [`src/estadistica/multivariado.py`](../../src/estadistica/multivariado.py) | 16 mercados con al menos 100 semanas observadas × 7 variables: precio, volatilidad, amplitud estacional, % calibre #5, y log de distancia, comercios y población. Por qué se estandariza antes del PCA |
 | Normalidad multivariada | Mismo notebook, §2 | **Mardia:** asimetría p = 0.80, curtosis p = 0.11, no se rechaza. Q-Q de Mahalanobis contra χ²(7): ningún mercado pasa el percentil 97.5. Se advierte la baja potencia con n = 16, y por eso también se reporta Pillai |
 | Componentes principales | Mismo notebook, §3 | Gráfica de sedimentación y Kaiser: 3 componentes, 81 % de la varianza. Cargas con nombres de negocio: **CP1 "Mercado grande y volátil"**, **CP2 "Lejanía de Tecomán"**, **CP3 "Precio alto con poca competencia"**. Biplot. Mapa CP1 × CP2 publicado en el tablero |

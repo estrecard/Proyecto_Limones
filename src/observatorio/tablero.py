@@ -242,7 +242,7 @@ def seccion_estadistica() -> str:
                             tarjeta_experimento(e2) if e2 else ""] if t]
     if not tarjetas:
         return ""
-    return ('<h2>Análisis estadístico <small>los notebooks completos están en <a href="https://github.com/estrecard/Proyecto_Limones/tree/main/notebooks">notebooks/</a></small></h2>'
+    return ('<h2>Análisis estadístico <small>explóralo en el <a href="laboratorio.html">laboratorio interactivo</a> · notebooks en <a href="https://github.com/estrecard/Proyecto_Limones/tree/main/notebooks">notebooks/</a></small></h2>'
             f'<div class="grid2">{"".join(tarjetas)}</div>')
 
 
@@ -395,6 +395,8 @@ def generar() -> str:
 <style>{CSS}</style></head><body>
 <header><h1>LimónLab <span>Colima</span> · Observatorio del Limón</h1>
 <p class="sub">¿A qué precio se vende el limón de Colima en las centrales de abasto del país, y qué esperar en las próximas semanas?</p>
+<p class="sub"><a href="laboratorio.html" style="font-weight:600">→ Laboratorio estadístico interactivo</a>: pronóstico, diseño de experimentos,
+análisis multivariado y las pruebas de hipótesis del proyecto.</p>
 <div class="estado {'ok' if estado_ok else 'error'}">{'● Pipeline operando' if estado_ok else '● Revisar última ejecución'} ·
 última actualización {fecha_corta(ult.get('fecha_ejecucion'))} ({e(ult.get('modo', ''))})</div></header>
 <main>{kpis}

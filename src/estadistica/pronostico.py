@@ -101,6 +101,7 @@ def evaluar() -> dict:
     mitad = len(resid) // 2
     from scipy import stats
     levene = stats.levene(resid[:mitad], resid[mitad:])
+    shapiro = stats.shapiro(resid)
     pron = modelo.pronosticar(max(HORIZONTES))
     puntos = []
     for h in HORIZONTES:
@@ -125,6 +126,17 @@ def evaluar() -> dict:
                                               "p_valor": round(float(levene.pvalue), 4),
                                               "varianza_estable": bool(levene.pvalue > 0.05)},
         "pronostico": puntos, "frase_cliente": frase,
+        "shapiro_residuos": {"estadistico": round(float(shapiro.statistic), 4), "p_valor": round(float(shapiro.pvalue), 4),
+                             "normales": bool(shapiro.pvalue > 0.05)},
+        "adf_diferencia": S.adf(np.diff(entrenamiento)),
+        # --- para la interfaz interactiva (docs/laboratorio.html)
+        "historia": [{"semana": str(f.date()), "precio": round(float(v), 2)} for f, v in s.items()],
+        "acf": [round(float(v), 4) for v in S.acf(entrenamiento, 30)],
+        "pacf": [round(float(v), 4) for v in S.pacf(entrenamiento, 30)],
+        "banda_acf": round(float(S.banda_confianza(len(entrenamiento))), 4),
+        "backtest": [{"modelo": f.modelo, "h": int(f.h), "semana": str(s.index[int(f.origen) + int(f.h)].date()),
+                      "real": round(float(f.real), 2), "pronostico": round(float(f.pronostico), 2)}
+                     for f in r.itertuples()],
     }
     (ruta("gold") / "pronostico_e1.json").write_text(json.dumps(resultado, indent=2, ensure_ascii=False,
                                                                default=float), encoding="utf-8")

@@ -144,6 +144,15 @@ def main(argv=None):
             logger.error(f"Falló el análisis estadístico: {e}")
             bitacora["errores"].append(f"estadistica: {e}")
 
+        try:  # catálogo de pruebas de hipótesis + interfaz interactiva docs/laboratorio.html
+            from src.estadistica import pruebas
+            from src.observatorio import laboratorio
+            bitacora["pruebas_estadisticas"] = len(pruebas.generar())
+            laboratorio.generar()
+        except Exception as e:
+            logger.error(f"Falló el laboratorio estadístico: {e}")
+            bitacora["errores"].append(f"laboratorio: {e}")
+
         try:  # diccionario de datos de Oro, siempre al día con las columnas reales
             from src.publicacion import diccionario
             diccionario.generar()

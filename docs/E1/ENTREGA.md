@@ -29,7 +29,7 @@ se **genera automáticamente** en cada ejecución con los números reales de esa
 
 ## 1b. Análisis Estadístico — pronóstico (Mtro. Joel)
 
-*Entregado el 07/12/2026, con la fecha ampliada.* Notebook: [`notebooks/E1_pronostico.ipynb`](../../notebooks/E1_pronostico.ipynb) ·
+*Entregado el 07/12/2026, con la fecha ampliada; interfaz interactiva y catálogo de pruebas agregados el 16/12/2026, según la retroalimentación del maestro.* Notebook: [`notebooks/E1_pronostico.ipynb`](../../notebooks/E1_pronostico.ipynb) ·
 código: [`src/estadistica/series.py`](../../src/estadistica/series.py), [`pronostico.py`](../../src/estadistica/pronostico.py) ·
 resultado: [`data/gold/pronostico_e1.json`](../../data/gold/pronostico_e1.json), que se recalcula en cada ejecución del pipeline.
 
@@ -43,6 +43,8 @@ resultado: [`data/gold/pronostico_e1.json`](../../data/gold/pronostico_e1.json),
 | Selección con datos no vistos | §6 y §6.1 | Origen móvil, 26 semanas, horizontes 1–4. **ARIMA: MAE $2.31, RMSE $3.12, MAPE 10.2 %**, el mejor. Gana de 2 a 4 semanas también en ventanas de 52 y 100; a 1 semana empata con "semana pasada" |
 | Residuos del ganador | §7 | Ljung-Box p = 0.44 (ruido blanco), Levene p = 0.94 (varianza estable), Shapiro p = 0.30 |
 | Pronóstico para el cliente | §8 y tablero | Próxima semana ≈ $20.21/kg (80 %: $16.62–$22.47). Intervalos a partir de los errores reales del backtest |
+| **Interfaz interactiva** | [Laboratorio estadístico, pestaña E1](https://estrecard.github.io/Proyecto_Limones/laboratorio.html#e1) | Elegir modelo y horizonte (1–4 semanas) recalcula MAE, RMSE y MAPE contra "semana pasada"; pronóstico con bandas del 80 y 95 %; ACF/PACF; tabla AIC |
+| **Pruebas de hipótesis** | [Catálogo](../pruebas_estadisticas.md) · [pestaña de pruebas](https://estrecard.github.io/Proyecto_Limones/laboratorio.html#pr) | ADF en nivel y en diferencia, Ljung-Box, Levene y Shapiro de residuos: H₀, estadístico, p y decisión |
 
 Las pruebas (ADF con valores p de MacKinnon, ACF/PACF, suavizamiento, ARIMA por mínimos cuadrados condicionales y
 Ljung-Box) se programaron con numpy y scipy. Cada una se verifica con datos sintéticos de respuesta conocida en
