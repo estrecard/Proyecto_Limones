@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T00:32:43",
+  "generado": "2026-12-16T11:46:26",
   "calibre": "#5",
   "semanas": 207,
   "inicio": "2023-01-02",
@@ -59,13 +59,13 @@
   "errores": [
     {
       "modelo": "ARIMA(3, 0, 2)",
-      "MAE": 2.031,
-      "RMSE": 2.767,
-      "MAPE": 9.12,
-      "MAE_h1": 1.459,
-      "MAE_h2": 1.884,
-      "MAE_h3": 2.248,
-      "MAE_h4": 2.613
+      "MAE": 2.037,
+      "RMSE": 2.77,
+      "MAPE": 9.15,
+      "MAE_h1": 1.434,
+      "MAE_h2": 1.897,
+      "MAE_h3": 2.261,
+      "MAE_h4": 2.637
     },
     {
       "modelo": "Línea base: semana pasada",
@@ -3823,28 +3823,28 @@
       "h": 1,
       "semana": "2026-11-02",
       "real": 15.96,
-      "pronostico": 17.59
+      "pronostico": 17.69
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-11-09",
       "real": 17.8,
-      "pronostico": 17.34
+      "pronostico": 17.23
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 3,
       "semana": "2026-11-16",
       "real": 18.62,
-      "pronostico": 18.38
+      "pronostico": 18.32
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 4,
       "semana": "2026-11-23",
       "real": 19.05,
-      "pronostico": 18.91
+      "pronostico": 18.64
     },
     {
       "modelo": "Línea base: semana pasada",
@@ -4103,28 +4103,28 @@
       "h": 1,
       "semana": "2026-11-16",
       "real": 18.62,
-      "pronostico": 18.41
+      "pronostico": 18.93
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-11-23",
       "real": 19.05,
-      "pronostico": 19.46
+      "pronostico": 19.64
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 3,
       "semana": "2026-11-30",
       "real": 19.13,
-      "pronostico": 20.52
+      "pronostico": 21.18
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 4,
       "semana": "2026-12-07",
       "real": 21.5,
-      "pronostico": 21.82
+      "pronostico": 22.07
     },
     {
       "modelo": "Línea base: semana pasada",
@@ -4243,28 +4243,28 @@
       "h": 1,
       "semana": "2026-11-23",
       "real": 19.05,
-      "pronostico": 19.71
+      "pronostico": 19.29
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-11-30",
       "real": 19.13,
-      "pronostico": 20.79
+      "pronostico": 20.78
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 3,
       "semana": "2026-12-07",
       "real": 21.5,
-      "pronostico": 22.08
+      "pronostico": 21.67
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 4,
       "semana": "2026-12-14",
       "real": 21.0,
-      "pronostico": 23.22
+      "pronostico": 23.25
     },
     {
       "modelo": "Línea base: semana pasada",
@@ -4362,14 +4362,14 @@
       "h": 1,
       "semana": "2026-11-30",
       "real": 19.13,
-      "pronostico": 20.5
+      "pronostico": 20.51
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-12-07",
       "real": 21.5,
-      "pronostico": 21.36
+      "pronostico": 21.37
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
@@ -4446,14 +4446,14 @@
       "h": 1,
       "semana": "2026-12-07",
       "real": 21.5,
-      "pronostico": 19.81
+      "pronostico": 20.21
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-12-14",
       "real": 21.0,
-      "pronostico": 21.2
+      "pronostico": 21.26
     },
     {
       "modelo": "Línea base: semana pasada",

@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 15/12/2026 19:34.*
+*Generado automáticamente por `src/transform/gold.py` el 16/12/2026 11:46.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 
@@ -148,7 +148,7 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 | precio | 9.33 | 74.664 | 25.2474 | 8.2544 |
 | lluvia_30d_mm | 0.0 | 438.6 | 76.7129 | 100.2014 |
 | lluvia_semana_mm | 0.0 | 269.8 | 18.2887 | 33.9698 |
-| temp_media | 21.4 | 30.4714 | 26.2874 | 1.7551 |
+| temp_media | 21.4 | 30.4714 | 26.2873 | 1.7551 |
 | tipo_cambio | 16.5262 | 20.6838 | 18.2604 | 1.1299 |
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
