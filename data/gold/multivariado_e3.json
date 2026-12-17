@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T11:46:26",
+  "generado": "2026-12-17T05:55:43",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -13,14 +13,14 @@
   "mardia": {
     "n": 16,
     "p": 7,
-    "asimetria_b1p": 26.943,
-    "chi2_asimetria": 71.85,
+    "asimetria_b1p": 26.946,
+    "chi2_asimetria": 71.86,
     "gl_asimetria": 84,
-    "p_asimetria": 0.8251,
+    "p_asimetria": 0.8249,
     "curtosis_b2p": 53.786,
     "esperada_curtosis": 63,
     "z_curtosis": -1.642,
-    "p_curtosis": 0.1007,
+    "p_curtosis": 0.1006,
     "normal_multivariada": true
   },
   "varianza_explicada": [
@@ -29,7 +29,7 @@
     0.2095,
     0.0916,
     0.0574,
-    0.0237,
+    0.0238,
     0.0122
   ],
   "autovalores": [
@@ -37,7 +37,7 @@
     1.656,
     1.467,
     0.641,
-    0.401,
+    0.402,
     0.166,
     0.086
   ],
@@ -61,7 +61,7 @@
       "log_poblacion": 0.459
     },
     "CP3": {
-      "precio_mediano": 0.904,
+      "precio_mediano": 0.905,
       "volatilidad_cv": 0.312,
       "amplitud_estacional": 0.484,
       "pct_calibre5": 0.198,
@@ -118,7 +118,7 @@
       "destino": "Aguascalientes: Centro Comercial Agropecuario de Aguascalientes",
       "grupo": "Centro-Norte",
       "CP1": 0.68,
-      "CP2": -0.557,
+      "CP2": -0.558,
       "precio": 18.66,
       "cluster": "Estables y baratos"
     },
@@ -128,7 +128,7 @@
       "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
       "grupo": "Norte y Noroeste",
       "CP1": -1.129,
-      "CP2": -0.626,
+      "CP2": -0.625,
       "precio": 32.5,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -138,7 +138,7 @@
       "destino": "Chihuahua: Central de Abasto de Chihuahua",
       "grupo": "Norte y Noroeste",
       "CP1": -0.65,
-      "CP2": 1.85,
+      "CP2": 1.851,
       "precio": 24.6,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -147,8 +147,8 @@
       "ciudad": "Cd. Juárez",
       "destino": "Chihuahua: Mercado de Abasto de Cd. Juárez",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.136,
-      "CP2": 2.303,
+      "CP1": -0.135,
+      "CP2": 2.304,
       "precio": 26.0,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -157,7 +157,7 @@
       "ciudad": "Torreón",
       "destino": "Coahuila: Central de Abasto de La Laguna, Torreón",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.774,
+      "CP1": -0.773,
       "CP2": -0.396,
       "precio": 24.0,
       "cluster": "Estables y baratos"
@@ -207,7 +207,7 @@
       "ciudad": "Monterrey (Estrella)",
       "destino": "Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza",
       "grupo": "Norte y Noroeste",
-      "CP1": 1.703,
+      "CP1": 1.702,
       "CP2": 0.007,
       "precio": 25.0,
       "cluster": "Grandes y volátiles"
@@ -237,8 +237,8 @@
       "ciudad": "Hermosillo",
       "destino": "Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.169,
-      "CP2": 0.702,
+      "CP1": -0.168,
+      "CP2": 0.703,
       "precio": 26.2,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -257,7 +257,7 @@
       "ciudad": "Veracruz (Malibrán)",
       "destino": "Veracruz: Mercado Malibrán",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.015,
+      "CP1": -1.016,
       "CP2": 0.57,
       "precio": 20.2,
       "cluster": "Estables y baratos"
@@ -267,7 +267,7 @@
       "ciudad": "Zacatecas",
       "destino": "Zacatecas: Mercado de Abasto de Zacatecas",
       "grupo": "Centro-Norte",
-      "CP1": -2.02,
+      "CP1": -2.021,
       "CP2": -0.486,
       "precio": 24.4,
       "cluster": "Estables y baratos"
@@ -278,18 +278,18 @@
     "grupos": 3,
     "respuestas": 3,
     "wilks": {
-      "lambda": 0.5605,
+      "lambda": 0.5604,
       "F": 1.231,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3286
+      "p_valor": 0.3284
     },
     "pillai": {
-      "traza": 0.4744,
+      "traza": 0.4745,
       "F": 1.244,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3196
+      "p_valor": 0.3194
     }
   },
   "anovas_separados": [
@@ -300,8 +300,8 @@
     },
     {
       "variable": "volatilidad_cv",
-      "F": 1.497,
-      "p_valor": 0.26
+      "F": 1.498,
+      "p_valor": 0.2598
     },
     {
       "variable": "amplitud_estacional",
