@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 17/12/2026 05:55.*
+*Generado automáticamente por `src/transform/gold.py` el 18/12/2026 05:27.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 
@@ -9,11 +9,11 @@ Como todos los precios se pidieron en **$/kg calculado**, las presentaciones son
 
 | Concepto | Valor |
 |---|---|
-| Registros en Plata | 19551 |
-| Llaves únicas (fecha, mercado, calibre) | 15546 |
-| Llaves con varias presentaciones | 3046 |
+| Registros en Plata | 19568 |
+| Llaves únicas (fecha, mercado, calibre) | 15560 |
+| Llaves con varias presentaciones | 3048 |
 | Textos distintos en 'observaciones' | 17 |
-| Categorías después de normalizar | {'Sin observación': 19528, 'Baja': 10, 'Alza': 8, 'Otra': 5} |
+| Categorías después de normalizar | {'Sin observación': 19545, 'Baja': 10, 'Alza': 8, 'Otra': 5} |
 
 Otras resoluciones: comillas eliminadas de los nombres de mercado; texto libre de observaciones normalizado
 con expresiones regulares (corrige errores como "A LA ALAZA" o "a la alza") a *Alza / Baja / Otra*.
@@ -24,26 +24,26 @@ Se construyó el panel completo **día hábil × serie (mercado, calibre)** dent
 
 | Concepto | Valor |
 |---|---|
-| Días hábiles con publicación del SNIIM | 995 |
-| Celdas del panel | 16959 |
-| Celdas faltantes | 1413 (8.33 %) |
+| Días hábiles con publicación del SNIIM | 996 |
+| Celdas del panel | 16973 |
+| Celdas faltantes | 1413 (8.32 %) |
 
-**Faltantes por temporada (%):** {'Alta oferta (may-sep)': 8.75, 'Baja oferta (ene-abr)': 8.03, 'Transición (oct-dic)': 7.97}
+**Faltantes por temporada (%):** {'Alta oferta (may-sep)': 8.75, 'Baja oferta (ene-abr)': 8.03, 'Transición (oct-dic)': 7.94}
 
-**Faltantes por día de la semana (%):** {'Jueves': 10.61, 'Lunes': 11.27, 'Martes': 4.75, 'Miércoles': 10.39, 'Viernes': 4.84}
+**Faltantes por día de la semana (%):** {'Jueves': 10.57, 'Lunes': 11.27, 'Martes': 4.75, 'Miércoles': 10.39, 'Viernes': 4.84}
 
 **Pruebas:**
-- Independencia faltante × temporada (χ²): p = 0.215
-- Independencia faltante × día de la semana (χ²): p = 2.36e-40
-- Precio previo a un hueco vs. sin hueco (Mann-Whitney): p = 6.04e-07
+- Independencia faltante × temporada (χ²): p = 0.203
+- Independencia faltante × día de la semana (χ²): p = 3.25e-40
+- Precio previo a un hueco vs. sin hueco (Mann-Whitney): p = 5.54e-07
   (mediana 20.53 vs 23.90 $/kg)
 
 **Interpretación:**
-- **Temporada:** p = 0.215 → el porcentaje de faltantes **no** cambia de forma significativa entre temporadas.
-- **Día de la semana:** p = 2.36e-40 → los faltantes **dependen del día** (algunos mercados no reportan ciertos días). La falta depende de una variable observada, así que el mecanismo **no es MCAR** sino **MAR**.
-- **Precio antes del hueco:** p = 6.04e-07, mediana 20.53 vs 23.90 $/kg → los huecos aparecen cuando el precio venía **más bajo**: indicio de **MNAR** (el limón de Colima deja de llegar a ese mercado cuando no conviene enviarlo). Por eso los huecos largos **no se imputan**.
+- **Temporada:** p = 0.203 → el porcentaje de faltantes **no** cambia de forma significativa entre temporadas.
+- **Día de la semana:** p = 3.25e-40 → los faltantes **dependen del día** (algunos mercados no reportan ciertos días). La falta depende de una variable observada, así que el mecanismo **no es MCAR** sino **MAR**.
+- **Precio antes del hueco:** p = 5.54e-07, mediana 20.53 vs 23.90 $/kg → los huecos aparecen cuando el precio venía **más bajo**: indicio de **MNAR** (el limón de Colima deja de llegar a ese mercado cuando no conviene enviarlo). Por eso los huecos largos **no se imputan**.
 - **Conclusión:** los faltantes **no son MCAR**. Los huecos cortos se tratan como MAR (se pueden interpolar) y los huecos largos como posible MNAR (se dejan vacíos y se documentan).
-- Series más incompletas: {'Colima: Centros de distribución de Colima | Limón c/semilla # 5': 58.9, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 5': 58.2, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 3': 41.5, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 4': 4.3, 'Sinaloa: Zona de Abasto de Mazatlán | Limón c/semilla # 5': 3.9, 'Durango: Centro de Distribución y Abasto de Gómez Palacio | Limón c/semilla # 5': 3.6}
+- Series más incompletas: {'Colima: Centros de distribución de Colima | Limón c/semilla # 5': 58.9, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 5': 58.2, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 3': 41.4, 'Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 4': 4.3, 'Sinaloa: Zona de Abasto de Mazatlán | Limón c/semilla # 5': 3.9, 'Durango: Centro de Distribución y Abasto de Gómez Palacio | Limón c/semilla # 5': 3.6}
 
 **Otras fuentes:** Open-Meteo: 0 días faltantes (serie diaria completa). Banxico: fines de semana y festivos: el FIX no se publica (faltante estructural).
 
@@ -73,11 +73,11 @@ El precio del limón es muy estacional: una regla global marcaría como "atípic
 **Hallazgo:** el precio es "pegajoso" — el **76.5 %** de los residuos es exactamente 0 porque el mismo
 precio se repite varios días. Serie por serie, la MAD y el IQR valen 0, lo que hace inútiles ambos métodos
 (el Z robusto divide entre 0 y el IQR marcaría cualquier cambio de precio). Por eso la escala se estima con los
-**3654 residuos distintos de 0, juntando todas las series** (al ser porcentajes son comparables):
-mediana = 0.0 %, MAD = 6.67 %.
+**3659 residuos distintos de 0, juntando todas las series** (al ser porcentajes son comparables):
+mediana = 0.12 %, MAD = 6.79 %.
 
-- **Z-score robusto** (Iglewicz y Hoaglin, 1993): z = 0.6745·(x − mediana)/MAD; atípico si |z| > 3.5 (equivale a desviarse más de ~34.6 % de la tendencia).
-- **IQR de Tukey**: atípico fuera de [-27.0 %, 27.2 %].
+- **Z-score robusto** (Iglewicz y Hoaglin, 1993): z = 0.6745·(x − mediana)/MAD; atípico si |z| > 3.5 (equivale a desviarse más de ~35.4 % de la tendencia).
+- **IQR de Tukey**: atípico fuera de [-27.0 %, 27.3 %].
 
 **Tratamiento:** solo se corrige lo que **ambos** métodos marcan **y es aislado** (≤ 2 días seguidos): eso es ruido
 (error de captura o una venta puntual). Si la desviación se sostiene más días, es un **cambio de nivel real** del mercado:
@@ -86,9 +86,9 @@ se conserva en `precio_frec_original` (nada se borra).
 
 | Concepto | Valor |
 |---|---|
-| Registros diarios evaluados | 15546 |
+| Registros diarios evaluados | 15560 |
 | Marcados por Z robusto | 62 |
-| Marcados por IQR | 131 |
+| Marcados por IQR | 129 |
 | Marcados por ambos | 62 |
 | Persistentes (cambio de nivel, no se corrigen) | 59 |
 | Aislados (ruido, corregidos) | 3 (0.02 %) |
@@ -97,13 +97,13 @@ Ejemplos de valores corregidos:
 
 | Fecha | Mercado | Calibre | Precio reportado | Tendencia local | Z robusto |
 |---|---|---|---|---|---|
-| 28/02/2023 | Jalisco: Mercado Felipe Ángeles de Guadalajara | #5 | 40.0 | 20.0 | 10.12 |
-| 05/06/2023 | Sonora: Central de Abasto de Cd. Obregón | #5 | 35.68 | 22.89 | 5.65 |
-| 11/03/2025 | Jalisco: Mercado Felipe Ángeles de Guadalajara | #5 | 36.67 | 26.0 | 4.15 |
+| 28/02/2023 | Jalisco: Mercado Felipe Ángeles de Guadalajara | #5 | 40.0 | 20.0 | 9.92 |
+| 05/06/2023 | Sonora: Central de Abasto de Cd. Obregón | #5 | 35.68 | 22.89 | 5.54 |
+| 11/03/2025 | Jalisco: Mercado Felipe Ángeles de Guadalajara | #5 | 36.67 | 26.0 | 4.06 |
 
 ## 5. Reducción de datos
 
-- **Agregación:** de 15546 registros diarios a 3508 registros semanales (factor 4.4×). La semana es el horizonte que necesita el cliente.
+- **Agregación:** de 15560 registros diarios a 3508 registros semanales (factor 4.4×). La semana es el horizonte que necesita el cliente.
 - **Selección de variables:** se eliminan las constantes ["calidad (siempre 'Primera')", "origen (siempre 'Colima')", "seccion (siempre 'Frutas')", 'fuente'] y las técnicas ['fecha_captura', 'archivo_origen', 'producto_id', 'advertencias'] (se conservan en Plata para trazabilidad).
 - **Selección de series:** 19 series con al menos 26 semanas; descartadas por cortas: {'Aguascalientes: Central de Abasto de Aguascalientes | Limón c/semilla # 5': 1, 'Sinaloa: Zona de Abasto de Mazatlán | Limón c/semilla # 5': 22}.
 
@@ -145,11 +145,11 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 
 | Variable | Mín | Máx | Media | Desv. estándar |
 |---|---|---|---|---|
-| precio | 9.33 | 74.664 | 25.2474 | 8.2542 |
-| lluvia_30d_mm | 0.0 | 438.6 | 76.7129 | 100.2014 |
+| precio | 9.33 | 74.664 | 25.2473 | 8.2541 |
+| lluvia_30d_mm | 0.0 | 438.6 | 76.7077 | 100.2006 |
 | lluvia_semana_mm | 0.0 | 269.8 | 18.2887 | 33.9698 |
 | temp_media | 21.4 | 30.4714 | 26.2876 | 1.755 |
-| tipo_cambio | 16.5262 | 20.6838 | 18.2605 | 1.1301 |
+| tipo_cambio | 16.5262 | 20.6838 | 18.2606 | 1.1302 |
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
 los parámetros deben recalcularse solo con el periodo de entrenamiento para no filtrar información del futuro.

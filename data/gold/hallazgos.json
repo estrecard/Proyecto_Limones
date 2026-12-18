@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T05:55:30",
+  "generado": "2026-12-18T05:27:15",
   "calibre": "#5",
   "hallazgos": [
     {
@@ -14,41 +14,41 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-12-14",
-        "ultimo_precio": 21.0,
+        "ultimo_precio": 20.92,
         "pronostico": [
           {
             "semana": "2026-12-21",
             "h": 1,
-            "pronostico": 21.0,
-            "bajo80": 18.5,
-            "alto80": 23.27,
+            "pronostico": 20.92,
+            "bajo80": 18.42,
+            "alto80": 23.19,
             "mae": 1.36,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-28",
             "h": 2,
-            "pronostico": 21.0,
-            "bajo80": 16.94,
-            "alto80": 25.0,
+            "pronostico": 20.92,
+            "bajo80": 16.86,
+            "alto80": 24.92,
             "mae": 2.22,
             "cobertura": 0.81
           },
           {
             "semana": "2027-01-04",
             "h": 3,
-            "pronostico": 21.0,
-            "bajo80": 16.36,
-            "alto80": 25.43,
+            "pronostico": 20.92,
+            "bajo80": 16.28,
+            "alto80": 25.34,
             "mae": 2.94,
             "cobertura": 0.8
           },
           {
             "semana": "2027-01-11",
             "h": 4,
-            "pronostico": 21.0,
-            "bajo80": 14.09,
-            "alto80": 26.02,
+            "pronostico": 20.92,
+            "bajo80": 14.01,
+            "alto80": 25.93,
             "mae": 3.66,
             "cobertura": 0.8
           }
@@ -108,7 +108,7 @@
             "h": 4,
             "MAE": 4.36,
             "RMSE": 5.34,
-            "MAPE": 18.3
+            "MAPE": 18.29
           },
           {
             "metodo": "Semana pasada (ingenuo)",
@@ -136,7 +136,7 @@
             "h": 4,
             "MAE": 3.66,
             "RMSE": 4.53,
-            "MAPE": 15.28
+            "MAPE": 15.27
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
@@ -302,7 +302,7 @@
           },
           {
             "mes": 12,
-            "mediana": 20.88,
+            "mediana": 20.84,
             "semanas": 16
           }
         ]

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T05:55:43",
+  "generado": "2026-12-18T05:27:35",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -13,14 +13,14 @@
   "mardia": {
     "n": 16,
     "p": 7,
-    "asimetria_b1p": 26.946,
-    "chi2_asimetria": 71.86,
+    "asimetria_b1p": 26.95,
+    "chi2_asimetria": 71.87,
     "gl_asimetria": 84,
-    "p_asimetria": 0.8249,
-    "curtosis_b2p": 53.786,
+    "p_asimetria": 0.8247,
+    "curtosis_b2p": 53.787,
     "esperada_curtosis": 63,
     "z_curtosis": -1.642,
-    "p_curtosis": 0.1006,
+    "p_curtosis": 0.1007,
     "normal_multivariada": true
   },
   "varianza_explicada": [
@@ -55,7 +55,7 @@
       "precio_mediano": -0.255,
       "volatilidad_cv": 0.142,
       "amplitud_estacional": 0.246,
-      "pct_calibre5": -0.668,
+      "pct_calibre5": -0.667,
       "log_distancia_km": 0.864,
       "log_comercios_5km": -0.329,
       "log_poblacion": 0.459
@@ -65,7 +65,7 @@
       "volatilidad_cv": 0.312,
       "amplitud_estacional": 0.484,
       "pct_calibre5": 0.198,
-      "log_distancia_km": 0.112,
+      "log_distancia_km": 0.111,
       "log_comercios_5km": -0.497,
       "log_poblacion": -0.132
     },
@@ -94,7 +94,7 @@
       "pct_calibre5": 0.07,
       "log_distancia_km": 0.055,
       "log_comercios_5km": -0.082,
-      "log_poblacion": -0.042
+      "log_poblacion": -0.043
     },
     "CP7": {
       "precio_mediano": 0.172,
@@ -127,8 +127,8 @@
       "ciudad": "La Paz",
       "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
       "grupo": "Norte y Noroeste",
-      "CP1": -1.129,
-      "CP2": -0.625,
+      "CP1": -1.128,
+      "CP2": -0.624,
       "precio": 32.5,
       "cluster": "Lejanos y mejor pagados"
     },
@@ -168,7 +168,7 @@
       "destino": "Colima: Centros de distribución de Colima",
       "grupo": "Occidente y Golfo",
       "CP1": -1.652,
-      "CP2": -3.382,
+      "CP2": -3.381,
       "precio": 30.0,
       "cluster": "Estables y baratos"
     },
@@ -188,7 +188,7 @@
       "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
       "grupo": "Occidente y Golfo",
       "CP1": 3.264,
-      "CP2": -0.516,
+      "CP2": -0.517,
       "precio": 19.0,
       "cluster": "Grandes y volátiles"
     },
@@ -207,10 +207,10 @@
       "ciudad": "Monterrey (Estrella)",
       "destino": "Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza",
       "grupo": "Norte y Noroeste",
-      "CP1": 1.702,
+      "CP1": 1.701,
       "CP2": 0.007,
       "precio": 25.0,
-      "cluster": "Grandes y volátiles"
+      "cluster": "Lejanos y mejor pagados"
     },
     {
       "mercado": "Centro de Abasto de San Luis Potosí",
@@ -218,7 +218,7 @@
       "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
       "grupo": "Centro-Norte",
       "CP1": 0.003,
-      "CP2": -0.381,
+      "CP2": -0.382,
       "precio": 18.16,
       "cluster": "Estables y baratos"
     },
@@ -228,7 +228,7 @@
       "destino": "Sonora: Central de Abasto de Cd. Obregón",
       "grupo": "Norte y Noroeste",
       "CP1": -1.267,
-      "CP2": 0.733,
+      "CP2": 0.732,
       "precio": 21.05,
       "cluster": "Estables y baratos"
     },
@@ -237,7 +237,7 @@
       "ciudad": "Hermosillo",
       "destino": "Sonora: Mercado de Abasto Francisco I. Madero de Hermosillo",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.168,
+      "CP1": -0.167,
       "CP2": 0.703,
       "precio": 26.2,
       "cluster": "Lejanos y mejor pagados"
@@ -257,8 +257,8 @@
       "ciudad": "Veracruz (Malibrán)",
       "destino": "Veracruz: Mercado Malibrán",
       "grupo": "Occidente y Golfo",
-      "CP1": -1.016,
-      "CP2": 0.57,
+      "CP1": -1.017,
+      "CP2": 0.569,
       "precio": 20.2,
       "cluster": "Estables y baratos"
     },
@@ -278,18 +278,18 @@
     "grupos": 3,
     "respuestas": 3,
     "wilks": {
-      "lambda": 0.5604,
+      "lambda": 0.5605,
       "F": 1.231,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3284
+      "p_valor": 0.3286
     },
     "pillai": {
-      "traza": 0.4745,
+      "traza": 0.4744,
       "F": 1.244,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3194
+      "p_valor": 0.3196
     }
   },
   "anovas_separados": [
@@ -300,8 +300,8 @@
     },
     {
       "variable": "volatilidad_cv",
-      "F": 1.498,
-      "p_valor": 0.2598
+      "F": 1.497,
+      "p_valor": 0.2599
     },
     {
       "variable": "amplitud_estacional",
@@ -316,12 +316,12 @@
   },
   "clusteres": {
     "k": 3,
-    "silueta": 0.229,
-    "ward_kmeans_coinciden": 1.0,
+    "silueta": 0.227,
+    "ward_kmeans_coinciden": 0.9375,
     "tamanos": {
       "Estables y baratos": 8,
-      "Lejanos y mejor pagados": 5,
-      "Grandes y volátiles": 3
+      "Lejanos y mejor pagados": 6,
+      "Grandes y volátiles": 2
     }
   }
 }
