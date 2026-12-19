@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T05:27:15",
+  "generado": "2026-12-19T05:16:16",
   "calibre": "#5",
   "hallazgos": [
     {
@@ -14,41 +14,41 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-12-14",
-        "ultimo_precio": 20.92,
+        "ultimo_precio": 20.8,
         "pronostico": [
           {
             "semana": "2026-12-21",
             "h": 1,
-            "pronostico": 20.92,
-            "bajo80": 18.42,
-            "alto80": 23.19,
+            "pronostico": 20.8,
+            "bajo80": 18.3,
+            "alto80": 23.07,
             "mae": 1.36,
             "cobertura": 0.81
           },
           {
             "semana": "2026-12-28",
             "h": 2,
-            "pronostico": 20.92,
-            "bajo80": 16.86,
-            "alto80": 24.92,
+            "pronostico": 20.8,
+            "bajo80": 16.74,
+            "alto80": 24.8,
             "mae": 2.22,
             "cobertura": 0.81
           },
           {
             "semana": "2027-01-04",
             "h": 3,
-            "pronostico": 20.92,
-            "bajo80": 16.28,
-            "alto80": 25.34,
+            "pronostico": 20.8,
+            "bajo80": 16.16,
+            "alto80": 25.23,
             "mae": 2.94,
             "cobertura": 0.8
           },
           {
             "semana": "2027-01-11",
             "h": 4,
-            "pronostico": 20.92,
-            "bajo80": 14.01,
-            "alto80": 25.93,
+            "pronostico": 20.8,
+            "bajo80": 13.89,
+            "alto80": 25.82,
             "mae": 3.66,
             "cobertura": 0.8
           }
@@ -80,7 +80,7 @@
             "h": 4,
             "MAE": 4.0,
             "RMSE": 5.51,
-            "MAPE": 15.23
+            "MAPE": 15.22
           },
           {
             "metodo": "Promedio 4 semanas",
@@ -164,7 +164,7 @@
             "h": 4,
             "MAE": 3.79,
             "RMSE": 4.7,
-            "MAPE": 16.06
+            "MAPE": 16.07
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
@@ -192,7 +192,7 @@
             "h": 4,
             "MAE": 4.04,
             "RMSE": 4.95,
-            "MAPE": 16.9
+            "MAPE": 16.89
           }
         ]
       }
@@ -212,7 +212,7 @@
           -29.8,
           -10.0
         ],
-        "kruskal_p": 4.62e-11,
+        "kruskal_p": 4.38e-11,
         "por_anio": [
           {
             "anio": 2023,
@@ -302,7 +302,7 @@
           },
           {
             "mes": 12,
-            "mediana": 20.84,
+            "mediana": 20.78,
             "semanas": 16
           }
         ]

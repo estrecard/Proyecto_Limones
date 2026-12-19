@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T05:27:35",
+  "generado": "2026-12-19T05:16:36",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -13,20 +13,20 @@
   "mardia": {
     "n": 16,
     "p": 7,
-    "asimetria_b1p": 26.95,
+    "asimetria_b1p": 26.951,
     "chi2_asimetria": 71.87,
     "gl_asimetria": 84,
-    "p_asimetria": 0.8247,
+    "p_asimetria": 0.8246,
     "curtosis_b2p": 53.787,
     "esperada_curtosis": 63,
-    "z_curtosis": -1.642,
+    "z_curtosis": -1.641,
     "p_curtosis": 0.1007,
     "normal_multivariada": true
   },
   "varianza_explicada": [
     0.3689,
     0.2366,
-    0.2095,
+    0.2096,
     0.0916,
     0.0574,
     0.0238,
@@ -71,12 +71,12 @@
     },
     "CP4": {
       "precio_mediano": -0.027,
-      "volatilidad_cv": -0.269,
+      "volatilidad_cv": -0.268,
       "amplitud_estacional": -0.135,
       "pct_calibre5": 0.525,
       "log_distancia_km": 0.158,
       "log_comercios_5km": -0.222,
-      "log_poblacion": 0.448
+      "log_poblacion": 0.447
     },
     "CP5": {
       "precio_mediano": -0.074,
@@ -89,7 +89,7 @@
     },
     "CP6": {
       "precio_mediano": -0.042,
-      "volatilidad_cv": 0.294,
+      "volatilidad_cv": 0.295,
       "amplitud_estacional": -0.248,
       "pct_calibre5": 0.07,
       "log_distancia_km": 0.055,
@@ -137,7 +137,7 @@
       "ciudad": "Chihuahua",
       "destino": "Chihuahua: Central de Abasto de Chihuahua",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.65,
+      "CP1": -0.649,
       "CP2": 1.851,
       "precio": 24.6,
       "cluster": "Lejanos y mejor pagados"
@@ -187,7 +187,7 @@
       "ciudad": "Guadalajara (F. Ángeles)",
       "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.264,
+      "CP1": 3.263,
       "CP2": -0.517,
       "precio": 19.0,
       "cluster": "Grandes y volátiles"
@@ -197,7 +197,7 @@
       "ciudad": "Guadalajara (Abasto)",
       "destino": "Jalisco: Mercado de Abasto de Guadalajara",
       "grupo": "Occidente y Golfo",
-      "CP1": 3.581,
+      "CP1": 3.582,
       "CP2": -0.582,
       "precio": 25.13,
       "cluster": "Grandes y volátiles"
@@ -282,14 +282,14 @@
       "F": 1.231,
       "gl1": 6,
       "gl2": 22.0,
-      "p_valor": 0.3286
+      "p_valor": 0.3287
     },
     "pillai": {
-      "traza": 0.4744,
+      "traza": 0.4743,
       "F": 1.244,
       "gl1": 6.0,
       "gl2": 24.0,
-      "p_valor": 0.3196
+      "p_valor": 0.3197
     }
   },
   "anovas_separados": [
