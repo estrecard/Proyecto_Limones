@@ -1,55 +1,55 @@
 {
-  "generado": "2026-12-19T05:16:16",
+  "generado": "2026-12-22T06:46:42",
   "calibre": "#5",
   "hallazgos": [
     {
       "id": "H1",
       "titulo": "Entre los métodos simples, ninguno le gana al precio de la semana pasada",
       "pregunta": "¿Qué tan bien se puede anticipar el precio nacional del #5?",
-      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.36/kg a 1 semana (6 %) y ±$3.66/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
+      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.34/kg a 1 semana (6 %) y ±$3.64/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
       "incertidumbre": "El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de cada 10 semanas; a 4 semanas mide unos $12/kg de ancho: el pronóstico a un mes es orientativo, no una promesa.",
-      "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.4/kg) y tratar el mes siguiente como un rango, no como un número.",
+      "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.3/kg) y tratar el mes siguiente como un rango, no como un número.",
       "metodo": "Validación con origen móvil; MAE, RMSE y MAPE por horizonte; intervalo 80 % con percentiles de los errores.",
       "supuestos": "El futuro se parece al pasado reciente: un choque nuevo (helada, plaga, aranceles) queda fuera del rango.",
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
-        "ultima_semana": "2026-12-14",
-        "ultimo_precio": 20.8,
+        "ultima_semana": "2026-12-21",
+        "ultimo_precio": 19.79,
         "pronostico": [
           {
-            "semana": "2026-12-21",
-            "h": 1,
-            "pronostico": 20.8,
-            "bajo80": 18.3,
-            "alto80": 23.07,
-            "mae": 1.36,
-            "cobertura": 0.81
-          },
-          {
             "semana": "2026-12-28",
-            "h": 2,
-            "pronostico": 20.8,
-            "bajo80": 16.74,
-            "alto80": 24.8,
-            "mae": 2.22,
+            "h": 1,
+            "pronostico": 19.79,
+            "bajo80": 17.29,
+            "alto80": 21.94,
+            "mae": 1.34,
             "cobertura": 0.81
           },
           {
             "semana": "2027-01-04",
-            "h": 3,
-            "pronostico": 20.8,
-            "bajo80": 16.16,
-            "alto80": 25.23,
-            "mae": 2.94,
-            "cobertura": 0.8
+            "h": 2,
+            "pronostico": 19.79,
+            "bajo80": 15.73,
+            "alto80": 23.79,
+            "mae": 2.22,
+            "cobertura": 0.81
           },
           {
             "semana": "2027-01-11",
+            "h": 3,
+            "pronostico": 19.79,
+            "bajo80": 15.15,
+            "alto80": 24.22,
+            "mae": 2.92,
+            "cobertura": 0.8
+          },
+          {
+            "semana": "2027-01-18",
             "h": 4,
-            "pronostico": 20.8,
-            "bajo80": 13.89,
-            "alto80": 25.82,
-            "mae": 3.66,
+            "pronostico": 19.79,
+            "bajo80": 12.89,
+            "alto80": 24.81,
+            "mae": 3.64,
             "cobertura": 0.8
           }
         ],
@@ -57,128 +57,128 @@
           {
             "metodo": "Mismo periodo del año anterior",
             "h": 1,
-            "MAE": 4.21,
-            "RMSE": 5.68,
-            "MAPE": 16.49
-          },
-          {
-            "metodo": "Mismo periodo del año anterior",
-            "h": 2,
             "MAE": 4.14,
             "RMSE": 5.62,
             "MAPE": 16.05
           },
           {
             "metodo": "Mismo periodo del año anterior",
-            "h": 3,
+            "h": 2,
             "MAE": 4.07,
             "RMSE": 5.56,
             "MAPE": 15.61
           },
           {
             "metodo": "Mismo periodo del año anterior",
-            "h": 4,
+            "h": 3,
             "MAE": 4.0,
             "RMSE": 5.51,
             "MAPE": 15.22
           },
           {
+            "metodo": "Mismo periodo del año anterior",
+            "h": 4,
+            "MAE": 3.96,
+            "RMSE": 5.48,
+            "MAPE": 14.98
+          },
+          {
             "metodo": "Promedio 4 semanas",
             "h": 1,
-            "MAE": 2.32,
+            "MAE": 2.33,
             "RMSE": 2.97,
-            "MAPE": 9.61
+            "MAPE": 9.68
           },
           {
             "metodo": "Promedio 4 semanas",
             "h": 2,
-            "MAE": 3.06,
-            "RMSE": 3.84,
-            "MAPE": 12.71
+            "MAE": 3.09,
+            "RMSE": 3.86,
+            "MAPE": 12.87
           },
           {
             "metodo": "Promedio 4 semanas",
             "h": 3,
-            "MAE": 3.73,
-            "RMSE": 4.63,
-            "MAPE": 15.6
+            "MAE": 3.75,
+            "RMSE": 4.64,
+            "MAPE": 15.68
           },
           {
             "metodo": "Promedio 4 semanas",
             "h": 4,
-            "MAE": 4.36,
-            "RMSE": 5.34,
-            "MAPE": 18.29
+            "MAE": 4.38,
+            "RMSE": 5.35,
+            "MAPE": 18.36
           },
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 1,
-            "MAE": 1.36,
-            "RMSE": 1.87,
-            "MAPE": 5.65
+            "MAE": 1.34,
+            "RMSE": 1.85,
+            "MAPE": 5.52
           },
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 2,
             "MAE": 2.22,
             "RMSE": 2.83,
-            "MAPE": 9.21
+            "MAPE": 9.19
           },
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 3,
-            "MAE": 2.94,
-            "RMSE": 3.69,
-            "MAPE": 12.24
+            "MAE": 2.92,
+            "RMSE": 3.68,
+            "MAPE": 12.14
           },
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 4,
-            "MAE": 3.66,
-            "RMSE": 4.53,
-            "MAPE": 15.27
+            "MAE": 3.64,
+            "RMSE": 4.52,
+            "MAPE": 15.14
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 1,
-            "MAE": 1.73,
-            "RMSE": 2.24,
-            "MAPE": 7.22
+            "MAE": 1.69,
+            "RMSE": 2.22,
+            "MAPE": 7.03
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 2,
-            "MAE": 2.66,
-            "RMSE": 3.18,
-            "MAPE": 11.22
+            "MAE": 2.63,
+            "RMSE": 3.16,
+            "MAPE": 11.01
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 3,
-            "MAE": 3.24,
-            "RMSE": 3.99,
-            "MAPE": 13.63
+            "MAE": 3.2,
+            "RMSE": 3.96,
+            "MAPE": 13.41
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 4,
-            "MAE": 3.79,
-            "RMSE": 4.7,
-            "MAPE": 16.07
+            "MAE": 3.77,
+            "RMSE": 4.68,
+            "MAPE": 15.9
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
             "h": 1,
             "MAE": 1.84,
             "RMSE": 2.42,
-            "MAPE": 7.64
+            "MAPE": 7.62
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
             "h": 2,
-            "MAE": 2.68,
-            "RMSE": 3.35,
-            "MAPE": 11.1
+            "MAE": 2.7,
+            "RMSE": 3.36,
+            "MAPE": 11.19
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
@@ -192,7 +192,7 @@
             "h": 4,
             "MAE": 4.04,
             "RMSE": 4.95,
-            "MAPE": 16.89
+            "MAPE": 16.88
           }
         ]
       }
@@ -201,18 +201,18 @@
       "id": "H2",
       "titulo": "De octubre a diciembre el limón se paga menos",
       "pregunta": "¿El limón #5 se paga distinto de octubre a diciembre que el resto del año?",
-      "resultado": "En la mediana, de octubre a diciembre el precio nacional del #5 fue 21 % menor que de enero a septiembre.",
+      "resultado": "En la mediana, de octubre a diciembre el precio nacional del #5 fue 22 % menor que de enero a septiembre.",
       "incertidumbre": "Intervalo de confianza 95 % (bootstrap por bloques de 8 semanas): de -30 % a -10 %. Se cumplió en 3 de 4 años; en 2023 la diferencia fue pequeña o nula.",
       "recomendacion": "Para el productor: si puede escalonar cortes o almacenar, la venta de octubre a diciembre es la menos favorable; conviene negociar contratos antes de octubre.",
       "metodo": "Mediana por temporada; bootstrap por bloques; Kruskal-Wallis como apoyo; revisión año por año.",
       "supuestos": "Semanas autocorrelacionadas: por eso bootstrap por bloques. Kruskal-Wallis supone independencia, así que su p-valor se toma solo como apoyo, no como prueba principal.",
       "datos": {
-        "diferencia_pct": -21.5,
+        "diferencia_pct": -21.6,
         "ic95_pct": [
           -29.8,
-          -10.0
+          -9.7
         ],
-        "kruskal_p": 4.38e-11,
+        "kruskal_p": 2.02e-11,
         "por_anio": [
           {
             "anio": 2023,
@@ -237,13 +237,13 @@
           },
           {
             "anio": 2026,
-            "mediana_oct_dic": 19.13,
+            "mediana_oct_dic": 19.46,
             "mediana_ene_sep": 27.5,
-            "semanas_oct_dic": 11,
-            "diferencia_pct": -30.4
+            "semanas_oct_dic": 12,
+            "diferencia_pct": -29.2
           }
         ],
-        "semanas": 207,
+        "semanas": 208,
         "perfil_mensual": [
           {
             "mes": 1,
@@ -302,8 +302,8 @@
           },
           {
             "mes": 12,
-            "mediana": 20.78,
-            "semanas": 16
+            "mediana": 20.77,
+            "semanas": 17
           }
         ]
       }
@@ -330,11 +330,11 @@
         "mercados": [
           {
             "destino": "Aguascalientes: Centro Comercial Agropecuario de Aguascalientes",
-            "precio": 18.66,
+            "precio": 18.76,
             "distancia_km": 366.2,
             "comercios_5km": 746,
             "region": "Centro-Norte",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Baja California Sur: Unión de Comerciantes de La Paz",
@@ -350,7 +350,7 @@
             "distancia_km": 732.2,
             "comercios_5km": 276,
             "region": "Norte",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Colima: Centros de distribución de Colima",
@@ -362,27 +362,27 @@
           },
           {
             "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
-            "precio": 26.95,
+            "precio": 26.9,
             "distancia_km": 735.0,
             "comercios_5km": 171,
             "region": "Norte",
-            "semanas": 202
+            "semanas": 203
           },
           {
             "destino": "Jalisco: Mercado Felipe Ángeles de Guadalajara",
-            "precio": 19.0,
+            "precio": 18.97,
             "distancia_km": 202.6,
             "comercios_5km": 2093,
             "region": "Occidente",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Jalisco: Mercado de Abasto de Guadalajara",
-            "precio": 25.13,
+            "precio": 25.07,
             "distancia_km": 202.6,
             "comercios_5km": 2093,
             "region": "Occidente",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Nuevo León: Mercado de Abasto Estrella de San Nicolás de los Garza",
@@ -390,7 +390,7 @@
             "distancia_km": 839.0,
             "comercios_5km": 645,
             "region": "Norte",
-            "semanas": 206
+            "semanas": 207
           },
           {
             "destino": "San Luis Potosí: Centro de Abasto de San Luis Potosí",
@@ -398,7 +398,7 @@
             "distancia_km": 467.2,
             "comercios_5km": 462,
             "region": "Centro-Norte",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Sonora: Central de Abasto de Cd. Obregón",
@@ -414,7 +414,7 @@
             "distancia_km": 1330.5,
             "comercios_5km": 82,
             "region": "Noroeste",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Zacatecas: Mercado de Abasto de Zacatecas",
