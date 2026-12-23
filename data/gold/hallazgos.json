@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-22T06:46:42",
+  "generado": "2026-12-23T06:03:50",
   "calibre": "#5",
   "hallazgos": [
     {
       "id": "H1",
       "titulo": "Entre los métodos simples, ninguno le gana al precio de la semana pasada",
       "pregunta": "¿Qué tan bien se puede anticipar el precio nacional del #5?",
-      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.34/kg a 1 semana (6 %) y ±$3.64/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
+      "resultado": "De 5 métodos probados en 100 semanas, el mejor fue «Semana pasada (ingenuo)». Su error promedio es ±$1.34/kg a 1 semana (6 %) y ±$3.65/kg a 4 semanas (15 %). Repetir el patrón del año anterior fue el peor. Un modelo ARIMA (Análisis Estadístico, E1) sí lo supera de 2 a 4 semanas; a 1 semana, la semana pasada es igual o mejor.",
       "incertidumbre": "El rango publicado se calibró con los errores reales del backtest para contener el precio en 8 de cada 10 semanas; a 4 semanas mide unos $12/kg de ancho: el pronóstico a un mes es orientativo, no una promesa.",
       "recomendacion": "Usar el observatorio para decidir la próxima semana (error típico de $1.3/kg) y tratar el mes siguiente como un rango, no como un número.",
       "metodo": "Validación con origen móvil; MAE, RMSE y MAPE por horizonte; intervalo 80 % con percentiles de los errores.",
@@ -14,42 +14,42 @@
       "datos": {
         "mejor_metodo": "Semana pasada (ingenuo)",
         "ultima_semana": "2026-12-21",
-        "ultimo_precio": 19.79,
+        "ultimo_precio": 21.17,
         "pronostico": [
           {
             "semana": "2026-12-28",
             "h": 1,
-            "pronostico": 19.79,
-            "bajo80": 17.29,
-            "alto80": 21.94,
+            "pronostico": 21.17,
+            "bajo80": 18.67,
+            "alto80": 23.32,
             "mae": 1.34,
             "cobertura": 0.81
           },
           {
             "semana": "2027-01-04",
             "h": 2,
-            "pronostico": 19.79,
-            "bajo80": 15.73,
-            "alto80": 23.79,
+            "pronostico": 21.17,
+            "bajo80": 17.11,
+            "alto80": 25.17,
             "mae": 2.22,
             "cobertura": 0.81
           },
           {
             "semana": "2027-01-11",
             "h": 3,
-            "pronostico": 19.79,
-            "bajo80": 15.15,
-            "alto80": 24.22,
+            "pronostico": 21.17,
+            "bajo80": 16.53,
+            "alto80": 25.59,
             "mae": 2.92,
             "cobertura": 0.8
           },
           {
             "semana": "2027-01-18",
             "h": 4,
-            "pronostico": 19.79,
-            "bajo80": 12.89,
-            "alto80": 24.81,
-            "mae": 3.64,
+            "pronostico": 21.17,
+            "bajo80": 14.26,
+            "alto80": 26.18,
+            "mae": 3.65,
             "cobertura": 0.8
           }
         ],
@@ -78,9 +78,9 @@
           {
             "metodo": "Mismo periodo del año anterior",
             "h": 4,
-            "MAE": 3.96,
+            "MAE": 3.95,
             "RMSE": 5.48,
-            "MAPE": 14.98
+            "MAPE": 14.91
           },
           {
             "metodo": "Promedio 4 semanas",
@@ -106,9 +106,9 @@
           {
             "metodo": "Promedio 4 semanas",
             "h": 4,
-            "MAE": 4.38,
+            "MAE": 4.39,
             "RMSE": 5.35,
-            "MAPE": 18.36
+            "MAPE": 18.42
           },
           {
             "metodo": "Semana pasada (ingenuo)",
@@ -134,9 +134,9 @@
           {
             "metodo": "Semana pasada (ingenuo)",
             "h": 4,
-            "MAE": 3.64,
-            "RMSE": 4.52,
-            "MAPE": 15.14
+            "MAE": 3.65,
+            "RMSE": 4.53,
+            "MAPE": 15.21
           },
           {
             "metodo": "Semana pasada + cambio del año anterior",
@@ -162,9 +162,9 @@
           {
             "metodo": "Semana pasada + cambio del año anterior",
             "h": 4,
-            "MAE": 3.77,
-            "RMSE": 4.68,
-            "MAPE": 15.9
+            "MAE": 3.75,
+            "RMSE": 4.67,
+            "MAPE": 15.82
           },
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
@@ -190,9 +190,9 @@
           {
             "metodo": "Suavizamiento exponencial (α=0.5)",
             "h": 4,
-            "MAE": 4.04,
+            "MAE": 4.05,
             "RMSE": 4.95,
-            "MAPE": 16.88
+            "MAPE": 16.94
           }
         ]
       }
@@ -201,18 +201,18 @@
       "id": "H2",
       "titulo": "De octubre a diciembre el limón se paga menos",
       "pregunta": "¿El limón #5 se paga distinto de octubre a diciembre que el resto del año?",
-      "resultado": "En la mediana, de octubre a diciembre el precio nacional del #5 fue 22 % menor que de enero a septiembre.",
+      "resultado": "En la mediana, de octubre a diciembre el precio nacional del #5 fue 21 % menor que de enero a septiembre.",
       "incertidumbre": "Intervalo de confianza 95 % (bootstrap por bloques de 8 semanas): de -30 % a -10 %. Se cumplió en 3 de 4 años; en 2023 la diferencia fue pequeña o nula.",
       "recomendacion": "Para el productor: si puede escalonar cortes o almacenar, la venta de octubre a diciembre es la menos favorable; conviene negociar contratos antes de octubre.",
       "metodo": "Mediana por temporada; bootstrap por bloques; Kruskal-Wallis como apoyo; revisión año por año.",
       "supuestos": "Semanas autocorrelacionadas: por eso bootstrap por bloques. Kruskal-Wallis supone independencia, así que su p-valor se toma solo como apoyo, no como prueba principal.",
       "datos": {
-        "diferencia_pct": -21.6,
+        "diferencia_pct": -21.4,
         "ic95_pct": [
           -29.8,
           -9.7
         ],
-        "kruskal_p": 2.02e-11,
+        "kruskal_p": 2.34e-11,
         "por_anio": [
           {
             "anio": 2023,
@@ -237,10 +237,10 @@
           },
           {
             "anio": 2026,
-            "mediana_oct_dic": 19.46,
+            "mediana_oct_dic": 19.57,
             "mediana_ene_sep": 27.5,
             "semanas_oct_dic": 12,
-            "diferencia_pct": -29.2
+            "diferencia_pct": -28.8
           }
         ],
         "semanas": 208,
@@ -302,7 +302,7 @@
           },
           {
             "mes": 12,
-            "mediana": 20.77,
+            "mediana": 20.8,
             "semanas": 17
           }
         ]
@@ -358,7 +358,7 @@
             "distancia_km": 39.8,
             "comercios_5km": 169,
             "region": "Occidente",
-            "semanas": 207
+            "semanas": 208
           },
           {
             "destino": "Durango: Centro de Distribución y Abasto de Gómez Palacio",
