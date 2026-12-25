@@ -1,31 +1,31 @@
 {
-  "fecha": "24/12/2026 06:09",
+  "fecha": "25/12/2026 06:03",
   "conflictos": {
-    "registros_plata": 19638,
-    "llaves_unicas": 15618,
-    "llaves_con_varias_presentaciones": 3056,
+    "registros_plata": 19656,
+    "llaves_unicas": 15633,
+    "llaves_con_varias_presentaciones": 3058,
     "presentaciones": {
-      "Caja de 20 kg.": 6777,
-      "Caja de 15 kg.": 3560,
-      "Kilogramo": 3366,
-      "Arpilla de 15 kg.": 2582,
-      "Caja de 19 kg.": 2386,
-      "Caja de 13 kg.": 528,
+      "Caja de 20 kg.": 6783,
+      "Caja de 15 kg.": 3562,
+      "Kilogramo": 3370,
+      "Arpilla de 15 kg.": 2585,
+      "Caja de 19 kg.": 2388,
+      "Caja de 13 kg.": 529,
       "Arpilla de 13 kg.": 436,
       "Caja de 25 kg.": 3
     },
     "observaciones_texto_distintos": 17,
     "observaciones_categorias": {
-      "Sin observación": 19615,
+      "Sin observación": 19633,
       "Baja": 10,
       "Alza": 8,
       "Otra": 5
     }
   },
   "faltantes": {
-    "dias_habiles_calendario": 1000,
-    "celdas_panel": 17034,
-    "faltantes": 1416,
+    "dias_habiles_calendario": 1001,
+    "celdas_panel": 17050,
+    "faltantes": 1417,
     "pct_faltante": 8.31,
     "pct_por_temporada": {
       "Alta oferta (may-sep)": 8.75,
@@ -33,10 +33,10 @@
       "Transición (oct-dic)": 7.89
     },
     "pct_por_dia_semana": {
-      "Jueves": 10.6,
+      "Jueves": 10.55,
       "Lunes": 11.25,
       "Martes": 4.73,
-      "Miércoles": 10.37,
+      "Miércoles": 10.4,
       "Viernes": 4.82
     },
     "series_mas_incompletas": {
@@ -49,19 +49,19 @@
     },
     "pruebas": {
       "temporada": {
-        "chi2": 3.4,
+        "chi2": 3.44,
         "gl": 2,
-        "p_valor": 0.18252565141723062
+        "p_valor": 0.1795028743249408
       },
       "dia_semana": {
-        "chi2": 193.03,
+        "chi2": 192.72,
         "gl": 4,
-        "p_valor": 1.18510625659824e-40
+        "p_valor": 1.3787042642013733e-40
       },
       "precio_previo": {
         "mediana_antes_de_hueco": 20.53,
         "mediana_sin_hueco": 23.835,
-        "p_valor": 4.058386475870341e-07
+        "p_valor": 3.27253611147807e-07
       }
     },
     "faltantes_otras_fuentes": {
@@ -70,22 +70,22 @@
     }
   },
   "atipicos": {
-    "registros": 15618,
+    "registros": 15633,
     "pct_residuo_cero": 76.5,
     "residuos_distintos_de_cero": 3666,
     "mediana_pct": 0.12,
-    "mad_pct": 6.78,
+    "mad_pct": 6.79,
     "limites_iqr_pct": [
-      -26.9,
-      27.1
+      -27.0,
+      27.2
     ],
-    "umbral_z_pct": 35.3,
-    "marcados_z_robusto": 64,
-    "marcados_iqr": 133,
-    "marcados_ambos": 64,
-    "persistentes_no_corregidos": 59,
-    "marcados_ambos_corregidos": 5,
-    "pct_corregidos": 0.03,
+    "umbral_z_pct": 35.4,
+    "marcados_z_robusto": 65,
+    "marcados_iqr": 134,
+    "marcados_ambos": 65,
+    "persistentes_no_corregidos": 62,
+    "marcados_ambos_corregidos": 3,
+    "pct_corregidos": 0.02,
     "ejemplos": [
       {
         "fecha": "28/02/2023",
@@ -93,7 +93,7 @@
         "calibre": "#5",
         "precio_frec": 40.0,
         "tendencia_local": 20.0,
-        "z_robusto": 9.93
+        "z_robusto": 9.92
       },
       {
         "fecha": "05/06/2023",
@@ -101,23 +101,7 @@
         "calibre": "#5",
         "precio_frec": 35.68,
         "tendencia_local": 22.89,
-        "z_robusto": 5.55
-      },
-      {
-        "fecha": "18/12/2026",
-        "destino": "Colima: Centros de distribución de Colima",
-        "calibre": "#5",
-        "precio_frec": 32.0,
-        "tendencia_local": 21.0,
-        "z_robusto": 5.2
-      },
-      {
-        "fecha": "22/12/2026",
-        "destino": "Colima: Centros de distribución de Colima",
-        "calibre": "#5",
-        "precio_frec": 31.0,
-        "tendencia_local": 21.5,
-        "z_robusto": 4.38
+        "z_robusto": 5.54
       },
       {
         "fecha": "11/03/2025",
@@ -125,12 +109,12 @@
         "calibre": "#5",
         "precio_frec": 36.67,
         "tendencia_local": 26.0,
-        "z_robusto": 4.07
+        "z_robusto": 4.06
       }
     ]
   },
   "reduccion": {
-    "registros_diarios": 15618,
+    "registros_diarios": 15633,
     "registros_semanales": 3523,
     "factor_reduccion": 4.4,
     "series_validas": 19,
@@ -189,32 +173,32 @@
     "precio": {
       "min": 9.33,
       "max": 74.664,
-      "media": 25.2276,
-      "desv_std": 8.2435
+      "media": 25.232,
+      "desv_std": 8.2438
     },
     "lluvia_30d_mm": {
       "min": 0.0,
       "max": 438.6,
-      "media": 76.7671,
-      "desv_std": 99.9902
+      "media": 76.7676,
+      "desv_std": 99.9903
     },
     "lluvia_semana_mm": {
       "min": 0.0,
       "max": 269.8,
-      "media": 18.2113,
-      "desv_std": 33.9176
+      "media": 18.2117,
+      "desv_std": 33.9174
     },
     "temp_media": {
       "min": 21.4,
       "max": 30.4714,
-      "media": 26.2858,
-      "desv_std": 1.7515
+      "media": 26.2863,
+      "desv_std": 1.7514
     },
     "tipo_cambio": {
       "min": 16.5262,
       "max": 20.6838,
-      "media": 18.268,
-      "desv_std": 1.1335
+      "media": 18.2679,
+      "desv_std": 1.1334
     }
   },
   "normalizacion_comparacion": {
