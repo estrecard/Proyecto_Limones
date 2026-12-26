@@ -1,5 +1,5 @@
 {
-  "fecha": "25/12/2026 06:03",
+  "fecha": "26/12/2026 05:56",
   "conflictos": {
     "registros_plata": 19656,
     "llaves_unicas": 15633,
@@ -143,14 +143,14 @@
   },
   "integracion": {
     "filas": 3523,
-    "semanas_sin_clima": 15,
+    "semanas_sin_clima": 0,
     "semanas_sin_tipo_cambio": 0,
     "con_variables_geo": true
   },
   "discretizacion": {
     "lluvia_30d_cortes_mm": [
       4.1,
-      86.9
+      89.1
     ],
     "precio_cortes_kg": [
       20.8,
@@ -179,20 +179,20 @@
     "lluvia_30d_mm": {
       "min": 0.0,
       "max": 438.6,
-      "media": 76.7676,
-      "desv_std": 99.9903
+      "media": 76.8269,
+      "desv_std": 99.7812
     },
     "lluvia_semana_mm": {
       "min": 0.0,
       "max": 269.8,
-      "media": 18.2117,
-      "desv_std": 33.9174
+      "media": 18.1342,
+      "desv_std": 33.8659
     },
     "temp_media": {
       "min": 21.4,
       "max": 30.4714,
-      "media": 26.2863,
-      "desv_std": 1.7514
+      "media": 26.2893,
+      "desv_std": 1.7483
     },
     "tipo_cambio": {
       "min": 16.5262,
@@ -214,24 +214,24 @@
       "asimetria": 1.63,
       "minmax_rango_central": 0.298,
       "minmax_mediana": 0.058,
-      "z_pct_fuera_de_3": 2.45,
+      "z_pct_fuera_de_3": 2.44,
       "z_min": -0.77,
-      "z_max": 3.62
+      "z_max": 3.63
     },
     "lluvia_semana_mm": {
-      "asimetria": 3.42,
-      "minmax_rango_central": 0.083,
+      "asimetria": 3.43,
+      "minmax_rango_central": 0.079,
       "minmax_mediana": 0.008,
-      "z_pct_fuera_de_3": 2.0,
+      "z_pct_fuera_de_3": 1.99,
       "z_min": -0.54,
-      "z_max": 7.42
+      "z_max": 7.43
     },
     "temp_media": {
-      "asimetria": -0.23,
+      "asimetria": -0.24,
       "minmax_rango_central": 0.309,
       "minmax_mediana": 0.561,
       "z_pct_fuera_de_3": 0.0,
-      "z_min": -2.79,
+      "z_min": -2.8,
       "z_max": 2.39
     },
     "tipo_cambio": {

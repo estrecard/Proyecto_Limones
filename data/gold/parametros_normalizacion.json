@@ -8,20 +8,20 @@
   "lluvia_30d_mm": {
     "min": 0.0,
     "max": 438.6,
-    "media": 76.7676,
-    "desv_std": 99.9903
+    "media": 76.8269,
+    "desv_std": 99.7812
   },
   "lluvia_semana_mm": {
     "min": 0.0,
     "max": 269.8,
-    "media": 18.2117,
-    "desv_std": 33.9174
+    "media": 18.1342,
+    "desv_std": 33.8659
   },
   "temp_media": {
     "min": 21.4,
     "max": 30.4714,
-    "media": 26.2863,
-    "desv_std": 1.7514
+    "media": 26.2893,
+    "desv_std": 1.7483
   },
   "tipo_cambio": {
     "min": 16.5262,

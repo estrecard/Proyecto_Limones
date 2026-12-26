@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 25/12/2026 06:03.*
+*Generado automáticamente por `src/transform/gold.py` el 26/12/2026 05:56.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 
@@ -121,7 +121,7 @@ Ejemplos de valores corregidos:
 | Concepto | Valor |
 |---|---|
 | Filas integradas | 3523 |
-| Semanas sin clima | 15 |
+| Semanas sin clima | 0 |
 | Semanas sin tipo de cambio | 0 |
 
 Las semanas sin clima corresponden a la semana más reciente: Open-Meteo publica el reanálisis con ~5 días de retraso,
@@ -136,7 +136,7 @@ así que esos valores se completan solos en la siguiente ejecución automática.
 | Producto | calibre (#3, #4, #5, S/C) → **tamaño** (Mediano, Grande, Sin clasificar) |
 
 Discretización por terciles:
-- `lluvia_30d_nivel`: Baja / Media / Alta, cortes en [4.1, 86.9] mm.
+- `lluvia_30d_nivel`: Baja / Media / Alta, cortes en [4.1, 89.1] mm.
 - `precio_nivel`: Bajo / Medio / Alto, cortes en [20.8, 27.33] $/kg.
 
 ## 8. Normalización y estandarización
@@ -146,9 +146,9 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 | Variable | Mín | Máx | Media | Desv. estándar |
 |---|---|---|---|---|
 | precio | 9.33 | 74.664 | 25.232 | 8.2438 |
-| lluvia_30d_mm | 0.0 | 438.6 | 76.7676 | 99.9903 |
-| lluvia_semana_mm | 0.0 | 269.8 | 18.2117 | 33.9174 |
-| temp_media | 21.4 | 30.4714 | 26.2863 | 1.7514 |
+| lluvia_30d_mm | 0.0 | 438.6 | 76.8269 | 99.7812 |
+| lluvia_semana_mm | 0.0 | 269.8 | 18.1342 | 33.8659 |
+| temp_media | 21.4 | 30.4714 | 26.2893 | 1.7483 |
 | tipo_cambio | 16.5262 | 20.6838 | 18.2679 | 1.1334 |
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
@@ -162,9 +162,9 @@ Se midió con los datos de esta ejecución:
 | Variable | Asimetría | Min-Max: mediana | Min-Max: ancho del 50 % central | Z-score: rango | Z-score: % con &#124;z&#124; > 3 |
 |---|---|---|---|---|---|
 | precio | 1.26 | 0.225 | 0.164 | -1.93 a 6.0 | 1.12 % |
-| lluvia_30d_mm | 1.63 | 0.058 | 0.298 | -0.77 a 3.62 | 2.45 % |
-| lluvia_semana_mm | 3.42 | 0.008 | 0.083 | -0.54 a 7.42 | 2.0 % |
-| temp_media | -0.23 | 0.561 | 0.309 | -2.79 a 2.39 | 0.0 % |
+| lluvia_30d_mm | 1.63 | 0.058 | 0.298 | -0.77 a 3.63 | 2.44 % |
+| lluvia_semana_mm | 3.43 | 0.008 | 0.079 | -0.54 a 7.43 | 1.99 % |
+| temp_media | -0.24 | 0.561 | 0.309 | -2.8 a 2.39 | 0.0 % |
 | tipo_cambio | 0.53 | 0.386 | 0.399 | -1.54 a 2.13 | 0.0 % |
 
 **Cómo leer la tabla:**

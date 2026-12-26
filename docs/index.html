@@ -47,7 +47,7 @@ a{color:var(--series-1)}
 <p class="sub"><a href="laboratorio.html" style="font-weight:600">→ Laboratorio estadístico interactivo</a>: pronóstico, diseño de experimentos,
 análisis multivariado y las pruebas de hipótesis del proyecto.</p>
 <div class="estado ok">● Pipeline operando ·
-última actualización 25/12/2026 06:03 (incremental)</div></header>
+última actualización 26/12/2026 05:55 (incremental)</div></header>
 <main><div class="kpis">
 <div class="kpi"><div class="l">Precio nacional limón #5 · semana del 21/12</div>
 <div class="v">$21.50<small style="font-size:15px">/kg</small></div>
@@ -55,7 +55,7 @@ análisis multivariado y las pruebas de hipótesis del proyecto.</p>
 <div class="kpi"><div class="l">Próxima semana (rango 80 %)</div><div class="v">$19–24</div>
 <div class="d">error típico ±$1.34/kg en el backtest</div></div>
 <div class="kpi"><div class="l">Pasaron la puerta de calidad</div><div class="v">99.99 %</div>
-<div class="d">22,106 registros · 1 en cuarentena</div></div>
+<div class="d">22,107 registros · 1 en cuarentena</div></div>
 <div class="kpi"><div class="l">Datos rastreables hasta su archivo original</div><div class="v">100.0 %</div>
 <div class="d">3523 filas de Oro revisadas</div></div></div>
 
@@ -73,25 +73,25 @@ análisis multivariado y las pruebas de hipótesis del proyecto.</p>
 
 <h2>1 · ¿De dónde salen los datos?</h2>
 <div class="card"><table><tr><th>Fuente</th><th>Cómo se obtiene</th><th>Dato más reciente</th><th>Última captura</th><th>Última ejecución</th></tr>
-<tr><td><b>SNIIM · Secretaría de Economía</b><br><span class='d'>Precio del limón en 16 centrales de abasto</span></td><td>Scraping (robots.txt revisado)</td><td>2026-12-24</td><td>2026-12-25 06:03</td><td>✅ ok</td></tr><tr><td><b>Open-Meteo</b><br><span class='d'>Lluvia y temperatura en Tecomán</span></td><td>API (CC BY 4.0)</td><td>2026-12-20</td><td>2026-12-25 06:03</td><td>✅ ok</td></tr><tr><td><b>Banco de México · SIE</b><br><span class='d'>Tipo de cambio FIX</span></td><td>API con token</td><td>2026-12-24</td><td>2026-12-25 06:03</td><td>✅ ok</td></tr><tr><td><b>INEGI · Catálogo Único y DENUE</b><br><span class='d'>Ubicación de mercados y comercios cercanos</span></td><td>API con token, caché</td><td>—</td><td>captura única 22/11/2026</td><td>✅ ok</td></tr></table>
+<tr><td><b>SNIIM · Secretaría de Economía</b><br><span class='d'>Precio del limón en 16 centrales de abasto</span></td><td>Scraping (robots.txt revisado)</td><td>2026-12-24</td><td>2026-12-26 05:56</td><td>✅ ok</td></tr><tr><td><b>Open-Meteo</b><br><span class='d'>Lluvia y temperatura en Tecomán</span></td><td>API (CC BY 4.0)</td><td>2026-12-21</td><td>2026-12-26 05:56</td><td>✅ ok</td></tr><tr><td><b>Banco de México · SIE</b><br><span class='d'>Tipo de cambio FIX</span></td><td>API con token</td><td>2026-12-24</td><td>2026-12-26 05:56</td><td>✅ ok</td></tr><tr><td><b>INEGI · Catálogo Único y DENUE</b><br><span class='d'>Ubicación de mercados y comercios cercanos</span></td><td>API con token, caché</td><td>—</td><td>captura única 22/11/2026</td><td>✅ ok</td></tr></table>
 <p class="d">Cada descarga se guarda sin modificar (capa Bronce) con su URL y hora. Se revisa robots.txt antes de cada consulta:
 Nominatim y Overpass se descartaron porque lo prohibían. Cero datos personales.</p></div>
 
 <h2>2 · ¿Cómo sabemos que es cierto?</h2>
 <div class="card"><table><tr><th>Fuente</th><th>Evaluados</th><th>Aceptados</th><th>Cuarentena</th><th>Aceptación</th><th>Reglas que fallaron</th><th>Frescura</th></tr>
-<tr><td>sniim</td><td class='n'>19,657</td><td class='n'>19,656</td><td class='n'>1</td><td class='n'>99.99 %</td><td>CQ-04 (1), CQ-09 (58)</td><td class='n'>1 d</td></tr><tr><td>open_meteo</td><td class='n'>1,450</td><td class='n'>1,450</td><td class='n'>0</td><td class='n'>100.0 %</td><td>ninguna</td><td class='n'>5 d</td></tr><tr><td>banxico</td><td class='n'>1,000</td><td class='n'>1,000</td><td class='n'>0</td><td class='n'>100.0 %</td><td>ninguna</td><td class='n'>1 d</td></tr></table>
+<tr><td>sniim</td><td class='n'>19,657</td><td class='n'>19,656</td><td class='n'>1</td><td class='n'>99.99 %</td><td>CQ-04 (1), CQ-09 (58)</td><td class='n'>2 d</td></tr><tr><td>open_meteo</td><td class='n'>1,451</td><td class='n'>1,451</td><td class='n'>0</td><td class='n'>100.0 %</td><td>ninguna</td><td class='n'>5 d</td></tr><tr><td>banxico</td><td class='n'>1,000</td><td class='n'>1,000</td><td class='n'>0</td><td class='n'>100.0 %</td><td>ninguna</td><td class='n'>2 d</td></tr></table>
 <p class="d">Puerta de calidad con 12 reglas (Pandera): tipos, rangos, precio mínimo ≤ frecuente ≤ máximo, duplicados, fechas.
 Lo que falla va a cuarentena con su motivo; nunca se borra en silencio. Atípicos corregidos solo si son aislados; huecos largos no se inventan.</p></div>
 
-<h2>3 · ¿Por qué confiar en el sistema? <small>43 de 46 ejecuciones sin error</small></h2>
+<h2>3 · ¿Por qué confiar en el sistema? <small>44 de 47 ejecuciones sin error</small></h2>
 <div class="card"><table><tr><th>Ejecución</th><th>Modo</th><th>Estado</th><th>Duración</th><th>Registros SNIIM</th><th>Cuarentena</th><th>Trazable</th><th>Errores</th></tr>
-<tr><td>25/12/2026 06:03</td><td>incremental</td><td>✅ ok</td><td class='n'>55.2 s</td><td class='n'>19656</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>24/12/2026 06:08</td><td>incremental</td><td>✅ ok</td><td class='n'>48.1 s</td><td class='n'>19638</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>23/12/2026 06:03</td><td>incremental</td><td>✅ ok</td><td class='n'>42.8 s</td><td class='n'>19621</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>22/12/2026 06:46</td><td>incremental</td><td>✅ ok</td><td class='n'>61.0 s</td><td class='n'>19603</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>19/12/2026 05:15</td><td>incremental</td><td>✅ ok</td><td class='n'>59.9 s</td><td class='n'>19586</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>18/12/2026 05:26</td><td>incremental</td><td>✅ ok</td><td class='n'>54.2 s</td><td class='n'>19568</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>17/12/2026 05:54</td><td>incremental</td><td>✅ ok</td><td class='n'>56.6 s</td><td class='n'>19551</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>16/12/2026 11:45</td><td>incremental</td><td>✅ ok</td><td class='n'>48.1 s</td><td class='n'>19534</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>15/12/2026 19:34</td><td>incremental</td><td>✅ ok</td><td class='n'>41.9 s</td><td class='n'>19534</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>12/12/2026 14:50</td><td>incremental</td><td>✅ ok</td><td class='n'>47.3 s</td><td class='n'>19499</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr></table>
-<p class="d">Se ejecuta solo de lunes a viernes (GitHub Actions) · 22106 registros validados · pruebas automáticas (<code>pytest</code>) ·
+<tr><td>26/12/2026 05:55</td><td>incremental</td><td>✅ ok</td><td class='n'>48.9 s</td><td class='n'>19656</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>25/12/2026 06:03</td><td>incremental</td><td>✅ ok</td><td class='n'>55.2 s</td><td class='n'>19656</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>24/12/2026 06:08</td><td>incremental</td><td>✅ ok</td><td class='n'>48.1 s</td><td class='n'>19638</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>23/12/2026 06:03</td><td>incremental</td><td>✅ ok</td><td class='n'>42.8 s</td><td class='n'>19621</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>22/12/2026 06:46</td><td>incremental</td><td>✅ ok</td><td class='n'>61.0 s</td><td class='n'>19603</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>19/12/2026 05:15</td><td>incremental</td><td>✅ ok</td><td class='n'>59.9 s</td><td class='n'>19586</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>18/12/2026 05:26</td><td>incremental</td><td>✅ ok</td><td class='n'>54.2 s</td><td class='n'>19568</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>17/12/2026 05:54</td><td>incremental</td><td>✅ ok</td><td class='n'>56.6 s</td><td class='n'>19551</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>16/12/2026 11:45</td><td>incremental</td><td>✅ ok</td><td class='n'>48.1 s</td><td class='n'>19534</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr><tr><td>15/12/2026 19:34</td><td>incremental</td><td>✅ ok</td><td class='n'>41.9 s</td><td class='n'>19534</td><td class='n'>1</td><td class='n'>100.0 %</td><td class='n'>0</td></tr></table>
+<p class="d">Se ejecuta solo de lunes a viernes (GitHub Actions) · 22107 registros validados · pruebas automáticas (<code>pytest</code>) ·
 cada cifra se rastrea hasta su archivo original (<code>python -m src.quality.linaje</code>).</p></div>
 </main>
 <footer>Datos: SNIIM (Secretaría de Economía) · Weather data by Open-Meteo.com (CC BY 4.0) · Banco de México (SIE) ·
 Fuente: INEGI (Catálogo Único y DENUE) · Mapa base: Esri, © OpenStreetMap contributors.<br>
 Dataset curado con licencia CC BY 4.0: <a href="https://github.com/estrecard/Proyecto_Limones/releases/tag/dataset-v1.0.0">dataset-v1.0.0</a> ·
 Código: <a href="https://github.com/estrecard/Proyecto_Limones">github.com/estrecard/Proyecto_Limones</a> ·
-Generado 25/12/2026 06:04. Precios de referencia al mayoreo; no es el precio pagado al productor.</footer>
+Generado 26/12/2026 05:56. Precios de referencia al mayoreo; no es el precio pagado al productor.</footer>
 </body></html>
