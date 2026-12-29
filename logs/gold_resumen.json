@@ -1,40 +1,40 @@
 {
-  "fecha": "26/12/2026 05:56",
+  "fecha": "29/12/2026 07:11",
   "conflictos": {
-    "registros_plata": 19656,
-    "llaves_unicas": 15633,
-    "llaves_con_varias_presentaciones": 3058,
+    "registros_plata": 19673,
+    "llaves_unicas": 15647,
+    "llaves_con_varias_presentaciones": 3060,
     "presentaciones": {
-      "Caja de 20 kg.": 6783,
-      "Caja de 15 kg.": 3562,
-      "Kilogramo": 3370,
-      "Arpilla de 15 kg.": 2585,
-      "Caja de 19 kg.": 2388,
-      "Caja de 13 kg.": 529,
+      "Caja de 20 kg.": 6789,
+      "Caja de 15 kg.": 3564,
+      "Kilogramo": 3373,
+      "Arpilla de 15 kg.": 2588,
+      "Caja de 19 kg.": 2390,
+      "Caja de 13 kg.": 530,
       "Arpilla de 13 kg.": 436,
       "Caja de 25 kg.": 3
     },
     "observaciones_texto_distintos": 17,
     "observaciones_categorias": {
-      "Sin observación": 19633,
+      "Sin observación": 19650,
       "Baja": 10,
       "Alza": 8,
       "Otra": 5
     }
   },
   "faltantes": {
-    "dias_habiles_calendario": 1001,
-    "celdas_panel": 17050,
+    "dias_habiles_calendario": 1002,
+    "celdas_panel": 17064,
     "faltantes": 1417,
-    "pct_faltante": 8.31,
+    "pct_faltante": 8.3,
     "pct_por_temporada": {
       "Alta oferta (may-sep)": 8.75,
       "Baja oferta (ene-abr)": 8.03,
-      "Transición (oct-dic)": 7.89
+      "Transición (oct-dic)": 7.86
     },
     "pct_por_dia_semana": {
       "Jueves": 10.55,
-      "Lunes": 11.25,
+      "Lunes": 11.2,
       "Martes": 4.73,
       "Miércoles": 10.4,
       "Viernes": 4.82
@@ -42,26 +42,26 @@
     "series_mas_incompletas": {
       "Colima: Centros de distribución de Colima | Limón c/semilla # 5": 58.9,
       "Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 5": 58.2,
-      "Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 3": 41.0,
+      "Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 3": 40.9,
       "Sonora: Central de Abasto de Cd. Obregón | Limón c/semilla # 4": 4.3,
       "Sinaloa: Zona de Abasto de Mazatlán | Limón c/semilla # 5": 3.9,
       "Durango: Centro de Distribución y Abasto de Gómez Palacio | Limón c/semilla # 5": 3.6
     },
     "pruebas": {
       "temporada": {
-        "chi2": 3.44,
+        "chi2": 3.57,
         "gl": 2,
-        "p_valor": 0.1795028743249408
+        "p_valor": 0.16810684479340704
       },
       "dia_semana": {
-        "chi2": 192.72,
+        "chi2": 191.82,
         "gl": 4,
-        "p_valor": 1.3787042642013733e-40
+        "p_valor": 2.155601153918127e-40
       },
       "precio_previo": {
         "mediana_antes_de_hueco": 20.53,
         "mediana_sin_hueco": 23.835,
-        "p_valor": 3.27253611147807e-07
+        "p_valor": 2.938885992023289e-07
       }
     },
     "faltantes_otras_fuentes": {
@@ -70,14 +70,14 @@
     }
   },
   "atipicos": {
-    "registros": 15633,
+    "registros": 15647,
     "pct_residuo_cero": 76.5,
-    "residuos_distintos_de_cero": 3666,
-    "mediana_pct": 0.12,
-    "mad_pct": 6.79,
+    "residuos_distintos_de_cero": 3670,
+    "mediana_pct": 0.13,
+    "mad_pct": 6.8,
     "limites_iqr_pct": [
-      -27.0,
-      27.2
+      -26.9,
+      27.1
     ],
     "umbral_z_pct": 35.4,
     "marcados_z_robusto": 65,
@@ -93,7 +93,7 @@
         "calibre": "#5",
         "precio_frec": 40.0,
         "tendencia_local": 20.0,
-        "z_robusto": 9.92
+        "z_robusto": 9.91
       },
       {
         "fecha": "05/06/2023",
@@ -101,7 +101,7 @@
         "calibre": "#5",
         "precio_frec": 35.68,
         "tendencia_local": 22.89,
-        "z_robusto": 5.54
+        "z_robusto": 5.53
       },
       {
         "fecha": "11/03/2025",
@@ -114,8 +114,8 @@
     ]
   },
   "reduccion": {
-    "registros_diarios": 15633,
-    "registros_semanales": 3523,
+    "registros_diarios": 15647,
+    "registros_semanales": 3537,
     "factor_reduccion": 4.4,
     "series_validas": 19,
     "series_descartadas": {
@@ -139,11 +139,11 @@
     "semanas_vacias_antes": 152,
     "imputadas_interpolacion": 11,
     "vacias_despues": 141,
-    "tipo_cambio_dias_locf": 453
+    "tipo_cambio_dias_locf": 456
   },
   "integracion": {
-    "filas": 3523,
-    "semanas_sin_clima": 0,
+    "filas": 3537,
+    "semanas_sin_clima": 14,
     "semanas_sin_tipo_cambio": 0,
     "con_variables_geo": true
   },
@@ -153,7 +153,7 @@
       89.1
     ],
     "precio_cortes_kg": [
-      20.8,
+      20.75,
       27.33
     ],
     "regiones": {
@@ -166,49 +166,49 @@
     "temporadas": {
       "Alta oferta (may-sep)": 1518,
       "Baja oferta (ene-abr)": 1154,
-      "Transición (oct-dic)": 851
+      "Transición (oct-dic)": 865
     }
   },
   "normalizacion": {
     "precio": {
       "min": 9.33,
       "max": 74.664,
-      "media": 25.232,
-      "desv_std": 8.2438
+      "media": 25.2123,
+      "desv_std": 8.235
     },
     "lluvia_30d_mm": {
       "min": 0.0,
       "max": 438.6,
-      "media": 76.8269,
-      "desv_std": 99.7812
+      "media": 76.8277,
+      "desv_std": 99.7814
     },
     "lluvia_semana_mm": {
       "min": 0.0,
       "max": 269.8,
-      "media": 18.1342,
-      "desv_std": 33.8659
+      "media": 18.1351,
+      "desv_std": 33.8654
     },
     "temp_media": {
       "min": 21.4,
       "max": 30.4714,
-      "media": 26.2893,
-      "desv_std": 1.7483
+      "media": 26.2859,
+      "desv_std": 1.7476
     },
     "tipo_cambio": {
       "min": 16.5262,
       "max": 20.6838,
-      "media": 18.2679,
-      "desv_std": 1.1334
+      "media": 18.2743,
+      "desv_std": 1.1357
     }
   },
   "normalizacion_comparacion": {
     "precio": {
-      "asimetria": 1.26,
+      "asimetria": 1.27,
       "minmax_rango_central": 0.164,
       "minmax_mediana": 0.225,
       "z_pct_fuera_de_3": 1.12,
       "z_min": -1.93,
-      "z_max": 6.0
+      "z_max": 6.01
     },
     "lluvia_30d_mm": {
       "asimetria": 1.63,
@@ -227,7 +227,7 @@
       "z_max": 7.43
     },
     "temp_media": {
-      "asimetria": -0.24,
+      "asimetria": -0.23,
       "minmax_rango_central": 0.309,
       "minmax_mediana": 0.561,
       "z_pct_fuera_de_3": 0.0,
@@ -235,12 +235,12 @@
       "z_max": 2.39
     },
     "tipo_cambio": {
-      "asimetria": 0.53,
+      "asimetria": 0.52,
       "minmax_rango_central": 0.399,
-      "minmax_mediana": 0.386,
+      "minmax_mediana": 0.387,
       "z_pct_fuera_de_3": 0.0,
       "z_min": -1.54,
-      "z_max": 2.13
+      "z_max": 2.12
     }
   }
 }
