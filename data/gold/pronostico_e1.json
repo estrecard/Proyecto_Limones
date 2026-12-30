@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T07:12:02",
+  "generado": "2026-12-30T06:33:29",
   "calibre": "#5",
   "semanas": 209,
   "inicio": "2023-01-02",
@@ -59,109 +59,109 @@
   "errores": [
     {
       "modelo": "ARIMA(3, 0, 2)",
-      "MAE": 1.996,
-      "RMSE": 2.727,
-      "MAPE": 9.08,
-      "MAE_h1": 1.291,
-      "MAE_h2": 1.819,
-      "MAE_h3": 2.303,
-      "MAE_h4": 2.665
+      "MAE": 1.989,
+      "RMSE": 2.721,
+      "MAPE": 9.05,
+      "MAE_h1": 1.285,
+      "MAE_h2": 1.813,
+      "MAE_h3": 2.296,
+      "MAE_h4": 2.658
     },
     {
       "modelo": "Línea base: semana pasada",
       "MAE": 2.378,
-      "RMSE": 3.361,
+      "RMSE": 3.362,
       "MAPE": 11.03,
-      "MAE_h1": 1.192,
-      "MAE_h2": 1.983,
-      "MAE_h3": 2.804,
-      "MAE_h4": 3.702
+      "MAE_h1": 1.186,
+      "MAE_h2": 1.99,
+      "MAE_h3": 2.797,
+      "MAE_h4": 3.709
     },
     {
       "modelo": "Suavizamiento exponencial simple",
       "MAE": 2.378,
-      "RMSE": 3.361,
+      "RMSE": 3.362,
       "MAPE": 11.03,
-      "MAE_h1": 1.193,
-      "MAE_h2": 1.984,
-      "MAE_h3": 2.804,
-      "MAE_h4": 3.702
+      "MAE_h1": 1.186,
+      "MAE_h2": 1.99,
+      "MAE_h3": 2.797,
+      "MAE_h4": 3.71
     },
     {
       "modelo": "Holt-Winters aditivo",
-      "MAE": 2.891,
-      "RMSE": 3.763,
-      "MAPE": 12.77,
-      "MAE_h1": 1.817,
-      "MAE_h2": 2.565,
-      "MAE_h3": 3.327,
-      "MAE_h4": 4.002
+      "MAE": 2.884,
+      "RMSE": 3.758,
+      "MAPE": 12.74,
+      "MAE_h1": 1.81,
+      "MAE_h2": 2.559,
+      "MAE_h3": 3.32,
+      "MAE_h4": 3.995
     },
     {
       "modelo": "Holt (tendencia)",
-      "MAE": 2.984,
-      "RMSE": 4.019,
-      "MAPE": 13.61,
-      "MAE_h1": 1.357,
-      "MAE_h2": 2.348,
-      "MAE_h3": 3.53,
-      "MAE_h4": 4.945
+      "MAE": 2.981,
+      "RMSE": 4.017,
+      "MAPE": 13.59,
+      "MAE_h1": 1.351,
+      "MAE_h2": 2.341,
+      "MAE_h3": 3.523,
+      "MAE_h4": 4.952
     }
   ],
   "ganador": "ARIMA(3, 0, 2)",
   "ljung_box": {
-    "Q": 4.69,
+    "Q": 4.72,
     "gl": 5,
-    "p_valor": 0.4553,
+    "p_valor": 0.4506,
     "ruido_blanco": true
   },
   "levene_varianza": {
-    "estadistico": 0.002,
-    "p_valor": 0.9627,
+    "estadistico": 0.003,
+    "p_valor": 0.954,
     "varianza_estable": true
   },
   "pronostico": [
     {
       "semana": "2027-01-04",
       "h": 1,
-      "pronostico": 21.69,
-      "bajo80": 19.83,
-      "alto80": 23.2,
-      "bajo95": 17.79,
-      "alto95": 24.73
+      "pronostico": 21.89,
+      "bajo80": 20.03,
+      "alto80": 23.4,
+      "bajo95": 17.99,
+      "alto95": 24.93
     },
     {
       "semana": "2027-01-11",
       "h": 2,
-      "pronostico": 22.44,
-      "bajo80": 19.24,
-      "alto80": 24.65,
-      "bajo95": 18.46,
-      "alto95": 26.25
+      "pronostico": 22.65,
+      "bajo80": 19.45,
+      "alto80": 24.86,
+      "bajo95": 18.67,
+      "alto95": 26.46
     },
     {
       "semana": "2027-01-18",
       "h": 3,
-      "pronostico": 23.23,
-      "bajo80": 19.17,
-      "alto80": 26.06,
-      "bajo95": 15.95,
-      "alto95": 26.75
+      "pronostico": 23.44,
+      "bajo80": 19.5,
+      "alto80": 26.28,
+      "bajo95": 16.17,
+      "alto95": 26.96
     },
     {
       "semana": "2027-01-25",
       "h": 4,
-      "pronostico": 23.98,
-      "bajo80": 17.16,
-      "alto80": 27.22,
-      "bajo95": 15.74,
-      "alto95": 28.15
+      "pronostico": 24.18,
+      "bajo80": 17.37,
+      "alto80": 27.43,
+      "bajo95": 15.94,
+      "alto95": 28.35
     }
   ],
-  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.69/kg en las centrales de abasto; con 80 % de probabilidad, entre $19.83 y $23.20. Es un precio de referencia al mayoreo, no el que se paga en la huerta.",
+  "frase_cliente": "La próxima semana, el limón #5 se pagaría alrededor de $21.89/kg en las centrales de abasto; con 80 % de probabilidad, entre $20.03 y $23.40. Es un precio de referencia al mayoreo, no el que se paga en la huerta.",
   "shapiro_residuos": {
-    "estadistico": 0.9921,
-    "p_valor": 0.3274,
+    "estadistico": 0.992,
+    "p_valor": 0.3161,
     "normales": true
   },
   "adf_diferencia": {
@@ -1011,7 +1011,7 @@
     },
     {
       "semana": "2026-12-28",
-      "precio": 21.0
+      "precio": 21.17
     }
   ],
   "acf": [
@@ -4187,7 +4187,7 @@
       "modelo": "Suavizamiento exponencial simple",
       "h": 4,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 19.13
     },
     {
@@ -4215,7 +4215,7 @@
       "modelo": "Holt (tendencia)",
       "h": 4,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 19.56
     },
     {
@@ -4243,7 +4243,7 @@
       "modelo": "Holt-Winters aditivo",
       "h": 4,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 23.44
     },
     {
@@ -4271,7 +4271,7 @@
       "modelo": "ARIMA(3, 0, 2)",
       "h": 4,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 23.54
     },
     {
@@ -4299,7 +4299,7 @@
       "modelo": "Línea base: semana pasada",
       "h": 4,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 19.13
     },
     {
@@ -4320,7 +4320,7 @@
       "modelo": "Suavizamiento exponencial simple",
       "h": 3,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.5
     },
     {
@@ -4341,7 +4341,7 @@
       "modelo": "Holt (tendencia)",
       "h": 3,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 24.34
     },
     {
@@ -4362,7 +4362,7 @@
       "modelo": "Holt-Winters aditivo",
       "h": 3,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 25.27
     },
     {
@@ -4383,7 +4383,7 @@
       "modelo": "ARIMA(3, 0, 2)",
       "h": 3,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 25.18
     },
     {
@@ -4404,7 +4404,7 @@
       "modelo": "Línea base: semana pasada",
       "h": 3,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.5
     },
     {
@@ -4418,7 +4418,7 @@
       "modelo": "Suavizamiento exponencial simple",
       "h": 2,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 20.8
     },
     {
@@ -4432,7 +4432,7 @@
       "modelo": "Holt (tendencia)",
       "h": 2,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.48
     },
     {
@@ -4446,7 +4446,7 @@
       "modelo": "Holt-Winters aditivo",
       "h": 2,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 23.63
     },
     {
@@ -4460,7 +4460,7 @@
       "modelo": "ARIMA(3, 0, 2)",
       "h": 2,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 22.68
     },
     {
@@ -4474,42 +4474,42 @@
       "modelo": "Línea base: semana pasada",
       "h": 2,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 20.8
     },
     {
       "modelo": "Suavizamiento exponencial simple",
       "h": 1,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.5
     },
     {
       "modelo": "Holt (tendencia)",
       "h": 1,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.97
     },
     {
       "modelo": "Holt-Winters aditivo",
       "h": 1,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 22.61
     },
     {
       "modelo": "ARIMA(3, 0, 2)",
       "h": 1,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 22.39
     },
     {
       "modelo": "Línea base: semana pasada",
       "h": 1,
       "semana": "2026-12-28",
-      "real": 21.0,
+      "real": 21.17,
       "pronostico": 21.5
     }
   ]
