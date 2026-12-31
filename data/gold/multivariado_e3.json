@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T06:33:29",
+  "generado": "2026-12-31T06:26:40",
   "n_mercados": 16,
   "variables": [
     "precio_mediano",
@@ -157,7 +157,7 @@
       "ciudad": "Torreón",
       "destino": "Coahuila: Central de Abasto de La Laguna, Torreón",
       "grupo": "Norte y Noroeste",
-      "CP1": -0.777,
+      "CP1": -0.776,
       "CP2": -0.454,
       "precio": 24.0,
       "cluster": "Estables y baratos"
