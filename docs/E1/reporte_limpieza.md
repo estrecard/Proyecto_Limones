@@ -1,6 +1,6 @@
 # Reporte de limpieza y preprocesamiento — E1
 
-*Generado automáticamente por `src/transform/gold.py` el 01/01/2027 06:58.*
+*Generado automáticamente por `src/transform/gold.py` el 02/01/2027 06:21.*
 
 ## 1. Resolución de conflictos de esquema (SNIIM)
 
@@ -123,7 +123,7 @@ Ejemplos de valores corregidos:
 | Concepto | Valor |
 |---|---|
 | Filas integradas | 3538 |
-| Semanas sin clima | 15 |
+| Semanas sin clima | 0 |
 | Semanas sin tipo de cambio | 0 |
 
 Las semanas sin clima corresponden a la semana más reciente: Open-Meteo publica el reanálisis con ~5 días de retraso,
@@ -148,9 +148,9 @@ Para cada variable continua se agregan dos columnas: `_minmax` = (x − min)/(ma
 | Variable | Mín | Máx | Media | Desv. estándar |
 |---|---|---|---|---|
 | precio | 9.33 | 74.664 | 25.2107 | 8.2344 |
-| lluvia_30d_mm | 0.0 | 438.6 | 76.4428 | 99.9007 |
-| lluvia_semana_mm | 0.0 | 269.8 | 18.1351 | 33.8654 |
-| temp_media | 21.4 | 30.4714 | 26.2855 | 1.7477 |
+| lluvia_30d_mm | 0.0 | 438.6 | 76.1209 | 99.8107 |
+| lluvia_semana_mm | 0.0 | 269.8 | 18.0582 | 33.8141 |
+| temp_media | 21.4 | 30.4714 | 26.2797 | 1.7463 |
 | tipo_cambio | 16.5262 | 20.6838 | 18.275 | 1.1362 |
 
 Los parámetros se guardan en `data/gold/parametros_normalizacion.json`. **Nota para el modelado (E1/E3):** al entrenar un modelo,
@@ -164,9 +164,9 @@ Se midió con los datos de esta ejecución:
 | Variable | Asimetría | Min-Max: mediana | Min-Max: ancho del 50 % central | Z-score: rango | Z-score: % con &#124;z&#124; > 3 |
 |---|---|---|---|---|---|
 | precio | 1.27 | 0.225 | 0.164 | -1.93 a 6.01 | 1.12 % |
-| lluvia_30d_mm | 1.64 | 0.058 | 0.298 | -0.77 a 3.63 | 2.44 % |
-| lluvia_semana_mm | 3.43 | 0.008 | 0.079 | -0.54 a 7.43 | 1.99 % |
-| temp_media | -0.23 | 0.561 | 0.309 | -2.8 a 2.4 | 0.0 % |
+| lluvia_30d_mm | 1.64 | 0.058 | 0.298 | -0.76 a 3.63 | 2.43 % |
+| lluvia_semana_mm | 3.43 | 0.008 | 0.079 | -0.53 a 7.44 | 2.43 % |
+| temp_media | -0.22 | 0.561 | 0.309 | -2.79 a 2.4 | 0.0 % |
 | tipo_cambio | 0.52 | 0.387 | 0.399 | -1.54 a 2.12 | 0.0 % |
 
 **Cómo leer la tabla:**
